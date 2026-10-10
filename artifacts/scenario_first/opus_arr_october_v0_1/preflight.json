@@ -1,0 +1,22 @@
+{
+  "cli_identity": {
+    "cli_version": "2.1.293 (Claude Code)",
+    "credential_values_read_by_version_probe": false,
+    "executable_basename": "2.1.293",
+    "executable_sha256": "4e21122a227857da1178aca3299700c1fd7f2b77c93f12e73c2c76db796a105e",
+    "minimum_supported_cli_version": "2.1.219",
+    "provider_request_made_by_version_probe": false,
+    "semantic_version": [
+      2,
+      1,
+      293
+    ]
+  },
+  "observed_model_usage_ids": [
+    "claude-opus-5"
+  ],
+  "pass": true,
+  "protocol_sha256": "674b1d1a68df6aa9ffe1e4b88dcf2296b6e31472df3b58afe7f4fe7f342279e9",
+  "raw_sha256": "8cfa91cf59d42ca3d51eb6059720467723f7a74c8b27b137a335fb6befc751da",
+  "tools_used": false
+}

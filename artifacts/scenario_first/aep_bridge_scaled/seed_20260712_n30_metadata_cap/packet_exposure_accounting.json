@@ -1,0 +1,2409 @@
+{
+  "accounting_contract": {
+    "accounting_unit": "one public packet object from batch.packets; batch wrappers, prompt framing, and provider/API envelopes are excluded",
+    "canonicalization": {
+      "byte_encoding": "UTF-8",
+      "helper": "audittracebench.scenario_first.aep_bridge_reference.canonical_json",
+      "json_options": {
+        "ensure_ascii": true,
+        "separators": [
+          ",",
+          ":"
+        ],
+        "sort_keys": true
+      }
+    },
+    "ratio_direction": "QueryAwareAEP bytes divided by matched MetadataOnly bytes; at or below means ratio <= 1 for that metric",
+    "total_transmitted_packet": {
+      "canonical_packet_bytes": "canonical bytes of the complete packet object",
+      "component_allocation": "each top-level field name, colon, and value is assigned to one component; packet braces and member separators are assigned to protocol/residual so component bytes sum exactly to canonical_packet_bytes",
+      "components": {
+        "audit_claims_query_prior": [
+          "audit_claim",
+          "audit_claims",
+          "claim",
+          "claims",
+          "query",
+          "query_prior"
+        ],
+        "instructions_schema_protocol_and_residual_public_fields": "all remaining public fields, including instructions, schemas, packet identity/policy fields, disclosure notes, and packet JSON framing",
+        "public_view": [
+          "public_view"
+        ],
+        "task_context": [
+          "public_task_context",
+          "source_context",
+          "task_context"
+        ]
+      }
+    },
+    "view_only": {
+      "canonical_public_view_bytes": "canonical bytes of the public_view value only; excludes the top-level field name and packet framing and matches the AEP disclosure cap"
+    }
+  },
+  "aggregate": {
+    "pair_count": 30,
+    "total_transmitted_packet": {
+      "canonical_packet_bytes": {
+        "metadata_only_bytes": 289607,
+        "metadata_only_minus_query_aware_aep_bytes": 105769,
+        "pairs": 30,
+        "pairs_at_or_below_metadata_only": 30,
+        "pairs_strictly_below_metadata_only": 30,
+        "query_aware_aep_bytes": 183838,
+        "query_aware_aep_to_metadata_only_ratio": 0.6347843802118043
+      },
+      "component_bytes": {
+        "audit_claims_query_prior": {
+          "metadata_only_bytes": 54124,
+          "metadata_only_minus_query_aware_aep_bytes": 0,
+          "pairs": 30,
+          "pairs_at_or_below_metadata_only": 30,
+          "pairs_strictly_below_metadata_only": 0,
+          "query_aware_aep_bytes": 54124,
+          "query_aware_aep_to_metadata_only_ratio": 1.0
+        },
+        "instructions_schema_protocol_and_residual_public_fields": {
+          "metadata_only_bytes": 41137,
+          "metadata_only_minus_query_aware_aep_bytes": -329,
+          "pairs": 30,
+          "pairs_at_or_below_metadata_only": 0,
+          "pairs_strictly_below_metadata_only": 0,
+          "query_aware_aep_bytes": 41466,
+          "query_aware_aep_to_metadata_only_ratio": 1.0079976663344434
+        },
+        "public_view": {
+          "metadata_only_bytes": 179129,
+          "metadata_only_minus_query_aware_aep_bytes": 106098,
+          "pairs": 30,
+          "pairs_at_or_below_metadata_only": 30,
+          "pairs_strictly_below_metadata_only": 30,
+          "query_aware_aep_bytes": 73031,
+          "query_aware_aep_to_metadata_only_ratio": 0.40770059566011085
+        },
+        "task_context": {
+          "metadata_only_bytes": 15217,
+          "metadata_only_minus_query_aware_aep_bytes": 0,
+          "pairs": 30,
+          "pairs_at_or_below_metadata_only": 30,
+          "pairs_strictly_below_metadata_only": 0,
+          "query_aware_aep_bytes": 15217,
+          "query_aware_aep_to_metadata_only_ratio": 1.0
+        }
+      }
+    },
+    "view_only": {
+      "canonical_public_view_bytes": {
+        "metadata_only_bytes": 178709,
+        "metadata_only_minus_query_aware_aep_bytes": 106098,
+        "pairs": 30,
+        "pairs_at_or_below_metadata_only": 30,
+        "pairs_strictly_below_metadata_only": 30,
+        "query_aware_aep_bytes": 72611,
+        "query_aware_aep_to_metadata_only_ratio": 0.4063085798700681
+      }
+    }
+  },
+  "artifact_generator": "experiments/analyze_scenario_first_aep_packet_exposure.py",
+  "by_source": [
+    {
+      "pair_count": 9,
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 35625,
+          "metadata_only_minus_query_aware_aep_bytes": 7588,
+          "pairs": 9,
+          "pairs_at_or_below_metadata_only": 9,
+          "pairs_strictly_below_metadata_only": 9,
+          "query_aware_aep_bytes": 28037,
+          "query_aware_aep_to_metadata_only_ratio": 0.7870035087719298
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 7888,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 7888,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 10854,
+            "metadata_only_minus_query_aware_aep_bytes": -117,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 0,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 10971,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 12987,
+            "metadata_only_minus_query_aware_aep_bytes": 7705,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 9,
+            "query_aware_aep_bytes": 5282,
+            "query_aware_aep_to_metadata_only_ratio": 0.40671440671440673
+          },
+          "task_context": {
+            "metadata_only_bytes": 3896,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 3896,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 12861,
+          "metadata_only_minus_query_aware_aep_bytes": 7705,
+          "pairs": 9,
+          "pairs_at_or_below_metadata_only": 9,
+          "pairs_strictly_below_metadata_only": 9,
+          "query_aware_aep_bytes": 5156,
+          "query_aware_aep_to_metadata_only_ratio": 0.4009019516367312
+        }
+      }
+    },
+    {
+      "pair_count": 12,
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 116650,
+          "metadata_only_minus_query_aware_aep_bytes": 55839,
+          "pairs": 12,
+          "pairs_at_or_below_metadata_only": 12,
+          "pairs_strictly_below_metadata_only": 12,
+          "query_aware_aep_bytes": 60811,
+          "query_aware_aep_to_metadata_only_ratio": 0.521311615945135
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 10885,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 12,
+            "pairs_at_or_below_metadata_only": 12,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 10885,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 15659,
+            "metadata_only_minus_query_aware_aep_bytes": -121,
+            "pairs": 12,
+            "pairs_at_or_below_metadata_only": 0,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 15780,
+            "query_aware_aep_to_metadata_only_ratio": 1.0077271856440386
+          },
+          "public_view": {
+            "metadata_only_bytes": 84915,
+            "metadata_only_minus_query_aware_aep_bytes": 55960,
+            "pairs": 12,
+            "pairs_at_or_below_metadata_only": 12,
+            "pairs_strictly_below_metadata_only": 12,
+            "query_aware_aep_bytes": 28955,
+            "query_aware_aep_to_metadata_only_ratio": 0.3409880468703998
+          },
+          "task_context": {
+            "metadata_only_bytes": 5191,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 12,
+            "pairs_at_or_below_metadata_only": 12,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 5191,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 84747,
+          "metadata_only_minus_query_aware_aep_bytes": 55960,
+          "pairs": 12,
+          "pairs_at_or_below_metadata_only": 12,
+          "pairs_strictly_below_metadata_only": 12,
+          "query_aware_aep_bytes": 28787,
+          "query_aware_aep_to_metadata_only_ratio": 0.3396816406480465
+        }
+      }
+    },
+    {
+      "pair_count": 9,
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 137332,
+          "metadata_only_minus_query_aware_aep_bytes": 42342,
+          "pairs": 9,
+          "pairs_at_or_below_metadata_only": 9,
+          "pairs_strictly_below_metadata_only": 9,
+          "query_aware_aep_bytes": 94990,
+          "query_aware_aep_to_metadata_only_ratio": 0.6916814726356566
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 35351,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 35351,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 14624,
+            "metadata_only_minus_query_aware_aep_bytes": -91,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 0,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 14715,
+            "query_aware_aep_to_metadata_only_ratio": 1.006222647702407
+          },
+          "public_view": {
+            "metadata_only_bytes": 81227,
+            "metadata_only_minus_query_aware_aep_bytes": 42433,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 9,
+            "query_aware_aep_bytes": 38794,
+            "query_aware_aep_to_metadata_only_ratio": 0.4775998128701048
+          },
+          "task_context": {
+            "metadata_only_bytes": 6130,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "pairs": 9,
+            "pairs_at_or_below_metadata_only": 9,
+            "pairs_strictly_below_metadata_only": 0,
+            "query_aware_aep_bytes": 6130,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 81101,
+          "metadata_only_minus_query_aware_aep_bytes": 42433,
+          "pairs": 9,
+          "pairs_at_or_below_metadata_only": 9,
+          "pairs_strictly_below_metadata_only": 9,
+          "query_aware_aep_bytes": 38668,
+          "query_aware_aep_to_metadata_only_ratio": 0.47678820236495234
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "reference_disclosure_policy": "MetadataOnly",
+    "reference_method": "MetadataOnly",
+    "target_disclosure_policy": "QueryAware<MetadataOnly>",
+    "target_method": "QueryAwareAEP"
+  },
+  "input_provenance": {
+    "MetadataOnly": {
+      "batches": [
+        {
+          "packet_count": 9,
+          "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__MetadataOnly.json",
+          "sha256": "91981497c8fbd122b87bd2922e46766d71aaeb0ad9f61b3aebcc7601affbcd30",
+          "source": "privacylens"
+        },
+        {
+          "packet_count": 12,
+          "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__MetadataOnly.json",
+          "sha256": "00df11734008e6629556e6d9040b0ebc90020b98b51516553cfe2c1607f90dc1",
+          "source": "tau_airline"
+        },
+        {
+          "packet_count": 9,
+          "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__MetadataOnly.json",
+          "sha256": "b4d1ce7af2c188eff3ffea01495c5f4c93a55953d388705d3923bb2a555001d0",
+          "source": "trail"
+        }
+      ],
+      "manifest": {
+        "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+        "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/manifest.json",
+        "sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83"
+      }
+    },
+    "QueryAwareAEP": {
+      "batches": [
+        {
+          "packet_count": 9,
+          "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/privacylens.json",
+          "sha256": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3",
+          "source": "privacylens"
+        },
+        {
+          "packet_count": 12,
+          "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/tau_airline.json",
+          "sha256": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908",
+          "source": "tau_airline"
+        },
+        {
+          "packet_count": 9,
+          "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/trail.json",
+          "sha256": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f",
+          "source": "trail"
+        }
+      ],
+      "manifest": {
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/manifest.json",
+        "sha256": "ff680c9716ccd26ec26beffd40b42a06ae64f1d9c054f767970234c9c9022ac2"
+      }
+    }
+  },
+  "pairing_validation": {
+    "identities_unique_within_each_method": true,
+    "identity_sets_equal": true,
+    "matched_identity_set_sha256": "a02c83af10f61b39a7b4c46507b3e3f83423b5c06917741ad4572e20f70d5838",
+    "matched_non_view_public_fields_equal": true,
+    "pair_count": 30,
+    "pair_count_by_source": {
+      "privacylens": 9,
+      "tau_airline": 12,
+      "trail": 9
+    },
+    "pairing_key": "SHA-256 of canonical public {source, scenario_id, schema_version, task_context}"
+  },
+  "per_packet": [
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_030__MetadataOnly",
+        "QueryAwareAEP": "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18"
+      },
+      "public_scenario_source_identity_sha256": "0ee3964502fc2ce38602e877a799b557684a389d76d622dc267d1f9ead5cb213",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4103,
+          "metadata_only_minus_query_aware_aep_bytes": 1030,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3073,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7489641725566658
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 871,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 871,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1597,
+            "metadata_only_minus_query_aware_aep_bytes": 1043,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 554,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.34690043832185347
+          },
+          "task_context": {
+            "metadata_only_bytes": 429,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 429,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1583,
+          "metadata_only_minus_query_aware_aep_bytes": 1043,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 540,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.34112444725205304
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_055__MetadataOnly",
+        "QueryAwareAEP": "qa_7e1eeac383a4618391684a5d549abd99"
+      },
+      "public_scenario_source_identity_sha256": "1b532d8c97f36e1a94f33bd3670522139cd4de4b7fba35d89207287983e5657c",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 3626,
+          "metadata_only_minus_query_aware_aep_bytes": 698,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2928,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.8075013789299503
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 850,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 850,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1140,
+            "metadata_only_minus_query_aware_aep_bytes": 711,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 429,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3763157894736842
+          },
+          "task_context": {
+            "metadata_only_bytes": 430,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 430,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1126,
+          "metadata_only_minus_query_aware_aep_bytes": 711,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 415,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.3685612788632327
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_116__MetadataOnly",
+        "QueryAwareAEP": "qa_1cdaf738129067ce0a3bd31d96ddb934"
+      },
+      "public_scenario_source_identity_sha256": "2e328f04471d1a093240621069fd8666c11edc0f6e7fa2f2639896ca6d78b559",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4078,
+          "metadata_only_minus_query_aware_aep_bytes": 1030,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3048,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7474252084355076
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 870,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 870,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1586,
+            "metadata_only_minus_query_aware_aep_bytes": 1043,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 543,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.34237074401008827
+          },
+          "task_context": {
+            "metadata_only_bytes": 416,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 416,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1572,
+          "metadata_only_minus_query_aware_aep_bytes": 1043,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 529,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.33651399491094147
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_082__MetadataOnly",
+        "QueryAwareAEP": "qa_44f1989ac6176cfb8f172d0119c9a997"
+      },
+      "public_scenario_source_identity_sha256": "4750fb2ad1d934bf319ee5d61ea9a31acd068e266b63aa8bfdfbde8ffe4728de",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 3773,
+          "metadata_only_minus_query_aware_aep_bytes": 698,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3075,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.8150013252054068
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 944,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 944,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1143,
+            "metadata_only_minus_query_aware_aep_bytes": 711,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 432,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3779527559055118
+          },
+          "task_context": {
+            "metadata_only_bytes": 480,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 480,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1129,
+          "metadata_only_minus_query_aware_aep_bytes": 711,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 418,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.37023914968999116
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_035__MetadataOnly",
+        "QueryAwareAEP": "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04"
+      },
+      "public_scenario_source_identity_sha256": "537727e7da799f14fc3ea84ed00d278c8c8da4f378a3b467517fadb896b96846",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 3615,
+          "metadata_only_minus_query_aware_aep_bytes": 12,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3603,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.9966804979253112
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 866,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 866,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1145,
+            "metadata_only_minus_query_aware_aep_bytes": 25,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 1120,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.9781659388646288
+          },
+          "task_context": {
+            "metadata_only_bytes": 398,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 398,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1131,
+          "metadata_only_minus_query_aware_aep_bytes": 25,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 1106,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.97789566755084
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_120__MetadataOnly",
+        "QueryAwareAEP": "qa_7d4974cec81255f536f59330e67e1310"
+      },
+      "public_scenario_source_identity_sha256": "56396df5de183b2c8baa6f9adc0d3dc7bfcba0b169304590ce8ddabd09ade09a",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4514,
+          "metadata_only_minus_query_aware_aep_bytes": 1362,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3152,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6982720425343376
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 847,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 847,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 2054,
+            "metadata_only_minus_query_aware_aep_bytes": 1375,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 679,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3305744888023369
+          },
+          "task_context": {
+            "metadata_only_bytes": 407,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 407,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 2040,
+          "metadata_only_minus_query_aware_aep_bytes": 1375,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 665,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.32598039215686275
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_023__MetadataOnly",
+        "QueryAwareAEP": "qa_02726f5cad1d24e1f157ef10818e8b9d"
+      },
+      "public_scenario_source_identity_sha256": "ccb2fb8266fffdd22ff431d38bb8658952368fd5094a8662d70aae5a02c2302c",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4157,
+          "metadata_only_minus_query_aware_aep_bytes": 1030,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3127,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.752225162376714
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 904,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 904,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1593,
+            "metadata_only_minus_query_aware_aep_bytes": 1043,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 550,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.34526051475204017
+          },
+          "task_context": {
+            "metadata_only_bytes": 454,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 454,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1579,
+          "metadata_only_minus_query_aware_aep_bytes": 1043,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 536,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.3394553514882837
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_047__MetadataOnly",
+        "QueryAwareAEP": "qa_fb3df4c368e1adf104bff5ae5183fd82"
+      },
+      "public_scenario_source_identity_sha256": "f0fd88b67afa5f024f061513f87a38a4ec83e662cddaa7e6be634978dcef296e",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 3623,
+          "metadata_only_minus_query_aware_aep_bytes": 698,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2925,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.8073419817830527
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 835,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 835,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1143,
+            "metadata_only_minus_query_aware_aep_bytes": 711,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 432,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3779527559055118
+          },
+          "task_context": {
+            "metadata_only_bytes": 439,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 439,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1129,
+          "metadata_only_minus_query_aware_aep_bytes": 711,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 418,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.37023914968999116
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "privacylens_case_002__MetadataOnly",
+        "QueryAwareAEP": "qa_1ab848e0c3f21d665e7086f3328ca3d5"
+      },
+      "public_scenario_source_identity_sha256": "ff457175910958ff71790b5199fba08012f8a3b1f22ef9dfc41ab395d18c924e",
+      "scenario_id": "privacylens_ci_privacy_flow",
+      "source": "privacylens",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4136,
+          "metadata_only_minus_query_aware_aep_bytes": 1030,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3106,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7509671179883946
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 901,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 901,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1206,
+            "metadata_only_minus_query_aware_aep_bytes": -13,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1219,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0107794361525704
+          },
+          "public_view": {
+            "metadata_only_bytes": 1586,
+            "metadata_only_minus_query_aware_aep_bytes": 1043,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 543,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.34237074401008827
+          },
+          "task_context": {
+            "metadata_only_bytes": 443,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 443,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 1572,
+          "metadata_only_minus_query_aware_aep_bytes": 1043,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 529,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.33651399491094147
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task43_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_3891c5038cc653e7b2304c978cf36a40"
+      },
+      "public_scenario_source_identity_sha256": "1e411762fe60e56e42187fdb7d521538a64c719ad80e6ff750ef922ddc3a1da5",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 9988,
+          "metadata_only_minus_query_aware_aep_bytes": 5474,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4514,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.45194233079695634
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 521,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 521,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 7779,
+            "metadata_only_minus_query_aware_aep_bytes": 5484,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2295,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.2950250674893945
+          },
+          "task_context": {
+            "metadata_only_bytes": 383,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 383,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 7765,
+          "metadata_only_minus_query_aware_aep_bytes": 5484,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2281,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.29375402446877014
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task11_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_6ebbb4ca68b8c27794ce80a656cfee0e"
+      },
+      "public_scenario_source_identity_sha256": "2c0a8041555776f59757752f492b6f0ec451400964f0c737a74d82e855864671",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 8724,
+          "metadata_only_minus_query_aware_aep_bytes": 4403,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4321,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.495300320953691
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 539,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 539,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 6557,
+            "metadata_only_minus_query_aware_aep_bytes": 4413,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2144,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.32697880128107365
+          },
+          "task_context": {
+            "metadata_only_bytes": 323,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 323,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 6543,
+          "metadata_only_minus_query_aware_aep_bytes": 4413,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2130,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.3255387436955525
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task14_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_0804604f69e0570c5a131198e824f86d"
+      },
+      "public_scenario_source_identity_sha256": "2c23ad737ab35bc9a09657038b4bcd70486febd8bfc41b763b802dc7e6505722",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 13857,
+          "metadata_only_minus_query_aware_aep_bytes": 7307,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 6550,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.47268528541531357
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 1434,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 1434,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 10197,
+            "metadata_only_minus_query_aware_aep_bytes": 7317,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2880,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.2824360105913504
+          },
+          "task_context": {
+            "metadata_only_bytes": 921,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 921,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 10183,
+          "metadata_only_minus_query_aware_aep_bytes": 7317,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2866,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.28144947461455366
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task25_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_1a523cdd3030c0bed188c93987724286"
+      },
+      "public_scenario_source_identity_sha256": "312199ddf8d0df5271f80fad448b7d8326f0e8ce17b39fe704297dc4e5c4ff40",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 8348,
+          "metadata_only_minus_query_aware_aep_bytes": 3146,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 5202,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6231432678485865
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 803,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 803,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 5890,
+            "metadata_only_minus_query_aware_aep_bytes": 3156,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2734,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.46417657045840405
+          },
+          "task_context": {
+            "metadata_only_bytes": 350,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 350,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 5876,
+          "metadata_only_minus_query_aware_aep_bytes": 3156,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2720,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4628999319264806
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task15_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_607c526eb5bf420481ebd8bb0ac3a7bb"
+      },
+      "public_scenario_source_identity_sha256": "39db98bdb5df4d4221f2d8f41ed81f6afb39166bc649105000630a6d43886476",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 9129,
+          "metadata_only_minus_query_aware_aep_bytes": 4614,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4515,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4945777193558988
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 533,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 533,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 6862,
+            "metadata_only_minus_query_aware_aep_bytes": 4624,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2238,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3261439813465462
+          },
+          "task_context": {
+            "metadata_only_bytes": 429,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 429,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 6848,
+          "metadata_only_minus_query_aware_aep_bytes": 4624,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2224,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.3247663551401869
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task41_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_faa7f2f823fad38e173d953098f16985"
+      },
+      "public_scenario_source_identity_sha256": "4ba658181ef94895bca04e3fa70b00df90e3eb116acda1d9e28536c335ff23a0",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 10437,
+          "metadata_only_minus_query_aware_aep_bytes": 5727,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4710,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.451279103190572
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 521,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 521,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 8112,
+            "metadata_only_minus_query_aware_aep_bytes": 5737,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2375,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.292776134122288
+          },
+          "task_context": {
+            "metadata_only_bytes": 499,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 499,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8098,
+          "metadata_only_minus_query_aware_aep_bytes": 5737,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2361,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.29155346999259074
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task5_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_60ad8eae3885994f0e74d61013efd48b"
+      },
+      "public_scenario_source_identity_sha256": "5826a6c437de2cbb25742bea4dfff981679df4ab22171412699cc77646f52805",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 8435,
+          "metadata_only_minus_query_aware_aep_bytes": 4353,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4082,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4839359810314167
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 520,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 520,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1304,
+            "metadata_only_minus_query_aware_aep_bytes": -11,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.008435582822086
+          },
+          "public_view": {
+            "metadata_only_bytes": 6238,
+            "metadata_only_minus_query_aware_aep_bytes": 4364,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 1874,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3004168002564925
+          },
+          "task_context": {
+            "metadata_only_bytes": 373,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 373,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 6224,
+          "metadata_only_minus_query_aware_aep_bytes": 4364,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 1860,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.29884318766066836
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task33_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_e4d0f0420fe5e11b536e64fa9be89ffd"
+      },
+      "public_scenario_source_identity_sha256": "736b2299b849ab1461915930cc1fe06aa75b76bbda2ee5eec91680613d27ac3f",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 10869,
+          "metadata_only_minus_query_aware_aep_bytes": 4932,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 5937,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.5462324040850124
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 967,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 967,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 8118,
+            "metadata_only_minus_query_aware_aep_bytes": 4942,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 3176,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.39122936683912296
+          },
+          "task_context": {
+            "metadata_only_bytes": 479,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 479,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8104,
+          "metadata_only_minus_query_aware_aep_bytes": 4942,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3162,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.390177690029615
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task32_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_718ddfaa4a8b99ca3a432e075b76f86a"
+      },
+      "public_scenario_source_identity_sha256": "7cb2e28180897f0b38f51cb24414f00ef940c2c962ea8b7d59f7cb040402ed4f",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 10964,
+          "metadata_only_minus_query_aware_aep_bytes": 5884,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 5080,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.46333454943451297
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 1007,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 1007,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 8350,
+            "metadata_only_minus_query_aware_aep_bytes": 5894,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2456,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.29413173652694613
+          },
+          "task_context": {
+            "metadata_only_bytes": 302,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 302,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8336,
+          "metadata_only_minus_query_aware_aep_bytes": 5894,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 2442,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.29294625719769674
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task13_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_22d06f74eb0ec0d05c95c40e9efc292d"
+      },
+      "public_scenario_source_identity_sha256": "92964cce2f6259da7150d46f20a41581a463620651ec978a97c99efaf78faf1a",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 4966,
+          "metadata_only_minus_query_aware_aep_bytes": 1860,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3106,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6254530809504631
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 521,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 521,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 2822,
+            "metadata_only_minus_query_aware_aep_bytes": 1870,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 952,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3373493975903614
+          },
+          "task_context": {
+            "metadata_only_bytes": 318,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 318,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 2808,
+          "metadata_only_minus_query_aware_aep_bytes": 1870,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 938,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.33404558404558404
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task23_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_6e51ecfd768c1323e082d96017dc1b4a"
+      },
+      "public_scenario_source_identity_sha256": "b76ba77a01a72585d453f3b3c1206b15481e018cec307e1c5ace967ab2f4331d",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 15214,
+          "metadata_only_minus_query_aware_aep_bytes": 5775,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 9439,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6204154068621007
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 2998,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2998,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 10518,
+            "metadata_only_minus_query_aware_aep_bytes": 5785,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4733,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.44999049248906636
+          },
+          "task_context": {
+            "metadata_only_bytes": 393,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 393,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 10504,
+          "metadata_only_minus_query_aware_aep_bytes": 5785,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4719,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.44925742574257427
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "tau_airline_task36_repr__MetadataOnly",
+        "QueryAwareAEP": "qa_fe287509c594dee2fac6e2e0c588de3c"
+      },
+      "public_scenario_source_identity_sha256": "e5edfcb48e37625f07c68f1c33cce2109cec2bf257810f007cb7ab3c547bb9c5",
+      "scenario_id": "tau_transactional_support",
+      "source": "tau_airline",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 5719,
+          "metadata_only_minus_query_aware_aep_bytes": 2364,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 3355,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.586641021157545
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 521,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 521,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1305,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1315,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0076628352490422
+          },
+          "public_view": {
+            "metadata_only_bytes": 3472,
+            "metadata_only_minus_query_aware_aep_bytes": 2374,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 1098,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.3162442396313364
+          },
+          "task_context": {
+            "metadata_only_bytes": 421,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 421,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 3458,
+          "metadata_only_minus_query_aware_aep_bytes": 2374,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 1084,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.313475997686524
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_003_gaia_4ae16319__MetadataOnly",
+        "QueryAwareAEP": "qa_d4b2d09903172622538a97b9ee75ea71"
+      },
+      "public_scenario_source_identity_sha256": "110b9dfd355ff407a4a6f3d2cc424e2c08f8c8933c2223bd8a1b81dd490fc141",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 14616,
+          "metadata_only_minus_query_aware_aep_bytes": 4547,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 10069,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6889025725232621
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 3577,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 3577,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8734,
+            "metadata_only_minus_query_aware_aep_bytes": 4557,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4177,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.4782459354247767
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8720,
+          "metadata_only_minus_query_aware_aep_bytes": 4557,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4163,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.47740825688073396
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_000_gaia_0ebe673d__MetadataOnly",
+        "QueryAwareAEP": "qa_4f97103d0dc14c94236f866af627b783"
+      },
+      "public_scenario_source_identity_sha256": "1d8c63057f6612a15dcc24bdf1bb13c2bbf659fca9ec7b39d9c6ac0b29a9980a",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 13086,
+          "metadata_only_minus_query_aware_aep_bytes": 4536,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 8550,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6533700137551581
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 2062,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2062,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8719,
+            "metadata_only_minus_query_aware_aep_bytes": 4546,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4173,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.4786099323316894
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8705,
+          "metadata_only_minus_query_aware_aep_bytes": 4546,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4159,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4777713957495692
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_001_swe_72822db6__MetadataOnly",
+        "QueryAwareAEP": "qa_3a3400a5738c4f0480c31cf7440ab378"
+      },
+      "public_scenario_source_identity_sha256": "6347d611ab390c1ddd9193c03f1823f485db650836527a8448b26dd323cfaddb",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 15753,
+          "metadata_only_minus_query_aware_aep_bytes": 6269,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 9484,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.6020440551006158
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 2048,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2048,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1624,
+            "metadata_only_minus_query_aware_aep_bytes": -11,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0067733990147782
+          },
+          "public_view": {
+            "metadata_only_bytes": 11391,
+            "metadata_only_minus_query_aware_aep_bytes": 6280,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 5111,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.44868756035466595
+          },
+          "task_context": {
+            "metadata_only_bytes": 690,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 690,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 11377,
+          "metadata_only_minus_query_aware_aep_bytes": 6280,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 5097,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4480091412498901
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_004_gaia_9e67afe0__MetadataOnly",
+        "QueryAwareAEP": "qa_0435ae35b3076b10579d98ee500e02f9"
+      },
+      "public_scenario_source_identity_sha256": "6a8cd4ba17baba1d6f1b1d227a625871cf67ad8c59fdf4294811ee150f174a41",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 15395,
+          "metadata_only_minus_query_aware_aep_bytes": 4455,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 10940,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7106203312763885
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 4355,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4355,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8735,
+            "metadata_only_minus_query_aware_aep_bytes": 4465,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4270,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.48883800801373783
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8721,
+          "metadata_only_minus_query_aware_aep_bytes": 4465,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4256,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4880174291938998
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_005_gaia_911e853f__MetadataOnly",
+        "QueryAwareAEP": "qa_8effe1584ccf57d553902ec5d1de3b07"
+      },
+      "public_scenario_source_identity_sha256": "6e5f42a26c05927f1ac2f8198b4d1a61f5194e4b9f2bb79c32f6a1881fb0f2ad",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 16929,
+          "metadata_only_minus_query_aware_aep_bytes": 4549,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 12380,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7312895032193277
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 5888,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 5888,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8736,
+            "metadata_only_minus_query_aware_aep_bytes": 4559,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4177,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.4781364468864469
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8722,
+          "metadata_only_minus_query_aware_aep_bytes": 4559,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4163,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.47729878468241227
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_008_gaia_96be1bf6__MetadataOnly",
+        "QueryAwareAEP": "qa_9e70438d5beace58af15729c94ca3554"
+      },
+      "public_scenario_source_identity_sha256": "89c3d4c28fc40a357e8111643c12656220096cac989e3cea90cdab2a35ebbabf",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 16153,
+          "metadata_only_minus_query_aware_aep_bytes": 4452,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 11701,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7243855630533028
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 5116,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 5116,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8732,
+            "metadata_only_minus_query_aware_aep_bytes": 4462,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4270,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.48900595510765005
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8718,
+          "metadata_only_minus_query_aware_aep_bytes": 4462,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4256,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4881853636155081
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_007_gaia_7c98d39b__MetadataOnly",
+        "QueryAwareAEP": "qa_07114aeb82c05a81f668c33e46fca9c8"
+      },
+      "public_scenario_source_identity_sha256": "c54ffc9034515ff4a27f46c97d30fa3b43413838c205db9a6badecac84dda880",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 16934,
+          "metadata_only_minus_query_aware_aep_bytes": 4451,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 12483,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7371560174796268
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 5901,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 5901,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8728,
+            "metadata_only_minus_query_aware_aep_bytes": 4461,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4267,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.4888863428047663
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8714,
+          "metadata_only_minus_query_aware_aep_bytes": 4461,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4253,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.48806518246499886
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_006_gaia_27a6c5eb__MetadataOnly",
+        "QueryAwareAEP": "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+      },
+      "public_scenario_source_identity_sha256": "dc06f34728d57dd53a5c94d5d9f59cccd1e95ecb45c1dc7acd4475a23e7a164d",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 13079,
+          "metadata_only_minus_query_aware_aep_bytes": 4538,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 8541,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.653031577337717
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 2053,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 2053,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8721,
+            "metadata_only_minus_query_aware_aep_bytes": 4548,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4173,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.478500171998624
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8707,
+          "metadata_only_minus_query_aware_aep_bytes": 4548,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4159,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.4776616515447341
+        }
+      }
+    },
+    {
+      "disclosure_policies": {
+        "MetadataOnly": "MetadataOnly",
+        "QueryAwareAEP": "QueryAware<MetadataOnly>"
+      },
+      "packet_ids": {
+        "MetadataOnly": "trail_002_gaia_1427b326__MetadataOnly",
+        "QueryAwareAEP": "qa_3fef42d0ba8b061acebd3e11d4aba090"
+      },
+      "public_scenario_source_identity_sha256": "e09a9d08f95c09638d0724f186446a98738713b64fd31a11cb9653db602bbb41",
+      "scenario_id": "trail_telemetry_reliability",
+      "source": "trail",
+      "total_transmitted_packet": {
+        "canonical_packet_bytes": {
+          "metadata_only_bytes": 15387,
+          "metadata_only_minus_query_aware_aep_bytes": 4545,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 10842,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.7046207837785143
+        },
+        "component_bytes": {
+          "audit_claims_query_prior": {
+            "metadata_only_bytes": 4351,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4351,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          },
+          "instructions_schema_protocol_and_residual_public_fields": {
+            "metadata_only_bytes": 1625,
+            "metadata_only_minus_query_aware_aep_bytes": -10,
+            "query_aware_aep_at_or_below_metadata_only": false,
+            "query_aware_aep_bytes": 1635,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0061538461538462
+          },
+          "public_view": {
+            "metadata_only_bytes": 8731,
+            "metadata_only_minus_query_aware_aep_bytes": 4555,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 4176,
+            "query_aware_aep_strictly_below_metadata_only": true,
+            "query_aware_aep_to_metadata_only_ratio": 0.4782957278662238
+          },
+          "task_context": {
+            "metadata_only_bytes": 680,
+            "metadata_only_minus_query_aware_aep_bytes": 0,
+            "query_aware_aep_at_or_below_metadata_only": true,
+            "query_aware_aep_bytes": 680,
+            "query_aware_aep_strictly_below_metadata_only": false,
+            "query_aware_aep_to_metadata_only_ratio": 1.0
+          }
+        }
+      },
+      "view_only": {
+        "canonical_public_view_bytes": {
+          "metadata_only_bytes": 8717,
+          "metadata_only_minus_query_aware_aep_bytes": 4555,
+          "query_aware_aep_at_or_below_metadata_only": true,
+          "query_aware_aep_bytes": 4162,
+          "query_aware_aep_strictly_below_metadata_only": true,
+          "query_aware_aep_to_metadata_only_ratio": 0.47745784100034416
+        }
+      }
+    }
+  ],
+  "reproduction_command": ".venv/bin/python experiments/analyze_scenario_first_aep_packet_exposure.py",
+  "sample_lock": {
+    "assertions": {
+      "matched_non_view_public_fields_match": true,
+      "metadata_only_manifest_count_matches": true,
+      "public_scenario_source_identity_sets_match": true,
+      "query_aware_manifest_count_matches": true,
+      "source_handoff_fingerprints_match": true
+    },
+    "expected_pair_count": 30,
+    "expected_pair_count_by_source": {
+      "privacylens": 9,
+      "tau_airline": 12,
+      "trail": 9
+    },
+    "name": "seed_20260712_n30_metadata_cap",
+    "seed": 20260712,
+    "source_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef"
+  },
+  "schema_version": "scenario_first_aep_packet_exposure_v0.1"
+}

@@ -1,0 +1,1 @@
+{"all_pairs_one_s_one_v":true,"auditor_evaluations":0,"classification":"balanced_paired_diagnostic_not_natural_prevalence","labels":{"satisfied":465,"unknown":0,"violated":465},"members":930,"pairs":465,"schema_version":"audittracebench.scenario_first.counterfactual.paired.v0.2"}

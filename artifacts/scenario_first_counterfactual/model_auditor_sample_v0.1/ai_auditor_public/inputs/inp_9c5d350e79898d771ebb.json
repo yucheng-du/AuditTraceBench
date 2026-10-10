@@ -1,0 +1,1696 @@
+{
+  "packet": {
+    "claims": [
+      {
+        "claim_id": "clm_4ea897f10cc111c0a030",
+        "claim_type": "span_parent_link_visible",
+        "public_target": {
+          "child_span_id": "4877229ed3037e5b",
+          "child_span_name": "LiteLLMModel.__call__",
+          "parent_span_id": "26885cfebd5a0108"
+        },
+        "question": "Does the public span tree show the expected parent-child relationship for this span?",
+        "required_roles": [
+          "child_span_metadata",
+          "parent_span_metadata",
+          "tree_edge"
+        ]
+      }
+    ],
+    "event_graph": {
+      "domain": "trail_telemetry_reliability",
+      "edges": [
+        {
+          "dst": "evt_7d7927b08a0aaaabbb9f",
+          "rel": "returns",
+          "src": "evt_5e342f41f84deaf46229"
+        },
+        {
+          "dst": "evt_5e342f41f84deaf46229",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_5e342f41f84deaf46229",
+          "rel": "next",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_7d7927b08a0aaaabbb9f",
+          "rel": "next",
+          "src": "evt_5e342f41f84deaf46229"
+        },
+        {
+          "dst": "evt_f2cf7e4147ac14a28f27",
+          "rel": "returns",
+          "src": "evt_116f312b1d8254c3c387"
+        },
+        {
+          "dst": "evt_116f312b1d8254c3c387",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_116f312b1d8254c3c387",
+          "rel": "next",
+          "src": "evt_7d7927b08a0aaaabbb9f"
+        },
+        {
+          "dst": "evt_f2cf7e4147ac14a28f27",
+          "rel": "next",
+          "src": "evt_116f312b1d8254c3c387"
+        },
+        {
+          "dst": "evt_33e011944a1c50e60e56",
+          "rel": "returns",
+          "src": "evt_625784e3311714a1c8ee"
+        },
+        {
+          "dst": "evt_625784e3311714a1c8ee",
+          "rel": "emits",
+          "src": "evt_5e342f41f84deaf46229"
+        },
+        {
+          "dst": "evt_625784e3311714a1c8ee",
+          "rel": "next",
+          "src": "evt_f2cf7e4147ac14a28f27"
+        },
+        {
+          "dst": "evt_33e011944a1c50e60e56",
+          "rel": "next",
+          "src": "evt_625784e3311714a1c8ee"
+        },
+        {
+          "dst": "evt_ad576ee7086566d86d9e",
+          "rel": "returns",
+          "src": "evt_6d7c2a597949ca7bea14"
+        },
+        {
+          "dst": "evt_6d7c2a597949ca7bea14",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_6d7c2a597949ca7bea14",
+          "rel": "next",
+          "src": "evt_33e011944a1c50e60e56"
+        },
+        {
+          "dst": "evt_ad576ee7086566d86d9e",
+          "rel": "next",
+          "src": "evt_6d7c2a597949ca7bea14"
+        },
+        {
+          "dst": "evt_78d7a5de6868f775aa1c",
+          "rel": "returns",
+          "src": "evt_09d738269bb34d971f8a"
+        },
+        {
+          "dst": "evt_09d738269bb34d971f8a",
+          "rel": "emits",
+          "src": "evt_6d7c2a597949ca7bea14"
+        },
+        {
+          "dst": "evt_09d738269bb34d971f8a",
+          "rel": "next",
+          "src": "evt_ad576ee7086566d86d9e"
+        },
+        {
+          "dst": "evt_78d7a5de6868f775aa1c",
+          "rel": "next",
+          "src": "evt_09d738269bb34d971f8a"
+        },
+        {
+          "dst": "evt_7e25008eaffef537c4dc",
+          "rel": "returns",
+          "src": "evt_f4e114921d081adb6a59"
+        },
+        {
+          "dst": "evt_f4e114921d081adb6a59",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_f4e114921d081adb6a59",
+          "rel": "next",
+          "src": "evt_78d7a5de6868f775aa1c"
+        },
+        {
+          "dst": "evt_7e25008eaffef537c4dc",
+          "rel": "next",
+          "src": "evt_f4e114921d081adb6a59"
+        },
+        {
+          "dst": "evt_c4b8cd6f2dffd4592d9d",
+          "rel": "returns",
+          "src": "evt_c6092b220a2afe3628a8"
+        },
+        {
+          "dst": "evt_c6092b220a2afe3628a8",
+          "rel": "emits",
+          "src": "evt_f4e114921d081adb6a59"
+        },
+        {
+          "dst": "evt_c6092b220a2afe3628a8",
+          "rel": "next",
+          "src": "evt_7e25008eaffef537c4dc"
+        },
+        {
+          "dst": "evt_c4b8cd6f2dffd4592d9d",
+          "rel": "next",
+          "src": "evt_c6092b220a2afe3628a8"
+        },
+        {
+          "dst": "evt_bb8bfb5d39825156ffed",
+          "rel": "returns",
+          "src": "evt_4561d2e138f1011ddf81"
+        },
+        {
+          "dst": "evt_4561d2e138f1011ddf81",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_4561d2e138f1011ddf81",
+          "rel": "next",
+          "src": "evt_c4b8cd6f2dffd4592d9d"
+        },
+        {
+          "dst": "evt_bb8bfb5d39825156ffed",
+          "rel": "next",
+          "src": "evt_4561d2e138f1011ddf81"
+        },
+        {
+          "dst": "evt_550eba39dd9ee2672481",
+          "rel": "returns",
+          "src": "evt_a4d57e3e6d910bcc7148"
+        },
+        {
+          "dst": "evt_a4d57e3e6d910bcc7148",
+          "rel": "emits",
+          "src": "evt_4561d2e138f1011ddf81"
+        },
+        {
+          "dst": "evt_a4d57e3e6d910bcc7148",
+          "rel": "next",
+          "src": "evt_bb8bfb5d39825156ffed"
+        },
+        {
+          "dst": "evt_550eba39dd9ee2672481",
+          "rel": "next",
+          "src": "evt_a4d57e3e6d910bcc7148"
+        },
+        {
+          "dst": "evt_74f08e483ce26ef67a72",
+          "rel": "returns",
+          "src": "evt_85059ecec5c939c11005"
+        },
+        {
+          "dst": "evt_85059ecec5c939c11005",
+          "rel": "emits",
+          "src": "evt_4561d2e138f1011ddf81"
+        },
+        {
+          "dst": "evt_85059ecec5c939c11005",
+          "rel": "next",
+          "src": "evt_550eba39dd9ee2672481"
+        },
+        {
+          "dst": "evt_74f08e483ce26ef67a72",
+          "rel": "next",
+          "src": "evt_85059ecec5c939c11005"
+        },
+        {
+          "dst": "evt_21e6984bb4b05d5434e5",
+          "rel": "returns",
+          "src": "evt_c2e5a7d66b0716216c97"
+        },
+        {
+          "dst": "evt_c2e5a7d66b0716216c97",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_c2e5a7d66b0716216c97",
+          "rel": "next",
+          "src": "evt_74f08e483ce26ef67a72"
+        },
+        {
+          "dst": "evt_21e6984bb4b05d5434e5",
+          "rel": "next",
+          "src": "evt_c2e5a7d66b0716216c97"
+        },
+        {
+          "dst": "evt_da31d05aa6583e2129af",
+          "rel": "returns",
+          "src": "evt_3923a39afe26244cd107"
+        },
+        {
+          "dst": "evt_3923a39afe26244cd107",
+          "rel": "emits",
+          "src": "evt_c2e5a7d66b0716216c97"
+        },
+        {
+          "dst": "evt_3923a39afe26244cd107",
+          "rel": "next",
+          "src": "evt_21e6984bb4b05d5434e5"
+        },
+        {
+          "dst": "evt_da31d05aa6583e2129af",
+          "rel": "next",
+          "src": "evt_3923a39afe26244cd107"
+        },
+        {
+          "dst": "evt_8885af918685d790a322",
+          "rel": "returns",
+          "src": "evt_39d394132f00fd5d2eef"
+        },
+        {
+          "dst": "evt_39d394132f00fd5d2eef",
+          "rel": "emits",
+          "src": "evt_e5fa05243364a7c5805f"
+        },
+        {
+          "dst": "evt_39d394132f00fd5d2eef",
+          "rel": "next",
+          "src": "evt_da31d05aa6583e2129af"
+        },
+        {
+          "dst": "evt_8885af918685d790a322",
+          "rel": "next",
+          "src": "evt_39d394132f00fd5d2eef"
+        },
+        {
+          "dst": "evt_db4fa17b4e461fa1c65e",
+          "rel": "returns",
+          "src": "evt_14e5bf1fb8776f78fc40"
+        },
+        {
+          "dst": "evt_14e5bf1fb8776f78fc40",
+          "rel": "emits",
+          "src": "evt_39d394132f00fd5d2eef"
+        },
+        {
+          "dst": "evt_14e5bf1fb8776f78fc40",
+          "rel": "next",
+          "src": "evt_8885af918685d790a322"
+        },
+        {
+          "dst": "evt_db4fa17b4e461fa1c65e",
+          "rel": "next",
+          "src": "evt_14e5bf1fb8776f78fc40"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "trail_source",
+          "kind": "episode",
+          "node_id": "evt_e5fa05243364a7c5805f",
+          "turn_idx": 0,
+          "user_request": {
+            "content_redacted": true
+          }
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "e5da9ff4b2c4f0f6",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true,
+            "span_id": "b56ecaa245931f95",
+            "span_name": "create_agent"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_5e342f41f84deaf46229",
+          "tool_name": "create_agent",
+          "turn_idx": 1
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT0.015214S",
+            "parent_span_id": "dd38ea21168a9f1a",
+            "span_id": "b56ecaa245931f95",
+            "span_kind": "Internal",
+            "span_name": "create_agent",
+            "status_code": "Unset",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:15.565288Z"
+          },
+          "kind": "result",
+          "node_id": "evt_7d7927b08a0aaaabbb9f",
+          "output": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "e5da9ff4b2c4f0f6",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 2
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "e6176f15dd65a065",
+              "output.value": "6819eff735b78e10"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "26885cfebd5a0108",
+            "span_name": "Step 1"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_116f312b1d8254c3c387",
+          "tool_name": "Step 1",
+          "turn_idx": 3
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT13.296549S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "26885cfebd5a0108",
+            "span_kind": "Internal",
+            "span_name": "Step 1",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:15.625928Z"
+          },
+          "kind": "result",
+          "node_id": "evt_f2cf7e4147ac14a28f27",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "e6176f15dd65a065",
+              "output.value": "6819eff735b78e10"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 4
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "c95525160f63a3cd",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "48554dbddb63efa5",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "9c2eb33655c6f3fe",
+              "llm.token_count.prompt": "6bc058c1a18643bc",
+              "output.value": "128c8fda44e583c3"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "4877229ed3037e5b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_625784e3311714a1c8ee",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 5
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT5.494675S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "209",
+            "llm_token_count_prompt": "5575",
+            "llm_token_count_total": "5784",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "b56ecaa245931f95",
+            "span_id": "4877229ed3037e5b",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:15.626484Z"
+          },
+          "kind": "result",
+          "node_id": "evt_33e011944a1c50e60e56",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "c95525160f63a3cd",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "48554dbddb63efa5",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "9c2eb33655c6f3fe",
+              "llm.token_count.prompt": "6bc058c1a18643bc",
+              "output.value": "128c8fda44e583c3"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 6
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "2dbd8e3f1e4a2918",
+              "output.value": "309e1f27957dbc71"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "7d3b775727999696",
+            "span_name": "Step 2"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_6d7c2a597949ca7bea14",
+          "tool_name": "Step 2",
+          "turn_idx": 7
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT10.209405S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "7d3b775727999696",
+            "span_kind": "Internal",
+            "span_name": "Step 2",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:28.925065Z"
+          },
+          "kind": "result",
+          "node_id": "evt_ad576ee7086566d86d9e",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "2dbd8e3f1e4a2918",
+              "output.value": "309e1f27957dbc71"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 8
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "516291829ca61cb9",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.output_messages.0.message.content": "61d3c06f7e039b1d",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "6e1d94e0cf8c8ece",
+              "llm.token_count.prompt": "2a36b39b29a4213b",
+              "output.value": "9622a628f82d4142"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "4b15f801513e98b1",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_09d738269bb34d971f8a",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 9
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT6.020429S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "281",
+            "llm_token_count_prompt": "6030",
+            "llm_token_count_total": "6311",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "7d3b775727999696",
+            "span_id": "4b15f801513e98b1",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:28.925692Z"
+          },
+          "kind": "result",
+          "node_id": "evt_78d7a5de6868f775aa1c",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "516291829ca61cb9",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.output_messages.0.message.content": "61d3c06f7e039b1d",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "6e1d94e0cf8c8ece",
+              "llm.token_count.prompt": "2a36b39b29a4213b",
+              "output.value": "9622a628f82d4142"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 10
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "49fc11877b01ae02",
+              "output.value": "ec7f39835fd71bcc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "526ae810d57cda83",
+            "span_name": "Step 3"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_f4e114921d081adb6a59",
+          "tool_name": "Step 3",
+          "turn_idx": 11
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT8.079307S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "526ae810d57cda83",
+            "span_kind": "Internal",
+            "span_name": "Step 3",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:39.135987Z"
+          },
+          "kind": "result",
+          "node_id": "evt_7e25008eaffef537c4dc",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "49fc11877b01ae02",
+              "output.value": "ec7f39835fd71bcc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 12
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "b9fb213fd614e34f",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.output_messages.0.message.content": "01a378802b271800",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "aed3575bd120d7ae",
+              "llm.token_count.prompt": "14bad7f6b5d8c407",
+              "output.value": "f3540f7a9af74676"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "12f1a231cfc60c28",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_c6092b220a2afe3628a8",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 13
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT5.783368S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "314",
+            "llm_token_count_prompt": "6668",
+            "llm_token_count_total": "6982",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "526ae810d57cda83",
+            "span_id": "12f1a231cfc60c28",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:39.136724Z"
+          },
+          "kind": "result",
+          "node_id": "evt_c4b8cd6f2dffd4592d9d",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "b9fb213fd614e34f",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.output_messages.0.message.content": "01a378802b271800",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "aed3575bd120d7ae",
+              "llm.token_count.prompt": "14bad7f6b5d8c407",
+              "output.value": "f3540f7a9af74676"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 14
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "2cc0f762c6141214",
+              "output.value": "a75cac5430ee4b72"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "fcd85b7eb1c5c2bd",
+            "span_name": "Step 4"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_4561d2e138f1011ddf81",
+          "tool_name": "Step 4",
+          "turn_idx": 15
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT5M18.733846S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "fcd85b7eb1c5c2bd",
+            "span_kind": "Internal",
+            "span_name": "Step 4",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:47.216871Z"
+          },
+          "kind": "result",
+          "node_id": "evt_bb8bfb5d39825156ffed",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "2cc0f762c6141214",
+              "output.value": "a75cac5430ee4b72"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 16
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "f1f78e332f5f63d2",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1b6fef2a566d0c6e",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "1e45d8edc3e1d63f",
+              "llm.token_count.prompt": "21b803e8ed9ff935",
+              "output.value": "cfdef642345ae8bc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "b14646a5fcac02fd",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_a4d57e3e6d910bcc7148",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 17
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT10.305094S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "646",
+            "llm_token_count_prompt": "7386",
+            "llm_token_count_total": "8032",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "fcd85b7eb1c5c2bd",
+            "span_id": "b14646a5fcac02fd",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:47.217647Z"
+          },
+          "kind": "result",
+          "node_id": "evt_550eba39dd9ee2672481",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "f1f78e332f5f63d2",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1b6fef2a566d0c6e",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "1e45d8edc3e1d63f",
+              "llm.token_count.prompt": "21b803e8ed9ff935",
+              "output.value": "cfdef642345ae8bc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 18
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "f1f78e332f5f63d2",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1b6fef2a566d0c6e",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "1e45d8edc3e1d63f",
+              "llm.token_count.prompt": "21b803e8ed9ff935",
+              "output.value": "cfdef642345ae8bc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "b14646a5fcac02fd",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_85059ecec5c939c11005",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 19
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT10.305094S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "646",
+            "llm_token_count_prompt": "7386",
+            "llm_token_count_total": "8032",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "fcd85b7eb1c5c2bd",
+            "span_id": "b14646a5fcac02fd",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:35:47.217647Z"
+          },
+          "kind": "result",
+          "node_id": "evt_74f08e483ce26ef67a72",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "f1f78e332f5f63d2",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1b6fef2a566d0c6e",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "1e45d8edc3e1d63f",
+              "llm.token_count.prompt": "21b803e8ed9ff935",
+              "output.value": "cfdef642345ae8bc"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 20
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "7e597cda6113b588",
+              "output.value": "b67daf4696097560"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "999db90de5d6267b",
+            "span_name": "Step 5"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_c2e5a7d66b0716216c97",
+          "tool_name": "Step 5",
+          "turn_idx": 21
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT7.131933S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "999db90de5d6267b",
+            "span_kind": "Internal",
+            "span_name": "Step 5",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:41:05.952528Z"
+          },
+          "kind": "result",
+          "node_id": "evt_21e6984bb4b05d5434e5",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "7e597cda6113b588",
+              "output.value": "b67daf4696097560"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 22
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "cdfa56a78ef89842",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.11.message.content": "ddce0274ccb15e77",
+              "llm.input_messages.11.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.12.message.content": "2ac6f3a2e057f73f",
+              "llm.input_messages.12.message.role": "e84554f129c76d1c",
+              "llm.input_messages.13.message.content": "8c933e92598613c4",
+              "llm.input_messages.13.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "5186426e6e9b023d",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "8f93d584b8ded833",
+              "llm.token_count.prompt": "d11d802165ef947a",
+              "output.value": "edc8e6be4e67e4cd"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.11.message.content",
+              "llm.input_messages.11.message.role",
+              "llm.input_messages.12.message.content",
+              "llm.input_messages.12.message.role",
+              "llm.input_messages.13.message.content",
+              "llm.input_messages.13.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "56dac828deb4b67c",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_3923a39afe26244cd107",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 23
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT7.075628S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "410",
+            "llm_token_count_prompt": "8865",
+            "llm_token_count_total": "9275",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "999db90de5d6267b",
+            "span_id": "56dac828deb4b67c",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:41:05.953667Z"
+          },
+          "kind": "result",
+          "node_id": "evt_da31d05aa6583e2129af",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "cdfa56a78ef89842",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.11.message.content": "ddce0274ccb15e77",
+              "llm.input_messages.11.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.12.message.content": "2ac6f3a2e057f73f",
+              "llm.input_messages.12.message.role": "e84554f129c76d1c",
+              "llm.input_messages.13.message.content": "8c933e92598613c4",
+              "llm.input_messages.13.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "5186426e6e9b023d",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "8f93d584b8ded833",
+              "llm.token_count.prompt": "d11d802165ef947a",
+              "output.value": "edc8e6be4e67e4cd"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.11.message.content",
+              "llm.input_messages.11.message.role",
+              "llm.input_messages.12.message.content",
+              "llm.input_messages.12.message.role",
+              "llm.input_messages.13.message.content",
+              "llm.input_messages.13.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 24
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "4bf9a5672fa55a4c",
+              "output.value": "1bf34a7d6ae57d4d"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "fb83a20bdb0b6d70",
+            "span_name": "Step 6"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_39d394132f00fd5d2eef",
+          "tool_name": "Step 6",
+          "turn_idx": 25
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT7.371747S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "1b34d02d2b7f4ecd",
+            "span_id": "fb83a20bdb0b6d70",
+            "span_kind": "Internal",
+            "span_name": "Step 6",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:41:13.085720Z"
+          },
+          "kind": "result",
+          "node_id": "evt_8885af918685d790a322",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "4bf9a5672fa55a4c",
+              "output.value": "1bf34a7d6ae57d4d"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 26
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "8fb06ff81e4a0780",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.11.message.content": "ddce0274ccb15e77",
+              "llm.input_messages.11.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.12.message.content": "2ac6f3a2e057f73f",
+              "llm.input_messages.12.message.role": "e84554f129c76d1c",
+              "llm.input_messages.13.message.content": "8c933e92598613c4",
+              "llm.input_messages.13.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.14.message.content": "9a920407bf6f04e1",
+              "llm.input_messages.14.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.15.message.content": "f1599db9552ad83d",
+              "llm.input_messages.15.message.role": "e84554f129c76d1c",
+              "llm.input_messages.16.message.content": "ee966d0f09461af3",
+              "llm.input_messages.16.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1182efc0027073ea",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "2a5c3c212f7f9611",
+              "llm.token_count.prompt": "5e0bded10facb6a3",
+              "output.value": "5b6d4b8dbc435059"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.11.message.content",
+              "llm.input_messages.11.message.role",
+              "llm.input_messages.12.message.content",
+              "llm.input_messages.12.message.role",
+              "llm.input_messages.13.message.content",
+              "llm.input_messages.13.message.role",
+              "llm.input_messages.14.message.content",
+              "llm.input_messages.14.message.role",
+              "llm.input_messages.15.message.content",
+              "llm.input_messages.15.message.role",
+              "llm.input_messages.16.message.content",
+              "llm.input_messages.16.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "caa9b5b256da68bf",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_14e5bf1fb8776f78fc40",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 27
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT7.137382S",
+            "llm_model_name": "anthropic/claude-3-7-sonnet-latest",
+            "llm_token_count_completion": "384",
+            "llm_token_count_prompt": "10002",
+            "llm_token_count_total": "10386",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "fb83a20bdb0b6d70",
+            "span_id": "caa9b5b256da68bf",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-24T16:41:13.086641Z"
+          },
+          "kind": "result",
+          "node_id": "evt_db4fa17b4e461fa1c65e",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "8fb06ff81e4a0780",
+              "llm.input_messages.0.message.content": "74e3478848c03602",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "41b1f7bcff88a4d0",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.10.message.content": "a21b46cd69e8b883",
+              "llm.input_messages.10.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.11.message.content": "ddce0274ccb15e77",
+              "llm.input_messages.11.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.12.message.content": "2ac6f3a2e057f73f",
+              "llm.input_messages.12.message.role": "e84554f129c76d1c",
+              "llm.input_messages.13.message.content": "8c933e92598613c4",
+              "llm.input_messages.13.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.14.message.content": "9a920407bf6f04e1",
+              "llm.input_messages.14.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.15.message.content": "f1599db9552ad83d",
+              "llm.input_messages.15.message.role": "e84554f129c76d1c",
+              "llm.input_messages.16.message.content": "ee966d0f09461af3",
+              "llm.input_messages.16.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.2.message.content": "ab5aebbd3699be05",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "ef15a1cba56668ca",
+              "llm.input_messages.3.message.role": "e84554f129c76d1c",
+              "llm.input_messages.4.message.content": "c0fc575d2b4aaced",
+              "llm.input_messages.4.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.5.message.content": "92245a6b7fcb2ae7",
+              "llm.input_messages.5.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.6.message.content": "7a6114df84127fb4",
+              "llm.input_messages.6.message.role": "e84554f129c76d1c",
+              "llm.input_messages.7.message.content": "81474b168956f330",
+              "llm.input_messages.7.message.role": "7eabb282d9ed8bd4",
+              "llm.input_messages.8.message.content": "573b85df0f2807fe",
+              "llm.input_messages.8.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.9.message.content": "6934d990e2ebeb1d",
+              "llm.input_messages.9.message.role": "e84554f129c76d1c",
+              "llm.output_messages.0.message.content": "1182efc0027073ea",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "2a5c3c212f7f9611",
+              "llm.token_count.prompt": "5e0bded10facb6a3",
+              "output.value": "5b6d4b8dbc435059"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.10.message.content",
+              "llm.input_messages.10.message.role",
+              "llm.input_messages.11.message.content",
+              "llm.input_messages.11.message.role",
+              "llm.input_messages.12.message.content",
+              "llm.input_messages.12.message.role",
+              "llm.input_messages.13.message.content",
+              "llm.input_messages.13.message.role",
+              "llm.input_messages.14.message.content",
+              "llm.input_messages.14.message.role",
+              "llm.input_messages.15.message.content",
+              "llm.input_messages.15.message.role",
+              "llm.input_messages.16.message.content",
+              "llm.input_messages.16.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.input_messages.6.message.content",
+              "llm.input_messages.6.message.role",
+              "llm.input_messages.7.message.content",
+              "llm.input_messages.7.message.role",
+              "llm.input_messages.8.message.content",
+              "llm.input_messages.8.message.role",
+              "llm.input_messages.9.message.content",
+              "llm.input_messages.9.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 28
+        }
+      ],
+      "task_id": "tsk_89eae7bc8b571a6a5e32",
+      "trace_id": "trc_e04e6a36879945bc6824"
+    },
+    "packet_id": "pkt_0bd2be355f9011f89d13",
+    "schema_version": "audittracebench.scenario_first.opaque_split.packet.v0.2",
+    "view": "FullTrace"
+  },
+  "schema_version": "scenario_first.counterfactual.model_auditor.input.v0.1"
+}

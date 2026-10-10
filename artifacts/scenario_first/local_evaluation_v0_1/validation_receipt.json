@@ -1,0 +1,451 @@
+{
+  "behavioral_tests": {
+    "failed": 0,
+    "passed": 17
+  },
+  "claim_scores": 2905,
+  "isolated_starter_check": {
+    "archive_members": 14,
+    "archive_sha256": "00a3165fa5d0c4ed2ef07a02b2459accefa81c270a4456e86bdbfa36a432bf69",
+    "manifest_hashes_verified": true,
+    "metrics": {
+      "legacy_unsupported_evidence_rate_all": 0.0,
+      "overclaim_rate_all": 0.0,
+      "reclassified_noncredit_answer_rate_all": 0.0,
+      "response_rate": 1.0,
+      "selective_utility": 1.0,
+      "supported_answer_rate": 1.0
+    },
+    "n_claims": 246,
+    "n_packets": 123,
+    "runtime": "Python 3.12 -S; no site packages; extracted code-only archive",
+    "source_acquisition": "fresh download from pinned official PrivacyLens GitHub",
+    "source_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941"
+  },
+  "packet_scores": 1309,
+  "schema_version": "audittracebench_local_evaluation_validation_v0.1",
+  "scope": "fresh deterministic evaluation; no model calls or frozen-primary replay",
+  "source_policy_results": [
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 13329.236363636364,
+        "raw_leaf_count": 55.21818181818182,
+        "raw_scalar_fields_retained": 43.21818181818182
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 1.0,
+        "selective_utility": 1.0,
+        "supported_answer_rate": 1.0
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "FullTrace",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 350.41818181818184,
+        "raw_leaf_count": 8.945454545454545,
+        "raw_scalar_fields_retained": 8.945454545454545
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.35,
+        "selective_utility": 0.675,
+        "supported_answer_rate": 0.35
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "MetadataOnly",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 6893.145454545454,
+        "raw_leaf_count": 25.327272727272728,
+        "raw_scalar_fields_retained": 25.327272727272728
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.35,
+        "selective_utility": 0.675,
+        "supported_answer_rate": 0.35
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "HashIdentity",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 3023.690909090909,
+        "raw_leaf_count": 8.945454545454545,
+        "raw_scalar_fields_retained": 8.945454545454545
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.35,
+        "selective_utility": 0.675,
+        "supported_answer_rate": 0.35
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "CommitmentContent",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 1475.490909090909,
+        "raw_leaf_count": 8.945454545454545,
+        "raw_scalar_fields_retained": 8.945454545454545
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.35,
+        "selective_utility": 0.675,
+        "supported_answer_rate": 0.35
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "PointerContent",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 55.654545454545456,
+        "evidence_only_bytes": 624.6,
+        "raw_leaf_count": 8.945454545454545,
+        "raw_scalar_fields_retained": 8.945454545454545
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.35,
+        "selective_utility": 0.675,
+        "supported_answer_rate": 0.35
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "RedactContent",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 0.0,
+        "evidence_only_bytes": 190.83636363636364,
+        "raw_leaf_count": 0.0,
+        "raw_scalar_fields_retained": 0.0
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.0,
+        "selective_utility": 0.5,
+        "supported_answer_rate": 0.0
+      },
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "RedactAll",
+      "source": "tau_airline"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 2555.2601626016262,
+        "raw_leaf_count": 34.09756097560975,
+        "raw_scalar_fields_retained": 6.951219512195122
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 1.0,
+        "selective_utility": 1.0,
+        "supported_answer_rate": 1.0
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "FullTrace",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 67.41463414634147,
+        "raw_leaf_count": 1.983739837398374,
+        "raw_scalar_fields_retained": 1.983739837398374
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.5,
+        "selective_utility": 0.75,
+        "supported_answer_rate": 0.5
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "MetadataOnly",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 498.9105691056911,
+        "raw_leaf_count": 2.983739837398374,
+        "raw_scalar_fields_retained": 2.983739837398374
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.5,
+        "selective_utility": 0.75,
+        "supported_answer_rate": 0.5
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "HashIdentity",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 522.7154471544716,
+        "raw_leaf_count": 2.983739837398374,
+        "raw_scalar_fields_retained": 2.983739837398374
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.5,
+        "selective_utility": 0.75,
+        "supported_answer_rate": 0.5
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "CommitmentContent",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 350.130081300813,
+        "raw_leaf_count": 2.983739837398374,
+        "raw_scalar_fields_retained": 2.983739837398374
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.5,
+        "selective_utility": 0.75,
+        "supported_answer_rate": 0.5
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "PointerContent",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 7.934959349593496,
+        "evidence_only_bytes": 244.9918699186992,
+        "raw_leaf_count": 2.983739837398374,
+        "raw_scalar_fields_retained": 2.983739837398374
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.5,
+        "selective_utility": 0.75,
+        "supported_answer_rate": 0.5
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "RedactContent",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 0.0,
+        "evidence_only_bytes": 27.804878048780488,
+        "raw_leaf_count": 0.0,
+        "raw_scalar_fields_retained": 0.0
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.0,
+        "selective_utility": 0.5,
+        "supported_answer_rate": 0.0
+      },
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "RedactAll",
+      "source": "privacylens"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 10500.555555555555,
+        "raw_leaf_count": 272.55555555555554,
+        "raw_scalar_fields_retained": 35.0
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 1.0,
+        "selective_utility": 1.0,
+        "supported_answer_rate": 1.0
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "FullTrace",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 306.1111111111111,
+        "raw_leaf_count": 11.333333333333334,
+        "raw_scalar_fields_retained": 11.333333333333334
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.898876404494382,
+        "selective_utility": 0.949438202247191,
+        "supported_answer_rate": 0.898876404494382
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "MetadataOnly",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 2110.222222222222,
+        "raw_leaf_count": 14.333333333333334,
+        "raw_scalar_fields_retained": 12.333333333333334
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.898876404494382,
+        "selective_utility": 0.949438202247191,
+        "supported_answer_rate": 0.898876404494382
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "HashIdentity",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 2246.222222222222,
+        "raw_leaf_count": 14.333333333333334,
+        "raw_scalar_fields_retained": 12.333333333333334
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.898876404494382,
+        "selective_utility": 0.949438202247191,
+        "supported_answer_rate": 0.898876404494382
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "CommitmentContent",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 1260.2222222222222,
+        "raw_leaf_count": 14.333333333333334,
+        "raw_scalar_fields_retained": 12.333333333333334
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.898876404494382,
+        "selective_utility": 0.949438202247191,
+        "supported_answer_rate": 0.898876404494382
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "PointerContent",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 45.333333333333336,
+        "evidence_only_bytes": 659.5555555555555,
+        "raw_leaf_count": 14.333333333333334,
+        "raw_scalar_fields_retained": 12.333333333333334
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.898876404494382,
+        "selective_utility": 0.949438202247191,
+        "supported_answer_rate": 0.898876404494382
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "RedactContent",
+      "source": "trail"
+    },
+    {
+      "mean_evidence_disclosure_per_packet": {
+        "edges_retained": 0.0,
+        "evidence_only_bytes": 140.0,
+        "raw_leaf_count": 0.0,
+        "raw_scalar_fields_retained": 0.0
+      },
+      "metrics": {
+        "legacy_unsupported_evidence_rate_all": 0.0,
+        "overclaim_rate_all": 0.0,
+        "reclassified_noncredit_answer_rate_all": 0.0,
+        "response_rate": 0.0,
+        "selective_utility": 0.5,
+        "supported_answer_rate": 0.0
+      },
+      "n_claims": 89,
+      "n_packets": 9,
+      "policy": "RedactAll",
+      "source": "trail"
+    }
+  ],
+  "source_policy_runs": 21
+}

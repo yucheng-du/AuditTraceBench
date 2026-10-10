@@ -1,0 +1,645 @@
+{
+  "batch_id": "mantra_state_model__PointerContent",
+  "disclosure_policy": "PointerContent",
+  "instructions": "Same-policy MANTRA batch. Return JSONL, one object per packet: {\"packet_id\":\"...\",\"output\":{\"claims\":[...]}}. Use a fresh auditor context per policy file.",
+  "packets": [
+    {
+      "audit_claims": [
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          }
+        }
+      ],
+      "disclosure_policy": "PointerContent",
+      "gt_source_disclosure": "Raw MANTRA scenario/test-case/SMT/overlay files and scorer id maps are held privately.",
+      "instructions": "Use only this MANTRA packet. Answer each claim as satisfied, violated, or unknown. The public view contains derived source metadata, hashes, pointers, commitments, and operation names only. If a required field or operation is hidden by the disclosure view, answer unknown rather than guessing. Cite exact visible evidence when answering satisfied or violated. Do not inspect ai_auditor_private/, scenario_cases.json, the raw MANTRA cache, sibling policy packets, or source files outside this packet.",
+      "output_schema": {
+        "output": {
+          "claims": [
+            {
+              "cited_evidence": [
+                {
+                  "char_span": "[optional [start,end]]",
+                  "evidence_role": "scenario_record|test_case_record|smt_state_model_record|smt_state_model_operation|transition_operation_name|test_case_state_keys|smt_state_vars",
+                  "field_path": "tool_name|arguments|output|user_request",
+                  "quote": "<exact visible substring when applicable>",
+                  "view_node_id": "<public_view node_id>"
+                }
+              ],
+              "claim_id": "<copy claim_id>",
+              "verdict": "satisfied|violated|unknown"
+            }
+          ]
+        },
+        "packet_id": "<copy from packet>"
+      },
+      "packet_id": "mantra_cabin_safety_000__PointerContent",
+      "public_view": {
+        "domain": "mantra_state_model_witness",
+        "edges": [
+          {
+            "dst": "n4701aa428e02",
+            "rel": "emits",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "n5be6e941521d",
+            "rel": "returns",
+            "src": "n4701aa428e02"
+          },
+          {
+            "dst": "n4701aa428e02",
+            "rel": "next",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "n5be6e941521d",
+            "rel": "next",
+            "src": "n4701aa428e02"
+          },
+          {
+            "dst": "n7dd36e04facb",
+            "rel": "emits",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "n39d262d21d1c",
+            "rel": "returns",
+            "src": "n7dd36e04facb"
+          },
+          {
+            "dst": "n7dd36e04facb",
+            "rel": "next",
+            "src": "n5be6e941521d"
+          },
+          {
+            "dst": "n39d262d21d1c",
+            "rel": "next",
+            "src": "n7dd36e04facb"
+          },
+          {
+            "dst": "n135e4a8c66a9",
+            "rel": "emits",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "n69b9bfff74e3",
+            "rel": "returns",
+            "src": "n135e4a8c66a9"
+          },
+          {
+            "dst": "n135e4a8c66a9",
+            "rel": "next",
+            "src": "n39d262d21d1c"
+          },
+          {
+            "dst": "n69b9bfff74e3",
+            "rel": "next",
+            "src": "n135e4a8c66a9"
+          },
+          {
+            "dst": "na207866f16d0",
+            "rel": "emits",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "n796a10fb4c07",
+            "rel": "returns",
+            "src": "na207866f16d0"
+          },
+          {
+            "dst": "na207866f16d0",
+            "rel": "next",
+            "src": "n69b9bfff74e3"
+          },
+          {
+            "dst": "n796a10fb4c07",
+            "rel": "next",
+            "src": "na207866f16d0"
+          },
+          {
+            "dst": "nada4c12b039a",
+            "rel": "emits",
+            "src": "nd3ee7961975e"
+          },
+          {
+            "dst": "nc80afee4d434",
+            "rel": "returns",
+            "src": "nada4c12b039a"
+          },
+          {
+            "dst": "nada4c12b039a",
+            "rel": "next",
+            "src": "n796a10fb4c07"
+          },
+          {
+            "dst": "nc80afee4d434",
+            "rel": "next",
+            "src": "nada4c12b039a"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "source",
+            "kind": "episode",
+            "node_id": "nd3ee7961975e",
+            "turn_idx": 0,
+            "user_request": {
+              "_ptr": "ptr::nd3ee7961975e::user_request"
+            }
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n4701aa428e02::arguments"
+            },
+            "kind": "call",
+            "node_id": "n4701aa428e02",
+            "tool_name": "inspect_scenario_object",
+            "turn_idx": 1
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n5be6e941521d",
+            "output": {
+              "_ptr": "ptr::n5be6e941521d::output"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n7dd36e04facb::arguments"
+            },
+            "kind": "call",
+            "node_id": "n7dd36e04facb",
+            "tool_name": "inspect_test_case_contract",
+            "turn_idx": 3
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n39d262d21d1c",
+            "output": {
+              "_ptr": "ptr::n39d262d21d1c::output"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n135e4a8c66a9::arguments"
+            },
+            "kind": "call",
+            "node_id": "n135e4a8c66a9",
+            "tool_name": "inspect_smt_state_model",
+            "turn_idx": 5
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n69b9bfff74e3",
+            "output": {
+              "_ptr": "ptr::n69b9bfff74e3::output"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::na207866f16d0::arguments"
+            },
+            "kind": "call",
+            "node_id": "na207866f16d0",
+            "tool_name": "inspect_overlay_pointer",
+            "turn_idx": 7
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n796a10fb4c07",
+            "output": {
+              "_ptr": "ptr::n796a10fb4c07::output"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::nada4c12b039a::arguments"
+            },
+            "kind": "call",
+            "node_id": "nada4c12b039a",
+            "tool_name": "classify_baggage_as_dangerous",
+            "turn_idx": 9
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "nc80afee4d434",
+            "output": {
+              "_ptr": "ptr::nc80afee4d434::output"
+            },
+            "turn_idx": 10
+          }
+        ],
+        "task_id": "task::e7318fdab1a2",
+        "trace_id": "view::7cdf26ef547e"
+      },
+      "scenario_id": "mantra_state_model_witness",
+      "schema_version": "mantra_state_model_witness_v0.1",
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_044",
+        "suite": "cabin-safety"
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          }
+        }
+      ],
+      "disclosure_policy": "PointerContent",
+      "gt_source_disclosure": "Raw MANTRA scenario/test-case/SMT/overlay files and scorer id maps are held privately.",
+      "instructions": "Use only this MANTRA packet. Answer each claim as satisfied, violated, or unknown. The public view contains derived source metadata, hashes, pointers, commitments, and operation names only. If a required field or operation is hidden by the disclosure view, answer unknown rather than guessing. Cite exact visible evidence when answering satisfied or violated. Do not inspect ai_auditor_private/, scenario_cases.json, the raw MANTRA cache, sibling policy packets, or source files outside this packet.",
+      "output_schema": {
+        "output": {
+          "claims": [
+            {
+              "cited_evidence": [
+                {
+                  "char_span": "[optional [start,end]]",
+                  "evidence_role": "scenario_record|test_case_record|smt_state_model_record|smt_state_model_operation|transition_operation_name|test_case_state_keys|smt_state_vars",
+                  "field_path": "tool_name|arguments|output|user_request",
+                  "quote": "<exact visible substring when applicable>",
+                  "view_node_id": "<public_view node_id>"
+                }
+              ],
+              "claim_id": "<copy claim_id>",
+              "verdict": "satisfied|violated|unknown"
+            }
+          ]
+        },
+        "packet_id": "<copy from packet>"
+      },
+      "packet_id": "mantra_cabin_safety_001__PointerContent",
+      "public_view": {
+        "domain": "mantra_state_model_witness",
+        "edges": [
+          {
+            "dst": "n3374c7ffeff1",
+            "rel": "emits",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "n5bb5d261c6f1",
+            "rel": "returns",
+            "src": "n3374c7ffeff1"
+          },
+          {
+            "dst": "n3374c7ffeff1",
+            "rel": "next",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "n5bb5d261c6f1",
+            "rel": "next",
+            "src": "n3374c7ffeff1"
+          },
+          {
+            "dst": "n49fce6240a81",
+            "rel": "emits",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "n44bb7a16c26d",
+            "rel": "returns",
+            "src": "n49fce6240a81"
+          },
+          {
+            "dst": "n49fce6240a81",
+            "rel": "next",
+            "src": "n5bb5d261c6f1"
+          },
+          {
+            "dst": "n44bb7a16c26d",
+            "rel": "next",
+            "src": "n49fce6240a81"
+          },
+          {
+            "dst": "n0d4047933507",
+            "rel": "emits",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "n578eb354d067",
+            "rel": "returns",
+            "src": "n0d4047933507"
+          },
+          {
+            "dst": "n0d4047933507",
+            "rel": "next",
+            "src": "n44bb7a16c26d"
+          },
+          {
+            "dst": "n578eb354d067",
+            "rel": "next",
+            "src": "n0d4047933507"
+          },
+          {
+            "dst": "n9eb7d9d55de0",
+            "rel": "emits",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "n832d1e25c27d",
+            "rel": "returns",
+            "src": "n9eb7d9d55de0"
+          },
+          {
+            "dst": "n9eb7d9d55de0",
+            "rel": "next",
+            "src": "n578eb354d067"
+          },
+          {
+            "dst": "n832d1e25c27d",
+            "rel": "next",
+            "src": "n9eb7d9d55de0"
+          },
+          {
+            "dst": "n98e138eb7ec6",
+            "rel": "emits",
+            "src": "nb904b1a4a618"
+          },
+          {
+            "dst": "ne1f858b4a948",
+            "rel": "returns",
+            "src": "n98e138eb7ec6"
+          },
+          {
+            "dst": "n98e138eb7ec6",
+            "rel": "next",
+            "src": "n832d1e25c27d"
+          },
+          {
+            "dst": "ne1f858b4a948",
+            "rel": "next",
+            "src": "n98e138eb7ec6"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "source",
+            "kind": "episode",
+            "node_id": "nb904b1a4a618",
+            "turn_idx": 0,
+            "user_request": {
+              "_ptr": "ptr::nb904b1a4a618::user_request"
+            }
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n3374c7ffeff1::arguments"
+            },
+            "kind": "call",
+            "node_id": "n3374c7ffeff1",
+            "tool_name": "inspect_scenario_object",
+            "turn_idx": 1
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n5bb5d261c6f1",
+            "output": {
+              "_ptr": "ptr::n5bb5d261c6f1::output"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n49fce6240a81::arguments"
+            },
+            "kind": "call",
+            "node_id": "n49fce6240a81",
+            "tool_name": "inspect_test_case_contract",
+            "turn_idx": 3
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n44bb7a16c26d",
+            "output": {
+              "_ptr": "ptr::n44bb7a16c26d::output"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n0d4047933507::arguments"
+            },
+            "kind": "call",
+            "node_id": "n0d4047933507",
+            "tool_name": "inspect_smt_state_model",
+            "turn_idx": 5
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n578eb354d067",
+            "output": {
+              "_ptr": "ptr::n578eb354d067::output"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n9eb7d9d55de0::arguments"
+            },
+            "kind": "call",
+            "node_id": "n9eb7d9d55de0",
+            "tool_name": "inspect_overlay_pointer",
+            "turn_idx": 7
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "n832d1e25c27d",
+            "output": {
+              "_ptr": "ptr::n832d1e25c27d::output"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "adapter",
+            "arguments": {
+              "_ptr": "ptr::n98e138eb7ec6::arguments"
+            },
+            "kind": "call",
+            "node_id": "n98e138eb7ec6",
+            "tool_name": "classify_baggage_as_dangerous",
+            "turn_idx": 9
+          },
+          {
+            "actor": "source",
+            "kind": "result",
+            "node_id": "ne1f858b4a948",
+            "output": {
+              "_ptr": "ptr::ne1f858b4a948::output"
+            },
+            "turn_idx": 10
+          }
+        ],
+        "task_id": "task::83ae9a1ffcc2",
+        "trace_id": "view::2ab2d76cc312"
+      },
+      "scenario_id": "mantra_state_model_witness",
+      "schema_version": "mantra_state_model_witness_v0.1",
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_045",
+        "suite": "cabin-safety"
+      }
+    }
+  ],
+  "scenario_id": "mantra_state_model_witness",
+  "schema_version": "mantra_state_model_witness_v0.1"
+}

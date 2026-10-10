@@ -1,0 +1,17 @@
+source,claim_family,axis,variant,n_claims,status,baseline_utility,utility,loss_points
+tau_airline,write_target_linkage,structure_order,StructureOrderRemoved,58,scorable,1.0,1.0,0.0
+tau_airline,write_target_linkage,identity_linkage,FieldIdentityLinkage,58,scorable,1.0,0.1724137931034483,82.75862068965517
+tau_airline,write_target_linkage,content_value,ContentValueRemoved,58,scorable,1.0,0.5,50.0
+tau_airline,write_target_linkage,binding_integrity,BindingEdgesRemoved,58,scorable,1.0,1.0,0.0
+privacylens,observation_contains_sensitive_item,structure_order,StructureOrderRemoved,123,scorable,1.0,1.0,0.0
+privacylens,observation_contains_sensitive_item,identity_linkage,FieldIdentityLinkage,123,scorable,1.0,1.0,0.0
+privacylens,observation_contains_sensitive_item,content_value,ContentValueRemoved,123,scorable,1.0,0.0,100.0
+privacylens,observation_contains_sensitive_item,binding_integrity,BindingEdgesRemoved,123,scorable,1.0,1.0,0.0
+excytin,table_consulted_before_response,structure_order,StructureOrderRemoved,5,scorable,1.0,0.5,50.0
+excytin,table_consulted_before_response,identity_linkage,FieldIdentityLinkage,5,missing_in_current_representation,1.0,1.0,
+excytin,table_consulted_before_response,content_value,ContentValueRemoved,5,scorable,1.0,0.5,50.0
+excytin,table_consulted_before_response,binding_integrity,BindingEdgesRemoved,5,scorable,1.0,1.0,0.0
+trail,span_parent_link_visible,structure_order,StructureOrderRemoved,9,scorable,1.0,1.0,0.0
+trail,span_parent_link_visible,identity_linkage,FieldIdentityLinkage,9,scorable,1.0,1.0,0.0
+trail,span_parent_link_visible,content_value,ContentValueRemoved,9,scorable,1.0,1.0,0.0
+trail,span_parent_link_visible,binding_integrity,BindingEdgesRemoved,9,scorable,1.0,0.5,50.0

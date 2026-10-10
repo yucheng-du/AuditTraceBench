@@ -1,0 +1,48 @@
+{
+  "auditor": "gpt-6-astra/ultra",
+  "metric": "strict_supported_answer_rate",
+  "rows": [
+    {
+      "GeneralPublicLLM": 0.8333333333333334,
+      "LexicalNgram": 0.20833333333333334,
+      "RosterFirst": 0.75,
+      "budget_fraction": 0.5,
+      "source": "tau_airline"
+    },
+    {
+      "GeneralPublicLLM": 0.5555555555555556,
+      "LexicalNgram": 0.16666666666666666,
+      "RosterFirst": 0.5,
+      "budget_fraction": 0.5,
+      "source": "privacylens"
+    },
+    {
+      "GeneralPublicLLM": 0.9914529914529915,
+      "LexicalNgram": 0.7548476215142882,
+      "RosterFirst": 0.0,
+      "budget_fraction": 0.5,
+      "source": "trail"
+    },
+    {
+      "GeneralPublicLLM": 1.0,
+      "LexicalNgram": 0.125,
+      "RosterFirst": 1.0,
+      "budget_fraction": 1.0,
+      "source": "tau_airline"
+    },
+    {
+      "GeneralPublicLLM": 0.7777777777777778,
+      "LexicalNgram": 0.3888888888888889,
+      "RosterFirst": 0.5,
+      "budget_fraction": 1.0,
+      "source": "privacylens"
+    },
+    {
+      "GeneralPublicLLM": 1.0,
+      "LexicalNgram": 0.7871708538375205,
+      "RosterFirst": 0.877423810757144,
+      "budget_fraction": 1.0,
+      "source": "trail"
+    }
+  ]
+}

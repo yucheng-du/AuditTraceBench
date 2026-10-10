@@ -1,0 +1,84 @@
+{
+  "$id": "scenario_first.counterfactual.model_auditor.response_schema.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "claims": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "cited_evidence": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "evidence_role": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "field_path": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "quote": {
+                      "minLength": 1,
+                      "type": "string"
+                    },
+                    "view_node_id": {
+                      "minLength": 1,
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "evidence_role",
+                    "view_node_id",
+                    "field_path",
+                    "quote"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "claim_id": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "verdict": {
+                "enum": [
+                  "satisfied",
+                  "violated",
+                  "unknown"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "claim_id",
+              "verdict",
+              "cited_evidence"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "claims"
+      ],
+      "type": "object"
+    },
+    "packet_id": {
+      "pattern": "^pkt_[0-9a-f]{20}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "packet_id",
+    "output"
+  ],
+  "type": "object"
+}

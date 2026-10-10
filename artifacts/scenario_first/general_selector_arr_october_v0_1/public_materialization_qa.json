@@ -1,0 +1,73 @@
+{
+  "auditor_batches": 60,
+  "auditor_packets": 180,
+  "budget_violations": 0,
+  "duplicate_auditor_packets": 0,
+  "mean_costs": [
+    {
+      "budget_fraction": 0.5,
+      "canonical_view_bytes": 3480.5333333333333,
+      "disclosed_evidence_leaf_count": 60.43333333333333,
+      "method": "GeneralPublicLLM"
+    },
+    {
+      "budget_fraction": 1.0,
+      "canonical_view_bytes": 5894.033333333334,
+      "disclosed_evidence_leaf_count": 103.63333333333334,
+      "method": "GeneralPublicLLM"
+    },
+    {
+      "budget_fraction": 0.5,
+      "canonical_view_bytes": 3396.9,
+      "disclosed_evidence_leaf_count": 47.233333333333334,
+      "method": "LexicalNgram"
+    },
+    {
+      "budget_fraction": 1.0,
+      "canonical_view_bytes": 5816.4,
+      "disclosed_evidence_leaf_count": 85.33333333333333,
+      "method": "LexicalNgram"
+    },
+    {
+      "budget_fraction": 0.5,
+      "canonical_view_bytes": 2397.5,
+      "disclosed_evidence_leaf_count": 26.2,
+      "method": "NativeQueryAware"
+    },
+    {
+      "budget_fraction": 1.0,
+      "canonical_view_bytes": 2420.366666666667,
+      "disclosed_evidence_leaf_count": 26.533333333333335,
+      "method": "NativeQueryAware"
+    },
+    {
+      "budget_fraction": 0.5,
+      "canonical_view_bytes": 3108.866666666667,
+      "disclosed_evidence_leaf_count": 62.333333333333336,
+      "method": "RosterFirst"
+    },
+    {
+      "budget_fraction": 1.0,
+      "canonical_view_bytes": 5787.033333333334,
+      "disclosed_evidence_leaf_count": 130.4,
+      "method": "RosterFirst"
+    },
+    {
+      "budget_fraction": 0.5,
+      "canonical_view_bytes": 3548.7444444444445,
+      "disclosed_evidence_leaf_count": 52.46666666666667,
+      "method": "SeededRandom"
+    },
+    {
+      "budget_fraction": 1.0,
+      "canonical_view_bytes": 5946.7555555555555,
+      "disclosed_evidence_leaf_count": 96.62222222222222,
+      "method": "SeededRandom"
+    }
+  ],
+  "selected_views_sha256": "5dc64955d0795be05891d11849f5ec0149473e0170a554977d884b5e0da1b9bd",
+  "selector_rankings": 30,
+  "sibling_views_within_auditor_process": 0,
+  "status": "pass",
+  "views": 420
+}

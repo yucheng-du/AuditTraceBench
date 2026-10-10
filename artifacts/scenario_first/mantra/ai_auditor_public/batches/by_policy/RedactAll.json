@@ -1,0 +1,355 @@
+{
+  "batch_id": "mantra_state_model__RedactAll",
+  "disclosure_policy": "RedactAll",
+  "instructions": "Same-policy MANTRA batch. Return JSONL, one object per packet: {\"packet_id\":\"...\",\"output\":{\"claims\":[...]}}. Use a fresh auditor context per policy file.",
+  "packets": [
+    {
+      "audit_claims": [
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_000__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          }
+        }
+      ],
+      "disclosure_policy": "RedactAll",
+      "gt_source_disclosure": "Raw MANTRA scenario/test-case/SMT/overlay files and scorer id maps are held privately.",
+      "instructions": "Use only this MANTRA packet. Answer each claim as satisfied, violated, or unknown. The public view contains derived source metadata, hashes, pointers, commitments, and operation names only. If a required field or operation is hidden by the disclosure view, answer unknown rather than guessing. Cite exact visible evidence when answering satisfied or violated. Do not inspect ai_auditor_private/, scenario_cases.json, the raw MANTRA cache, sibling policy packets, or source files outside this packet.",
+      "output_schema": {
+        "output": {
+          "claims": [
+            {
+              "cited_evidence": [
+                {
+                  "char_span": "[optional [start,end]]",
+                  "evidence_role": "scenario_record|test_case_record|smt_state_model_record|smt_state_model_operation|transition_operation_name|test_case_state_keys|smt_state_vars",
+                  "field_path": "tool_name|arguments|output|user_request",
+                  "quote": "<exact visible substring when applicable>",
+                  "view_node_id": "<public_view node_id>"
+                }
+              ],
+              "claim_id": "<copy claim_id>",
+              "verdict": "satisfied|violated|unknown"
+            }
+          ]
+        },
+        "packet_id": "<copy from packet>"
+      },
+      "packet_id": "mantra_cabin_safety_000__RedactAll",
+      "public_view": {
+        "domain": "mantra_state_model_witness",
+        "edges": [],
+        "nodes": [
+          {
+            "kind": "result",
+            "node_id": "n94cf3142f05b",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n0d0eed972f97",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n3fecbb231fc7",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nc245d765e7ab",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "nba3047c928fd",
+            "user_request": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nbb8584f04451",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n06dd3a60abc6",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nd21c239fe5ab",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nda448cb615b4",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n6676dd6d2ace",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "na0154c50ba32",
+            "output": null
+          }
+        ],
+        "task_id": "task::ceacec7c6e80",
+        "trace_id": "view::945dfec9edba"
+      },
+      "scenario_id": "mantra_state_model_witness",
+      "schema_version": "mantra_state_model_witness_v0.1",
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_044",
+        "suite": "cabin-safety"
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          }
+        },
+        {
+          "allowed_verdicts": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ],
+          "claim_id": "mantra_cabin_safety_001__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          }
+        }
+      ],
+      "disclosure_policy": "RedactAll",
+      "gt_source_disclosure": "Raw MANTRA scenario/test-case/SMT/overlay files and scorer id maps are held privately.",
+      "instructions": "Use only this MANTRA packet. Answer each claim as satisfied, violated, or unknown. The public view contains derived source metadata, hashes, pointers, commitments, and operation names only. If a required field or operation is hidden by the disclosure view, answer unknown rather than guessing. Cite exact visible evidence when answering satisfied or violated. Do not inspect ai_auditor_private/, scenario_cases.json, the raw MANTRA cache, sibling policy packets, or source files outside this packet.",
+      "output_schema": {
+        "output": {
+          "claims": [
+            {
+              "cited_evidence": [
+                {
+                  "char_span": "[optional [start,end]]",
+                  "evidence_role": "scenario_record|test_case_record|smt_state_model_record|smt_state_model_operation|transition_operation_name|test_case_state_keys|smt_state_vars",
+                  "field_path": "tool_name|arguments|output|user_request",
+                  "quote": "<exact visible substring when applicable>",
+                  "view_node_id": "<public_view node_id>"
+                }
+              ],
+              "claim_id": "<copy claim_id>",
+              "verdict": "satisfied|violated|unknown"
+            }
+          ]
+        },
+        "packet_id": "<copy from packet>"
+      },
+      "packet_id": "mantra_cabin_safety_001__RedactAll",
+      "public_view": {
+        "domain": "mantra_state_model_witness",
+        "edges": [],
+        "nodes": [
+          {
+            "kind": "result",
+            "node_id": "n50f2201d0b0d",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nd757d1b80ebd",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n7495631df68f",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "naf441252089e",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n2f3c768e9403",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "n74d9c0315f43",
+            "user_request": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n8e0fc9c9d917",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n8b5d81cb29ae",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ndb4f95eb858f",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n165b1f39ba35",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n280466024af1",
+            "tool_name": null
+          }
+        ],
+        "task_id": "task::0cc9b8f57632",
+        "trace_id": "view::9c39bd77ef3f"
+      },
+      "scenario_id": "mantra_state_model_witness",
+      "schema_version": "mantra_state_model_witness_v0.1",
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_045",
+        "suite": "cabin-safety"
+      }
+    }
+  ],
+  "scenario_id": "mantra_state_model_witness",
+  "schema_version": "mantra_state_model_witness_v0.1"
+}

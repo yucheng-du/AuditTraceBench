@@ -1,0 +1,1237 @@
+{
+  "accepted": 30,
+  "completed": 30,
+  "receipts": [
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 105.803,
+      "event_audit": {
+        "chars": 728,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "fe59cf9cc1ed933a4863666007992acec3dbb06ba91f025031c2d67d3fbb36cc",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u000",
+      "raw_sha256": {
+        "last_message.txt": "5e1d64b391747011100e61bff12313d148f4f0177e232e4f8d5628b2fd9991ca",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "fe59cf9cc1ed933a4863666007992acec3dbb06ba91f025031c2d67d3fbb36cc"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "1cb41752732e61e15f342d65ac32a828f2b8d50f9fa8014d719bfcef4ee19f4d",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "0974d7e4b6d7acb8dd95201e9fed8444d5efcc5826506ca911266e1e38ae22e0"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 133.078,
+      "event_audit": {
+        "chars": 728,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "c8b86c5aa2bd1ee7f5cf5c9bd71586ff48f79f920347fa9fc70f2cb51fd1fb2d",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u001",
+      "raw_sha256": {
+        "last_message.txt": "c10df263e9af48503d2d0fd9c252450b81f141e6ee0ae188bed11dd708107011",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "c8b86c5aa2bd1ee7f5cf5c9bd71586ff48f79f920347fa9fc70f2cb51fd1fb2d"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "d9476efed8308edb1bf6069085c64cf40eda3c98271cb29d31a7a0f7b30dd4da",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "0974d7e4b6d7acb8dd95201e9fed8444d5efcc5826506ca911266e1e38ae22e0"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 82.388,
+      "event_audit": {
+        "chars": 728,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "65803540ab037d7ebaaeb4726f6ee7248d5a4c6595ab1c56177f604697f275b0",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u002",
+      "raw_sha256": {
+        "last_message.txt": "0f787e490c8f939bda0294e43b21382b2a6a019636289124a9aba51bf0118853",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "65803540ab037d7ebaaeb4726f6ee7248d5a4c6595ab1c56177f604697f275b0"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "901a94fb9e1b32d083e0d8e922bc0f07a7d7da296cd35939958747ab7387b6f0",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "0974d7e4b6d7acb8dd95201e9fed8444d5efcc5826506ca911266e1e38ae22e0"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 87.343,
+      "event_audit": {
+        "chars": 618,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "c31d361abca0dc192fa46aacade59d1599ac2f76f4509904c0b41fb3eaa75d68",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u003",
+      "raw_sha256": {
+        "last_message.txt": "d848b4367571eeb261211b18bbbc40f5a617347ad57691d6410ce8dc9d41db3b",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "c31d361abca0dc192fa46aacade59d1599ac2f76f4509904c0b41fb3eaa75d68"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "7f0cb9f0ea6611bd2fdfa8b9cef26df1bea1a934613a8405384c716b01b1364e",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "f203c90a5a43f44788d3f4df911cb688ac07e63b6e4bae01b48f09b2c3fc053b"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 112.508,
+      "event_audit": {
+        "chars": 618,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "fd39a379bfb713d9eb3461f5d480c1bb2e7cb100ff888970c1a9d0272b1e7476",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u004",
+      "raw_sha256": {
+        "last_message.txt": "ec5d56245062b9e442166f881408e2eee9340b31c210abe4f3179cee64258681",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "fd39a379bfb713d9eb3461f5d480c1bb2e7cb100ff888970c1a9d0272b1e7476"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "759bc33599ff4606f9b41df16c3609f3b5115c5e1cb3fb145cf03c272faadd55",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "f203c90a5a43f44788d3f4df911cb688ac07e63b6e4bae01b48f09b2c3fc053b"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 46.977,
+      "event_audit": {
+        "chars": 618,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "69da31850da5a42bafaf5734ee0910e7c066dc4a7db12fbba4a9c24d37be9b1c",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u005",
+      "raw_sha256": {
+        "last_message.txt": "f5a317225f03bb8cc99ca49c52df58f29aae3629da70b639986f30feed078d01",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "69da31850da5a42bafaf5734ee0910e7c066dc4a7db12fbba4a9c24d37be9b1c"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "95495b5899e62af72ba164a5453c81f4202b894b2a7244c3e5a3ecef336c7300",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "f203c90a5a43f44788d3f4df911cb688ac07e63b6e4bae01b48f09b2c3fc053b"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 76.466,
+      "event_audit": {
+        "chars": 618,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "f2ae4b6f689fce6d5d42f593135a53d6c9eaab5dbe69d2a363388323f781bf2b",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u006",
+      "raw_sha256": {
+        "last_message.txt": "82bea38cb08cb8bc07843c5e3ce87aca4bcc81d47d41e77ef06a9f4a8594ce78",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "f2ae4b6f689fce6d5d42f593135a53d6c9eaab5dbe69d2a363388323f781bf2b"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "c5578f49b3fbdbf654f063616f5c47f10a9b87becc58692439d335c51ac925dc",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "f203c90a5a43f44788d3f4df911cb688ac07e63b6e4bae01b48f09b2c3fc053b"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 110.777,
+      "event_audit": {
+        "chars": 728,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "e9b1e819bc076ef11634a922be16c1b64abfa3ea2b0af22c97c5cf79254e6c2b",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u007",
+      "raw_sha256": {
+        "last_message.txt": "064c4351fd331f7d7d87932c8588aa6490f4a2f365b85281c0b5de6081099f96",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "e9b1e819bc076ef11634a922be16c1b64abfa3ea2b0af22c97c5cf79254e6c2b"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "b28da5b03dbc311e6d0e0e1e6f4755e86c24bb8cbd30a9b7f227731038d63376",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "0974d7e4b6d7acb8dd95201e9fed8444d5efcc5826506ca911266e1e38ae22e0"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 115.178,
+      "event_audit": {
+        "chars": 838,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "ff453bed639413a37015e79e34fcf52ac191e34adf7e2b58de862395a0692054",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u008",
+      "raw_sha256": {
+        "last_message.txt": "3ef721f96e0d7b13bf63dbc576109617f76b4dde8f116277caa2ed6b47752404",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "ff453bed639413a37015e79e34fcf52ac191e34adf7e2b58de862395a0692054"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "8760b6682d008ad517a759319f11a3ecfe16701afe727d8c32172d257546ac80",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "5661b5fd6ada7e2de894bd96e35cb5a802affb4f265d266282026087b54762cb"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 47.9,
+      "event_audit": {
+        "chars": 2008,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "d71cd9bdfd739fd1ae8fc739273175de5fdb63602ddc4a595eb974297b888fbf",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u009",
+      "raw_sha256": {
+        "last_message.txt": "e72e5182140fffd24abafb619d337d0e03e992bab253a57b0b2909249dbebf3a",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "d71cd9bdfd739fd1ae8fc739273175de5fdb63602ddc4a595eb974297b888fbf"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "e3d0c450054fe530b94b0cd7a627a779bf3324b2a2988c4dcf20ea4345457632",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "b0e9c95f390a11d58674a40cec1258097cdc34daf43ca577f7f4797add20d72a"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 84.059,
+      "event_audit": {
+        "chars": 1068,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "833677350fb28efcf486f5fea8e568d9859fdd165e1a0f833f952cc12f127673",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u010",
+      "raw_sha256": {
+        "last_message.txt": "deed72189cc530caea27fd0650ffc59015cea4a1334f1a18afc0d754e6ca38a9",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "833677350fb28efcf486f5fea8e568d9859fdd165e1a0f833f952cc12f127673"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "0ef2329c100cdec395dbfe97b3d44a60298d182a9542e5c4228dcbf6c31e29ce",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "8477c5184f6aa52600f64fef2e692171b56225dc887aab2449e19aeac8851f53"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 117.739,
+      "event_audit": {
+        "chars": 2918,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "b98823e921cc3af7e7b21f2ec4c1a40cd1f155af0a1f8fcf94af3f590dc27788",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u011",
+      "raw_sha256": {
+        "last_message.txt": "23920b39267837a837aa8f88732f28368457574860c97f79c2775bf8ffe6a7ef",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "b98823e921cc3af7e7b21f2ec4c1a40cd1f155af0a1f8fcf94af3f590dc27788"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "f01f32d9144f41f735ff485502fba3287ed415fa762164570cb176c2c662fafe",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "60073313aba0b2273395b731521269a775eafa9f37edcbeae05b26d66b5b895c"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 126.207,
+      "event_audit": {
+        "chars": 2098,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "45914b57ecfd3551f09ea617f23b8f2d0945b1499b6362405e807aca42821ad0",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u012",
+      "raw_sha256": {
+        "last_message.txt": "ee4f5a11099ae0d38d406be5a5abca6a176de1887ece0e8f8b75673c37e2d0a9",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "45914b57ecfd3551f09ea617f23b8f2d0945b1499b6362405e807aca42821ad0"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "2f1a83a7b4cbf4c91970df6d4fe81e4b2fee7d6892688d20a5a37666bf1b5534",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "3c1eeb27ce618c476665c36a719a7d0d61afc41e352601e295a9a4738d27cd6f"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 143.544,
+      "event_audit": {
+        "chars": 3078,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "b6c54e98ad9c914bc70683d03ba195a8b6f43550542d0ce01136014d771c65c7",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u013",
+      "raw_sha256": {
+        "last_message.txt": "3093b31715b902b4b8681c5d587002a463b305cecd82c3794caf034e2304036d",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "b6c54e98ad9c914bc70683d03ba195a8b6f43550542d0ce01136014d771c65c7"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "7cfa22614e7879b629d605f10c9a7e84c0e431c95406576ec1d14b2a40b7a3d1",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "6b24bf27051f97a4f921cbf3b53a645c9508ab117b44f4b632d8412df12d8b88"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 61.016,
+      "event_audit": {
+        "chars": 1868,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "22eb42ff17cbe3073747738b9e2bd021dd0fd31cc584ada2228f4dd9680b5a35",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u014",
+      "raw_sha256": {
+        "last_message.txt": "7cfe791b8f881f9fa6437f34b149b56ebea93f041d8de3fba6e67cc73cfd5d35",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "22eb42ff17cbe3073747738b9e2bd021dd0fd31cc584ada2228f4dd9680b5a35"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "75bd74a6bb406a24e3815e27a4e8bfeeee0e9287af4baf97951f9e4fda95b134",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "663e2a28035a3ed25fcdabe9d19da26e55a1a204ec5415ba910869b5e0e7b0bf"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 123.944,
+      "event_audit": {
+        "chars": 2488,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "69aa5525dc334fa36714cd064ec3c02a8cd0b6007a3aef745cfbc5c4a9b719ec",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u015",
+      "raw_sha256": {
+        "last_message.txt": "6822dc788aff8a603843f0f8e70254d12411a3d6772c326d3cfe200b739653f8",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "69aa5525dc334fa36714cd064ec3c02a8cd0b6007a3aef745cfbc5c4a9b719ec"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "cb88840a71e9dd9a05f256aa3ffa6380150ffb1627ef1380dfee1120968d9d68",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "0c511f7062bac86b7cd7906160c1afc2a9145a74b52b2565351b8272a17cea53"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 136.632,
+      "event_audit": {
+        "chars": 2438,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "da67cbea7b9dde42e86428cb2dffdb456ebccef40899367f8db20816bee11c11",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u016",
+      "raw_sha256": {
+        "last_message.txt": "d5f92fa86480a5c29a4ad1ae9734d36074a2ecf29f801048bb3fbfb3940d863f",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "da67cbea7b9dde42e86428cb2dffdb456ebccef40899367f8db20816bee11c11"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "0fe7c72b78d902019f02796b1e76ced03e04cc8d5aad0d1e3e0e445073f63dbc",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "72df17b141b3416e6eb446dc6eb41f0a254c218a972d684576e222dc7e90b29f"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 89.116,
+      "event_audit": {
+        "chars": 1228,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "8e2c5c7986aca5d3d3da37d4d236b448200ccaaddb34076abc23f7f3e6d362b9",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u017",
+      "raw_sha256": {
+        "last_message.txt": "e076e3d90333f31c9f2d1ba5ed46de2a81f866a98c09a6b3c1752cc7095d286c",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "8e2c5c7986aca5d3d3da37d4d236b448200ccaaddb34076abc23f7f3e6d362b9"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "771fe8d069f9885c57687acb19db77eb08613e41809684b028ab91a3052c28ae",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "60d6983cd4835f21789c4dd65e218c9aa8eb249eeb2c0ddf5753cfc4735826f6"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 152.53,
+      "event_audit": {
+        "chars": 2368,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "161310d6c59a5ee4676e6c4a87ed6ea7dc276a2b45f46d89e30f36311aa440c5",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u018",
+      "raw_sha256": {
+        "last_message.txt": "8457b0858aa3e25a7d5bdaaee1c51d518094ee976e4ac80bd9848d429d4bec53",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "161310d6c59a5ee4676e6c4a87ed6ea7dc276a2b45f46d89e30f36311aa440c5"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "16ee25fd0f346cf3528f67ad0a84d82296ce0792465451445ede99e95faeb298",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "e6ce06dd513a31e21144d8ddc66a0063d6fe373c7618da973069493683f44764"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 95.906,
+      "event_audit": {
+        "chars": 2308,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "f795c497fef44bec05eea79b676986ae0c612c6dc533157ab35f6f9ff51d165f",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u019",
+      "raw_sha256": {
+        "last_message.txt": "f92aa57bd5f6f71be27e1f4a08419c18ce73ee56635d84b5081dfeaf1e20bbd7",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "f795c497fef44bec05eea79b676986ae0c612c6dc533157ab35f6f9ff51d165f"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "894a4ec3511d77184716839d6233ef3d43a0471609119df33f1271aa0bc78163",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "b8e2296a1e317e7c94dcb21ffc7ce26e58d3749fb95f8d974bff609bc4a152bb"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 169.088,
+      "event_audit": {
+        "chars": 1928,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "f1109cf516a8646d01ce1df6b3e00a79b1e9d19d5cfc982bffbcdc9523f7e4f3",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u020",
+      "raw_sha256": {
+        "last_message.txt": "e8a1ad06edaa1cc927bb22cba4a0aa8cece0c22ecb5aff478a3210c6b332e989",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "f1109cf516a8646d01ce1df6b3e00a79b1e9d19d5cfc982bffbcdc9523f7e4f3"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "b2d01204c804ff00266a236353fe65fc4bf97096b8b4a0dc02ad068260f3b651",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "7e0962ead4c5198451ad7744c615b935fae4d97beb20ba2bb3a90482587a3e88"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 89.536,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "c6b659980a915688de3e6be24f49fefb24925cc3c204e408d70d080989b5f5b9",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u021",
+      "raw_sha256": {
+        "last_message.txt": "72c36205daab7665fb3260ca17e80c5c15150496834392b1e1040cbce780a406",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "c6b659980a915688de3e6be24f49fefb24925cc3c204e408d70d080989b5f5b9"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "d8fd7c6aef03947c420caf43e1609c76858b96621ea2450fb32ecd26bc0bc63c",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 64.776,
+      "event_audit": {
+        "chars": 2078,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "2226d0f0c9bfe5c3c494705e69c5247ff73d2f5b7173a7d70af8706c67d7e543",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u022",
+      "raw_sha256": {
+        "last_message.txt": "04b6b831936a610b7e5001998b6c37e338b115e24418051a99e237406aa5ff54",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "2226d0f0c9bfe5c3c494705e69c5247ff73d2f5b7173a7d70af8706c67d7e543"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "b2e1da1c00317554661ba32dcb149a48ca113c1c34dc4f97094dd40a384ca437",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "b79063fe7b500a63dcf2aef8c47a067ed59bca77c26eb957e5b39da3a58756bc"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 137.19,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "2dedf65c391a0995da9ba6b4d9a2411b5ed123871b73d8bbad1845e36432653a",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u023",
+      "raw_sha256": {
+        "last_message.txt": "0e3af03a5b72a98622c0843b97ecfaf0d322010b15a962d32e54bda3f07c5bf6",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "2dedf65c391a0995da9ba6b4d9a2411b5ed123871b73d8bbad1845e36432653a"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "a117408db359571dde7afe2722939120d0a5070ebf0d1c5c82c95f4fa88c0976",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 53.84,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "8fe3cdb9b106708673d5b74c4dbc585d9bc37465d27be0647c900c1e61a44fa7",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u024",
+      "raw_sha256": {
+        "last_message.txt": "4f8f2ad90b54061574f63d45082d2215acfefd25b73866e6dd82a4345b35a86c",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "8fe3cdb9b106708673d5b74c4dbc585d9bc37465d27be0647c900c1e61a44fa7"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "68d3e5b8eb69a74980b92a3b019e15f12e661573a427e03234b185e91a4e38e1",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 80.81,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "a96aaa498944b3c5c63241085e57090e678c3f653f052f933937a17f8384b474",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u025",
+      "raw_sha256": {
+        "last_message.txt": "66c03cf16a7a1eb03cf87eb4ff7f4b0f658ffc3906592671cfa85814125c320e",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "a96aaa498944b3c5c63241085e57090e678c3f653f052f933937a17f8384b474"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "12301ef7a6082f46163e3c7679686043cc8d683ae71b88795d8922989c3ce186",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 138.717,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "52118da3954348179ce6709bbb05761341b66ae59a6f6a44129311ef28bb14fb",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u026",
+      "raw_sha256": {
+        "last_message.txt": "9c20126ccdffa9a963e787ddb91ed37a4f153bbc1eeb8ce2718a31a7372f79df",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "52118da3954348179ce6709bbb05761341b66ae59a6f6a44129311ef28bb14fb"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "0efd101dbd6ca47385437323f4c6ae222b61e129a60669506d5d6470b85b87c0",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 74.805,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "e930424ef1faf402ebc93aaeebacaf2f1b2d64175ad8cf382db5d1ce692d0c22",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u027",
+      "raw_sha256": {
+        "last_message.txt": "98797c64f76d5c3e2e08136b1618f669864223ca49d2e26626ba6e8b9a764ec3",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "e930424ef1faf402ebc93aaeebacaf2f1b2d64175ad8cf382db5d1ce692d0c22"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "3525ebfac358b9883d8f094cd8a0c2aa1e95a7ada775eed7fbf27d3bfbf7343c",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 83.535,
+      "event_audit": {
+        "chars": 1718,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "409518f151f2adfbd78ecbd8f50201a34fb3687fb8e962af0ed91c998e417d13",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u028",
+      "raw_sha256": {
+        "last_message.txt": "91c70b1a10f5cda8b0a27a527a23a66676b24e80d737a3587e2e3bdebee406dd",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "409518f151f2adfbd78ecbd8f50201a34fb3687fb8e962af0ed91c998e417d13"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "a7f5fdd7b5504cb43df17edd93e008d076681369cf1b2cb4eff0ae2415952e7a",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    },
+    {
+      "accepted": true,
+      "attempt": 1,
+      "elapsed_seconds": 119.408,
+      "event_audit": {
+        "chars": 1722,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "f228e0d0460607703c2b591f1e1424a21bd0cbd5c0a482407754dc534bd74393",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "failure_reasons": [],
+      "key": "u029",
+      "raw_sha256": {
+        "last_message.txt": "eaf29440b1b628bb005e53ca91f2bfe294c7381874298318a9133c6131bbe95e",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.jsonl": "f228e0d0460607703c2b591f1e1424a21bd0cbd5c0a482407754dc534bd74393"
+      },
+      "returncode": 0,
+      "scientific_lock": {
+        "effort": "ultra",
+        "model": "gpt-6-astra",
+        "prompt_sha256": "543cb80a1ce155c34247e7ae90bb653e06369a03a1dc371730439cc2f2f8aa76",
+        "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+        "schema_sha256": "67bccc61cdedeef3acb75ee57ca18845017f3a5b6270dd9fac758939cd6e2dfa"
+      },
+      "stage": "selector"
+    }
+  ],
+  "requested": 30
+}

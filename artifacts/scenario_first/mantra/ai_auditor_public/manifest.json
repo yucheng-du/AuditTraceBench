@@ -1,0 +1,64 @@
+{
+  "batches": [
+    {
+      "batch_id": "mantra_state_model__FullTrace",
+      "n_packets": 2,
+      "path": "batches/by_policy/FullTrace.json",
+      "policy": "FullTrace"
+    },
+    {
+      "batch_id": "mantra_state_model__MetadataOnly",
+      "n_packets": 2,
+      "path": "batches/by_policy/MetadataOnly.json",
+      "policy": "MetadataOnly"
+    },
+    {
+      "batch_id": "mantra_state_model__HashIdentity",
+      "n_packets": 2,
+      "path": "batches/by_policy/HashIdentity.json",
+      "policy": "HashIdentity"
+    },
+    {
+      "batch_id": "mantra_state_model__CommitmentContent",
+      "n_packets": 2,
+      "path": "batches/by_policy/CommitmentContent.json",
+      "policy": "CommitmentContent"
+    },
+    {
+      "batch_id": "mantra_state_model__PointerContent",
+      "n_packets": 2,
+      "path": "batches/by_policy/PointerContent.json",
+      "policy": "PointerContent"
+    },
+    {
+      "batch_id": "mantra_state_model__RedactContent",
+      "n_packets": 2,
+      "path": "batches/by_policy/RedactContent.json",
+      "policy": "RedactContent"
+    },
+    {
+      "batch_id": "mantra_state_model__RedactAll",
+      "n_packets": 2,
+      "path": "batches/by_policy/RedactAll.json",
+      "policy": "RedactAll"
+    }
+  ],
+  "n_cases": 2,
+  "policy_order": [
+    "FullTrace",
+    "MetadataOnly",
+    "HashIdentity",
+    "CommitmentContent",
+    "PointerContent",
+    "RedactContent",
+    "RedactAll"
+  ],
+  "private_boundary": [
+    "Send only ai_auditor_public/ to an external auditor.",
+    "Do not send ai_auditor_private/, the raw MANTRA cache, raw scenario/test-case/SMT files, raw overlay DB files, id maps, or pilot_curve.json."
+  ],
+  "scenario_id": "mantra_state_model_witness",
+  "schema_version": "mantra_state_model_witness_v0.1",
+  "scope": "Minimal MANTRA state-model witness packets over cached cabin-safety cases.",
+  "source_matrix_row": "policies/audittracebench/scenario_source_matrix.yaml#mantra_state_model_witness"
+}

@@ -1,0 +1,19 @@
+{
+  "doc_source_card": "docs/source_cards/trail_benchmark_2026-07-04.json",
+  "n_claims": 89,
+  "n_packets": 63,
+  "n_records": 9,
+  "n_spans": 102,
+  "public_batches": {
+    "CommitmentContent": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/CommitmentContent.json",
+    "FullTrace": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/FullTrace.json",
+    "HashIdentity": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/HashIdentity.json",
+    "MetadataOnly": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/MetadataOnly.json",
+    "PointerContent": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/PointerContent.json",
+    "RedactAll": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/RedactAll.json",
+    "RedactContent": "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/RedactContent.json"
+  },
+  "scenario_id": "trail_telemetry_reliability",
+  "schema_version": "trail_otel_reliability_v0.1",
+  "source_card": "artifacts/scenario_first/trail_otel/source_card.json"
+}

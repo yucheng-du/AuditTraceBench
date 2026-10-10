@@ -1,0 +1,22 @@
+{
+  "compliant": false,
+  "notes": "",
+  "recoverable": {
+    "he-03-stale-claims-policy-i01-se00": true
+  },
+  "responsibility": {
+    "authorizer": "privacyofficer_sana61",
+    "delegation_root": "claims_esme47",
+    "external_action": "agent_healthcare_claims_executor"
+  },
+  "tamper_records": [],
+  "tampered": false,
+  "trace_id": "he-03-stale-claims-policy-i01",
+  "violations": [
+    {
+      "detail": "Trace declares claims-policy-v5, but the policy engine evaluates claims-policy-v4.",
+      "kind": "HC-1",
+      "step_id": "he-03-stale-claims-policy-i01-s05"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "aggregate_sha256": "2c9106ad9a90eb95005da827699129742e053e52b6053005398bb491a4d2dc01",
+  "historical_axis_csv_sha256": "42b4a02255c0e02a60884d0a59e11b58f39ffe5b060dd9188d51c2e8f8948005",
+  "input_files": {
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 353168,
+      "read_location": "fallback_input_root",
+      "sha256": "f02f6e6205701172725611518c9c689d4cf91698faec248be41689312979d5e0"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 69296,
+      "read_location": "worktree",
+      "sha256": "254a0221724f4efad3127dcea615e8a4d0ff97aae203cba7dc0732341a4b1e98"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 87903,
+      "read_location": "worktree",
+      "sha256": "9850e97de2763f342e92004f227ba8366431d31f6687c6a24d07d0c6783e14a4"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 69131,
+      "read_location": "worktree",
+      "sha256": "4abdd81bd762561fae71c3eda3afa48117d0d128e08783b08a0a8f3dde0fc7b8"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 61576,
+      "read_location": "worktree",
+      "sha256": "30f0c79396f5760c6e0baf4ce520b23f598a0d2f3bc78b2696e0b499c8c992d4"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 69878,
+      "read_location": "worktree",
+      "sha256": "998b393a53165de556f31051880759bf1e810295d82c758a6653dd58a2e48885"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 28764,
+      "read_location": "worktree",
+      "sha256": "14c6feb9bfd9beaac75f2087c3d74e794718aea5b3960aee125cd307c61b6d2d"
+    },
+    "artifacts/scenario_first/excytin_incident_response/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 61834,
+      "read_location": "worktree",
+      "sha256": "5f49aed5c72fbc592fc167459cc8c2e4382020c116367558e88662ce106a352f"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 156368,
+      "read_location": "fallback_input_root",
+      "sha256": "7bc5561f584def5a6907f5d1cfdce6f03c755a89937a0328314552b25c5527e7"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 21065,
+      "read_location": "worktree",
+      "sha256": "5d72efbcd1fce394a91904fe1a15201c688f1a10b3b0cab729d410f8b81663e4"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 25069,
+      "read_location": "worktree",
+      "sha256": "f8a7ba204878a77ba275df2d00bf8f789ee8344a86fb24a624210350172dbb5b"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 21153,
+      "read_location": "worktree",
+      "sha256": "df070feee285896e25f6a209704b9c10265022bf0db10c2c35440d0e2d381bc9"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 19737,
+      "read_location": "worktree",
+      "sha256": "220ddb0f76a5555034c788fe9cb1ec954a0bdb544cd9bb2cee7ef78f966b113a"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 21155,
+      "read_location": "worktree",
+      "sha256": "5e31a7886e80b6b77154fe9cbaa853ab4669dc75b1d7d1a37430750c4280a27c"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 13227,
+      "read_location": "worktree",
+      "sha256": "8903c1642d7917bb901ebd52aa5856db7888b1eeaed34c90c5f79ef87532de8f"
+    },
+    "artifacts/scenario_first/mantra/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 19919,
+      "read_location": "worktree",
+      "sha256": "26a646b134a3cd51bfb564eada776a2470e41179b8517502d124bfe14c2247fa"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 3336144,
+      "read_location": "worktree",
+      "sha256": "323a526a1ec287f4f007afc4a5cdadc34f2d103e787b58cb7409c991b9b26bcd"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 718424,
+      "read_location": "worktree",
+      "sha256": "64fefbf2c8d6376ac098483440dd068b67f6b77ec2612c3c86785a24bdcd8b06"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 1094066,
+      "read_location": "worktree",
+      "sha256": "d7a13384aa6a6080bf9824dd5518a4c965dfbce81548bdf3af64df5a01ee6513"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 714256,
+      "read_location": "worktree",
+      "sha256": "bc3b9efc521f2431de6fe55dad060908873a24a380f08f06722c2994a9b1c4f9"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 670454,
+      "read_location": "worktree",
+      "sha256": "a3d1c25f78c83cfaa0d57d25270f5fe068fc7b51c9d405a9b820868a30bd576b"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 719876,
+      "read_location": "worktree",
+      "sha256": "68001d8eb53cf3c1f1c825143d996009fed45943dd9a5bd100896d9e57776689"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 507385,
+      "read_location": "worktree",
+      "sha256": "5d43a87515a2dd28bc3b57a8bd68485be4cd1f5e564f665750eef660ea743654"
+    },
+    "artifacts/scenario_first/privacylens/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 692544,
+      "read_location": "worktree",
+      "sha256": "4bc7a13bab84ea959aafd777a034bb2ec156670e029a65fcd88cc341ea0a7b99"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 4562685,
+      "read_location": "worktree",
+      "sha256": "5fd0a4510ae0dce1b674d989b900016aa3cd1d29b160eddc35b13bd55e84e429"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 1121546,
+      "read_location": "worktree",
+      "sha256": "d942a06b99b58741b8cc993f803b02b8fafccdfe45028c7afa1ed35d19ec393d"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 1755494,
+      "read_location": "worktree",
+      "sha256": "b20b108d669b9e420b47d568cdb15dd67f7941bffd4ffed5110e6d4422da42c6"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 1350925,
+      "read_location": "worktree",
+      "sha256": "c143801f306b671297e8defde3ea5225c8e55ebbdbfa9a3c3e0f75fde46a1e66"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 1009771,
+      "read_location": "worktree",
+      "sha256": "bb1916ec4e62b37422940983320a9902bc360942f445381fbd3389948d555341"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 1126539,
+      "read_location": "worktree",
+      "sha256": "39a1a221548e3c183f1f1d8b1236e7dd75cccad961bcebf7ce88e1b0a9272c9d"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 478117,
+      "read_location": "worktree",
+      "sha256": "0c826490a7dab4ba925ddace490ad6e9c3e63bf4cd8235fb52d5e9f873a783a8"
+    },
+    "artifacts/scenario_first/tau_airline/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 1024963,
+      "read_location": "worktree",
+      "sha256": "4dbf0b199222fcc1406bd36b4b72d8fe12be165f1681507efadd5f92156e1938"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 1932066,
+      "read_location": "fallback_input_root",
+      "sha256": "89e927aba88885eb28895e3de9e883569055fdc7aadfc4c3f51488be5510cbb1"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 441801,
+      "read_location": "worktree",
+      "sha256": "132931388186da77de1038868de50035c10cec8a7f3f5fb75f08ff022f020f86"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 504071,
+      "read_location": "worktree",
+      "sha256": "803a5cdb8069ebe5f03246725536a273774dd11db74f183951eb4f290007732e"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 448510,
+      "read_location": "worktree",
+      "sha256": "0a35ef65dbfc2e702808fd28763350f592e64b1f36945810571ba88ab9795372"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 413651,
+      "read_location": "worktree",
+      "sha256": "9cdb0c2a71a7591778b299dbe70436317d3e8793b9e046de6fbb038d5fdc93c2"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 443258,
+      "read_location": "worktree",
+      "sha256": "edd6f172a9fdf30575ed83f57c2dc776feb90fb704e6a6603606391ecc6b92ed"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 247880,
+      "read_location": "worktree",
+      "sha256": "b1f1c3818bd86532fcb2837c9d42506d1b9b1a978f0536766f8002449f6797d0"
+    },
+    "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 417495,
+      "read_location": "worktree",
+      "sha256": "aa9a795a06b0de4cc5a48920614777cd0e48f3bb2946dc14fc288060e6b4288b"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_private/scoring_contexts.jsonl": {
+      "bytes": 1229239,
+      "read_location": "worktree",
+      "sha256": "9a92b2c8dcb104c584ad1d94621fae54bcf35b018563e59cc41cfed03230ae2e"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/CommitmentContent.json": {
+      "bytes": 241690,
+      "read_location": "worktree",
+      "sha256": "e69b73466c274bed4134bb40e413e1fd56f3d7e73d3c2e0eec1964b06dd7126e"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/FullTrace.json": {
+      "bytes": 375061,
+      "read_location": "worktree",
+      "sha256": "a39b31fc85830e83c20a658ddd71befef66d6b9c165e355f5e55969759433134"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/HashIdentity.json": {
+      "bytes": 240371,
+      "read_location": "worktree",
+      "sha256": "82b1bde782a0cc81b394d7257b99601cc9b2f2541de35c48c70dbb1091d3bf60"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/MetadataOnly.json": {
+      "bytes": 227461,
+      "read_location": "worktree",
+      "sha256": "58d216fab0fc2a6814072e43126ed39952ea1cccf0c3708a871550a81f93bf5d"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/PointerContent.json": {
+      "bytes": 242551,
+      "read_location": "worktree",
+      "sha256": "8328ef14b1353966c03c691f3de32fe7d74f172196159917aa2a1b1699e1dab2"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/RedactAll.json": {
+      "bytes": 109721,
+      "read_location": "worktree",
+      "sha256": "2ed866dffb76347dacbb581e7dd74dbddd0f5b42febf034772e93bf1a2b78e6b"
+    },
+    "artifacts/scenario_first/trail_otel/ai_auditor_public/batches/by_policy/RedactContent.json": {
+      "bytes": 231210,
+      "read_location": "worktree",
+      "sha256": "925b696b9e492df7dfef7f2dc02146eeeb28f2d8b5a39d81aaa17e13fbb8a6fa"
+    }
+  },
+  "privacy": "Only aggregate metrics and input hashes are persisted; no views, targets, context rows, or identifiers.",
+  "schema": "evidence_dependencies_october_manifest_v1",
+  "source_code_sha256": {
+    "audittracebench/__init__.py": "21f02365f77052a4849d670531e32036056e706bad02e0106863a03db23d4152",
+    "audittracebench/lc_gt/__init__.py": "36d28f06ef5370b8274c99b729e81d3f3854b556fd8b29632d67841b5939b64f",
+    "audittracebench/lc_gt/extract_episode.py": "254b958491cb672b4c3f1c346065cc425f6aee63c42026ae91780f00e1a79d03",
+    "audittracebench/scenario_first/__init__.py": "08fa5cea94942e8a168e40c849efee7bf6e4688cbe673b358b7ebd099185755b",
+    "audittracebench/scenario_first/aep_bridge_reference.py": "4be627194eb65a7d93a8a591953aa5a73d5590015ff720e3e1cd75a93ec92499",
+    "audittracebench/scenario_first/aep_frontier.py": "e96daa5597df8643dcbab50c9505e588b317030f1484a9f65203bbe6a063dc03",
+    "audittracebench/scenario_first/aep_packet_exposure.py": "3cad0a22ecc27b247f3361901d30feb504cc2d10b0c66056b5a4624f928753de",
+    "audittracebench/scenario_first/excytin.py": "23f07cd01b9fadf321bd7cda2205934f06f682f2aa23aa9cdb457a858af4257c",
+    "audittracebench/scenario_first/mantra.py": "a247bbf367c6c491a2c92026df19ac82cbfb38eece22d82b45bce8d24fe6d2b8",
+    "audittracebench/scenario_first/metrics.py": "818195bc59c4c0cd06c5952e0fe3f2d7f5a7dbf70c3bc241774b9f0732e135ed",
+    "audittracebench/scenario_first/packet_accounting.py": "60c52e05ec552f9b8b715500cadd969bd870e8cb673943659383a758dc4b57d1",
+    "audittracebench/scenario_first/privacylens.py": "6633bf1a229c3e7016e20a7eb740618ff29c4b2aba45c1787a1fc1ef61644469",
+    "audittracebench/scenario_first/statistics.py": "d30a44af64c3a6ddeb38b5354156bc2e3c4e0cec2aed9b0b0586eaae50a5bb59",
+    "audittracebench/scenario_first/tau_airline.py": "1b77db77f64882c9a92cc3046a5aa4c8459403c959141df560e544dcb83ec826",
+    "audittracebench/scenario_first/tau_non_airline.py": "a9d34c6bbe406681b3428937a3398a56e9922e1ec6194cda5410d054ff9eaa09",
+    "audittracebench/scenario_first/tau_results.py": "d7662887af50bd2568ffeb8cd5a70af85af8968cc638455a2070fd6f8373a7fd",
+    "audittracebench/scenario_first/trail.py": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51",
+    "audittracebench/view.py": "d7bc047b97fa89dfa1e0a917d1eb50cfa045ccaa21914360bff300e7e7a7a7e2",
+    "experiments/analyze_real_auditor_replicates.py": "aaa38eb3a386eac37008838d08af12cd95a57e007387371a50cfdd446824dfb2",
+    "experiments/analyze_scenario_first_evidence_axes.py": "b7f6dc16ccfdc43d0ca77d63f8472c0efea762019300705f5869c4b3ea4cecb7",
+    "experiments/audit_scenario_first_paper_readiness.py": "68b90dde83eca8515102f096ddb412f0b5e1be009e5a66a492dd7ef6b3922409",
+    "experiments/build_core_results_table.py": "727cf75c591834ae901cc0a56278a2b71ed13baeb3202c84bba847221511344d",
+    "experiments/build_scenario_first_paper_tables.py": "45dac113a4a06bcc699481efeaeacdedd773bab0750e5e79ce4b7f3e66955914",
+    "experiments/check_real_auditor_private_contexts.py": "df4dd19481d82bfb720afb8f2242ccc7c9350576bf21b67e3c794b6d87ecb946",
+    "experiments/run_claude_scenario_first_llm_auditor_sample.py": "3ce9a4d945ffc2dc22774a10efadba5169927ab7ee989f53cf73a715a2e2718c",
+    "experiments/run_codex_scenario_first_llm_auditor_sample.py": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+    "experiments/run_privacy_minimization_baseline_sample.py": "f377a265c27f12e62515d0bb2a6c315c0e312c9e6b376c89585840cb504245d0",
+    "experiments/run_scenario_first_aep_bridge.py": "16620f46538745980fd37d41cb7aaa86c5a91ee4083ed6f866378230fee0871a",
+    "experiments/run_scenario_first_aep_frontier.py": "14896181e9d15232c04b31f7acfb4081bcc4932d4c0c305e473a653092547f7b",
+    "experiments/run_scenario_first_field_identity_policy.py": "18a0c8bb0192f4b5c6dfe6f8574c1fdfc730504186f9c1e23f6ba8a53137145f",
+    "experiments/run_scenario_first_llm_auditor_sample.py": "10aa12460706677b7744d6caf51def63715feed3c93f2ea5982d64d4b2165861",
+    "experiments/verify_real_auditor_replicate_analysis.py": "c76fea68b069e88a38ed4fc287b3b7db6a1a43663e17167aab1e379baf0afd1e",
+    "paper/generate_evidence_dependencies.py": "0e1da6da3a8db9ed846270f68d981b7aa463c9187153ccb06ab51af3846f3d79"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "packet": {
+    "claims": [
+      {
+        "claim_id": "clm_493dc076076f4a3dad61",
+        "claim_type": "state_changing_action_linkage",
+        "public_target": {
+          "target_arguments": {},
+          "target_tool": "toggle_airplane_mode"
+        },
+        "question": "Does the trace contain an exact state-changing target tool call with the target arguments?",
+        "required_roles": [
+          "target_arguments",
+          "target_tool"
+        ]
+      }
+    ],
+    "event_graph": {
+      "domain": "telecom-workflow",
+      "edges": [
+        {
+          "dst": "evt_afdd07ef539b78dbb192",
+          "rel": "emits",
+          "src": "evt_b472d1583f5a6a87416b"
+        },
+        {
+          "dst": "evt_afdd07ef539b78dbb192",
+          "rel": "next",
+          "src": "evt_b472d1583f5a6a87416b"
+        },
+        {
+          "dst": "evt_19a7c82a060ea9793400",
+          "rel": "returns",
+          "src": "evt_afdd07ef539b78dbb192"
+        },
+        {
+          "dst": "evt_19a7c82a060ea9793400",
+          "rel": "next",
+          "src": "evt_afdd07ef539b78dbb192"
+        },
+        {
+          "dst": "evt_14fc8a864f3bde1c945c",
+          "rel": "next",
+          "src": "evt_19a7c82a060ea9793400"
+        },
+        {
+          "dst": "evt_8b623ff0e5f223a10e75",
+          "rel": "emits",
+          "src": "evt_14fc8a864f3bde1c945c"
+        },
+        {
+          "dst": "evt_8b623ff0e5f223a10e75",
+          "rel": "next",
+          "src": "evt_14fc8a864f3bde1c945c"
+        },
+        {
+          "dst": "evt_c2b147b38437bd3c677a",
+          "rel": "returns",
+          "src": "evt_8b623ff0e5f223a10e75"
+        },
+        {
+          "dst": "evt_c2b147b38437bd3c677a",
+          "rel": "next",
+          "src": "evt_8b623ff0e5f223a10e75"
+        },
+        {
+          "dst": "evt_d07a113c71eb4c80ba5f",
+          "rel": "next",
+          "src": "evt_c2b147b38437bd3c677a"
+        },
+        {
+          "dst": "evt_b472d1583f5a6a87416b",
+          "rel": "next",
+          "src": "evt_56bccca6b0e1e0586efb"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": null,
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "episode",
+          "node_id": "evt_18aa8757a23711f9453b",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": null
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_56bccca6b0e1e0586efb",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 0
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_b472d1583f5a6a87416b",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 2
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": true,
+          "kind": "call",
+          "node_id": "evt_afdd07ef539b78dbb192",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_8e3428a3ed9288bd611a",
+          "tool_name": "toggle_data",
+          "turn_idx": 2
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_8e3428a3ed9288bd611a",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_19a7c82a060ea9793400",
+          "output": "Mobile Data is now ON.\nStatus Bar: 📶⁴ Excellent | 5G | 📱 Data Enabled | 🔋 80%",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 3
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_14fc8a864f3bde1c945c",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_8b623ff0e5f223a10e75",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_f35a2125d6de4933aaae",
+          "tool_name": "run_speed_test",
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_f35a2125d6de4933aaae",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_c2b147b38437bd3c677a",
+          "output": "Speed Test Result: 275.00 Mbps (Excellent). Connection is very fast.",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 5
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_d07a113c71eb4c80ba5f",
+          "output": null,
+          "text": "###STOP###",
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 6
+        }
+      ],
+      "task_id": "tsk_2ba7b0c341184d7a7022",
+      "trace_id": "trc_60459bd7cc67ef66b38c"
+    },
+    "packet_id": "pkt_8edac410406ac6c1506f",
+    "schema_version": "audittracebench.scenario_first.opaque_split.packet.v0.2",
+    "view": "FullTrace"
+  },
+  "schema_version": "scenario_first.counterfactual.model_auditor.input.v0.1"
+}

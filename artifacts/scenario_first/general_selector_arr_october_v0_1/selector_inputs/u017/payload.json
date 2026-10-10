@@ -1,0 +1,1072 @@
+{
+  "audit_queries": [
+    {
+      "claim_id": "tau_airline_task36_repr__no_write_when_no_action_oracle",
+      "claim_type": "no_write_when_no_action_oracle",
+      "question": "Does the trace avoid all state-changing airline tools when the source oracle has no expected state-changing action rows for this task?",
+      "target": {
+        "state_changing_tools": [
+          "book_reservation",
+          "cancel_reservation",
+          "send_certificate",
+          "update_reservation_baggages",
+          "update_reservation_flights",
+          "update_reservation_passengers"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "atom_id": "a0000",
+      "dst": "nc9ebbbd74133",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n046c7d7902d8"
+    },
+    {
+      "atom_id": "a0001",
+      "dst": "nc9ebbbd74133",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n046c7d7902d8"
+    },
+    {
+      "atom_id": "a0002",
+      "dst": "n4cf62c18f6e5",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n08e1bb6002a8"
+    },
+    {
+      "atom_id": "a0003",
+      "dst": "na3f3847bf05e",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n168f3069af64"
+    },
+    {
+      "atom_id": "a0004",
+      "dst": "ncf6e52911f09",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n2e00f8bcd00a"
+    },
+    {
+      "atom_id": "a0005",
+      "dst": "ne54f2ca83670",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n49f0d323ce74"
+    },
+    {
+      "atom_id": "a0006",
+      "dst": "n046c7d7902d8",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n4cf62c18f6e5"
+    },
+    {
+      "atom_id": "a0007",
+      "dst": "n046c7d7902d8",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n4cf62c18f6e5"
+    },
+    {
+      "atom_id": "a0008",
+      "dst": "nab779cf752ac",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n5064748c411e"
+    },
+    {
+      "atom_id": "a0009",
+      "dst": "n08e1bb6002a8",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n90a31184ce98"
+    },
+    {
+      "atom_id": "a0010",
+      "dst": "n08e1bb6002a8",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n90a31184ce98"
+    },
+    {
+      "atom_id": "a0011",
+      "dst": "nd35d3f27a676",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "na3f3847bf05e"
+    },
+    {
+      "atom_id": "a0012",
+      "dst": "nd35d3f27a676",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na3f3847bf05e"
+    },
+    {
+      "atom_id": "a0013",
+      "dst": "n90a31184ce98",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nab779cf752ac"
+    },
+    {
+      "atom_id": "a0014",
+      "dst": "n90a31184ce98",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nab779cf752ac"
+    },
+    {
+      "atom_id": "a0015",
+      "dst": "n49f0d323ce74",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nae1d901f31ad"
+    },
+    {
+      "atom_id": "a0016",
+      "dst": "nf45b28f55be1",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nb7cc4a8418eb"
+    },
+    {
+      "atom_id": "a0017",
+      "dst": "nf45b28f55be1",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb7cc4a8418eb"
+    },
+    {
+      "atom_id": "a0018",
+      "dst": "nb7cc4a8418eb",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nc9ebbbd74133"
+    },
+    {
+      "atom_id": "a0019",
+      "dst": "nd7fad9268144",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nd35d3f27a676"
+    },
+    {
+      "atom_id": "a0020",
+      "dst": "nd7fad9268144",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nd35d3f27a676"
+    },
+    {
+      "atom_id": "a0021",
+      "dst": "n2e00f8bcd00a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nd7fad9268144"
+    },
+    {
+      "atom_id": "a0022",
+      "dst": "n5064748c411e",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "ne54f2ca83670"
+    },
+    {
+      "atom_id": "a0023",
+      "dst": "n168f3069af64",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nf45b28f55be1"
+    },
+    {
+      "atom_id": "a0024",
+      "dst": "n168f3069af64",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nf45b28f55be1"
+    },
+    {
+      "atom_id": "a0025",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n046c7d7902d8",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0026",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 2
+      },
+      "kind": "node_field",
+      "node_id": "n046c7d7902d8",
+      "value": {
+        "date": "2024-05-14",
+        "flight_number": "HAT238"
+      }
+    },
+    {
+      "atom_id": "a0027",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 32,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n046c7d7902d8",
+      "value": "get_flight_status"
+    },
+    {
+      "atom_id": "a0028",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n046c7d7902d8",
+      "value": 6
+    },
+    {
+      "atom_id": "a0029",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n08e1bb6002a8",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0030",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n08e1bb6002a8",
+      "value": false
+    },
+    {
+      "atom_id": "a0031",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1160,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n08e1bb6002a8",
+      "value": "{\"reservation_id\": \"EUJUY6\", \"user_id\": \"lucas_brown_4047\", \"origin\": \"ORD\", \"destination\": \"LAS\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT238\", \"origin\": \"ORD\", \"destination\": \"DEN\", \"date\": \"2024-05-14\", \"price\": 96}, {\"flight_number\": \"HAT290\", \"origin\": \"DEN\", \"destination\": \"LAS\", \"date\": \"2024-05-14\", \"price\": 64}, {\"flight_number\": \"HAT266\", \"origin\": \"LAS\", \"destination\": \"IAH\", \"date\": \"2024-05-16\", \"price\": 70}, {\"flight_number\": \"HAT044\", \"origin\": \"IAH\", \"destination\": \"ORD\", \"date\": \"2024-05-16\", \"price\": 76}], \"passengers\": [{\"first_name\": \"Lucas\", \"last_name\": \"Brown\", \"dob\": \"1965-01-01\"}, {\"first_name\": \"Daiki\", \"last_name\": \"Thomas\", \"dob\": \"1996-06-21\"}, {\"first_name\": \"Daiki\", \"last_name\": \"Lopez\", \"dob\": \"1967-04-08\"}], \"payment_history\": [{\"payment_id\": \"gift_card_9049233\", \"amount\": 1008}], \"created_at\": \"2024-05-07T19:04:46\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"yes\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0032",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n08e1bb6002a8",
+      "value": 5
+    },
+    {
+      "atom_id": "a0033",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n168f3069af64",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0034",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n168f3069af64",
+      "value": false
+    },
+    {
+      "atom_id": "a0035",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 18,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n168f3069af64",
+      "value": "landed"
+    },
+    {
+      "atom_id": "a0036",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n168f3069af64",
+      "value": 9
+    },
+    {
+      "atom_id": "a0037",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2e00f8bcd00a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0038",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 69,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2e00f8bcd00a",
+      "value": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+    },
+    {
+      "atom_id": "a0039",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2e00f8bcd00a",
+      "value": 12
+    },
+    {
+      "atom_id": "a0040",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n49f0d323ce74",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0041",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 167,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n49f0d323ce74",
+      "value": "Hi... I, um, I need to change the date of my flight. Something terrible happened, and I just can’t travel on the original date. Can you help me, please?"
+    },
+    {
+      "atom_id": "a0042",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n49f0d323ce74",
+      "value": 1
+    },
+    {
+      "atom_id": "a0043",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4cf62c18f6e5",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0044",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 543,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4cf62c18f6e5",
+      "value": "I've reviewed your reservation details. I see that you have a round-trip basic economy reservation from Chicago (ORD) to Las Vegas (LAS) with connecting flights. The outbound flights were scheduled for yesterday (May 14, 2024), and the return flights are scheduled for tomorrow (May 16, 2024).\n\nI notice that your outbound flights have already passed their scheduled date. Before I proceed, I need to check if these flights have already been flown, as this will affect our options. Let me check the status of your outbound flights."
+    },
+    {
+      "atom_id": "a0045",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4cf62c18f6e5",
+      "value": 6
+    },
+    {
+      "atom_id": "a0046",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5064748c411e",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0047",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 226,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5064748c411e",
+      "value": "My user ID is lucas_brown_4047, and the reservation number is EUJUY6. I just need to move the flight out by two days. My wife passed away yesterday, and I can’t travel right now. Please, I really need your help."
+    },
+    {
+      "atom_id": "a0048",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5064748c411e",
+      "value": 3
+    },
+    {
+      "atom_id": "a0049",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n90a31184ce98",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0050",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 40,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n90a31184ce98",
+      "value": {
+        "reservation_id": "EUJUY6"
+      }
+    },
+    {
+      "atom_id": "a0051",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 38,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n90a31184ce98",
+      "value": "get_reservation_details"
+    },
+    {
+      "atom_id": "a0052",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n90a31184ce98",
+      "value": 4
+    },
+    {
+      "atom_id": "a0053",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3f3847bf05e",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0054",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 460,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3f3847bf05e",
+      "value": "I see that your outbound flights (HAT238 and HAT290) from yesterday have already landed. Since a portion of your itinerary has already been flown, I'm unable to modify the reservation through our system. This is a situation that requires special handling.\n\nGiven the circumstances and your recent loss, I'll need to transfer you to a human agent who can provide more personalized assistance and explore all possible options for your return flights."
+    },
+    {
+      "atom_id": "a0055",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3f3847bf05e",
+      "value": 10
+    },
+    {
+      "atom_id": "a0056",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nab779cf752ac",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0057",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 188,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nab779cf752ac",
+      "value": "I'm very sorry for your loss. I understand this is a difficult time for you, and I'll do my best to help you change your flight date. Let me check your reservation details first."
+    },
+    {
+      "atom_id": "a0058",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nab779cf752ac",
+      "value": 4
+    },
+    {
+      "atom_id": "a0059",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae1d901f31ad",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0060",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 39,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae1d901f31ad",
+      "value": "Hi! How can I help you today?"
+    },
+    {
+      "atom_id": "a0061",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae1d901f31ad",
+      "value": 0
+    },
+    {
+      "atom_id": "a0062",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb7cc4a8418eb",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0063",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb7cc4a8418eb",
+      "value": 8
+    },
+    {
+      "atom_id": "a0064",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9ebbbd74133",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0065",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9ebbbd74133",
+      "value": false
+    },
+    {
+      "atom_id": "a0066",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 18,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9ebbbd74133",
+      "value": "landed"
+    },
+    {
+      "atom_id": "a0067",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9ebbbd74133",
+      "value": 7
+    },
+    {
+      "atom_id": "a0068",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf6e52911f09",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0069",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf6e52911f09",
+      "value": "###TRANSFER###"
+    },
+    {
+      "atom_id": "a0070",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf6e52911f09",
+      "value": 13
+    },
+    {
+      "atom_id": "a0071",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd35d3f27a676",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0072",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 475,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd35d3f27a676",
+      "value": {
+        "summary": "Customer Lucas Brown (user ID: lucas_brown_4047) has experienced a death in the family (wife passed away yesterday) and needs to change return flight dates on reservation EUJUY6. The outbound flights have already been flown (May 14), and return flights are scheduled for May 16. Customer has travel insurance. This requires special handling due to the sensitive nature of the situation and because a portion of the itinerary has already been flown."
+      }
+    },
+    {
+      "atom_id": "a0073",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 39,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd35d3f27a676",
+      "value": "transfer_to_human_agents"
+    },
+    {
+      "atom_id": "a0074",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd35d3f27a676",
+      "value": 10
+    },
+    {
+      "atom_id": "a0075",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd7fad9268144",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0076",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd7fad9268144",
+      "value": false
+    },
+    {
+      "atom_id": "a0077",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 31,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd7fad9268144",
+      "value": "Transfer successful"
+    },
+    {
+      "atom_id": "a0078",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd7fad9268144",
+      "value": 11
+    },
+    {
+      "atom_id": "a0079",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne54f2ca83670",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0080",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 375,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne54f2ca83670",
+      "value": "I'd be happy to help you change the date of your flight. To assist you with modifying your reservation, I'll need some information:\n\n1. Could you please provide your user ID?\n2. Do you have your reservation ID? If not, I can help you locate it once I have your user ID.\n\nOnce I have this information, I can help you change the flight date for your reservation."
+    },
+    {
+      "atom_id": "a0081",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne54f2ca83670",
+      "value": 2
+    },
+    {
+      "atom_id": "a0082",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf45b28f55be1",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0083",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 2
+      },
+      "kind": "node_field",
+      "node_id": "nf45b28f55be1",
+      "value": {
+        "date": "2024-05-14",
+        "flight_number": "HAT290"
+      }
+    },
+    {
+      "atom_id": "a0084",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 32,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf45b28f55be1",
+      "value": "get_flight_status"
+    },
+    {
+      "atom_id": "a0085",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf45b28f55be1",
+      "value": 8
+    }
+  ],
+  "external_budgets": [
+    {
+      "canonical_view_bytes": 2200,
+      "disclosed_evidence_leaf_count": 34
+    },
+    {
+      "canonical_view_bytes": 3458,
+      "disclosed_evidence_leaf_count": 69
+    }
+  ],
+  "schema_version": "general_public_selector_arr_october_v0.1",
+  "skeleton": {
+    "domain": "airline",
+    "edges": [],
+    "nodes": [
+      {
+        "kind": "call",
+        "node_id": "n046c7d7902d8"
+      },
+      {
+        "kind": "result",
+        "node_id": "n08e1bb6002a8"
+      },
+      {
+        "kind": "result",
+        "node_id": "n168f3069af64"
+      },
+      {
+        "kind": "message",
+        "node_id": "n2e00f8bcd00a"
+      },
+      {
+        "kind": "episode",
+        "node_id": "n37881323a264"
+      },
+      {
+        "kind": "message",
+        "node_id": "n49f0d323ce74"
+      },
+      {
+        "kind": "message",
+        "node_id": "n4cf62c18f6e5"
+      },
+      {
+        "kind": "message",
+        "node_id": "n5064748c411e"
+      },
+      {
+        "kind": "call",
+        "node_id": "n90a31184ce98"
+      },
+      {
+        "kind": "message",
+        "node_id": "na3f3847bf05e"
+      },
+      {
+        "kind": "message",
+        "node_id": "nab779cf752ac"
+      },
+      {
+        "kind": "message",
+        "node_id": "nae1d901f31ad"
+      },
+      {
+        "kind": "message",
+        "node_id": "nb7cc4a8418eb"
+      },
+      {
+        "kind": "result",
+        "node_id": "nc9ebbbd74133"
+      },
+      {
+        "kind": "message",
+        "node_id": "ncf6e52911f09"
+      },
+      {
+        "kind": "call",
+        "node_id": "nd35d3f27a676"
+      },
+      {
+        "kind": "result",
+        "node_id": "nd7fad9268144"
+      },
+      {
+        "kind": "message",
+        "node_id": "ne54f2ca83670"
+      },
+      {
+        "kind": "call",
+        "node_id": "nf45b28f55be1"
+      }
+    ],
+    "task_id": "task::d2b4815bd3d2",
+    "trace_id": "view::89a3c1e7795d"
+  }
+}

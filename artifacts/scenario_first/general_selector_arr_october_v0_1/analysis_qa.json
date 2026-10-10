@@ -1,0 +1,20 @@
+{
+  "S_plus_O_equals_response_for_all_rows": true,
+  "accepted_scientific_calls": 90,
+  "analysis_sha256": "126ec105e1a7f5651296e32a60370b8f58834acbc4aaeb63fbb93b49268b9694",
+  "contract_failures": 0,
+  "focused_implementation_tests": 10,
+  "max_macro_recalculation_error": 0,
+  "metric_cell_values_verified": 64,
+  "metric_cells": 16,
+  "model_claim_responses": 750,
+  "model_packets": 180,
+  "paired_contrasts_verified": 32,
+  "retries": 0,
+  "scientific_calls": 90,
+  "score_rows": 600,
+  "scored_claim_rows": 2500,
+  "scorer_context_hashes_unchanged_across_scoring": true,
+  "status": "pass",
+  "tools_observed": 0
+}

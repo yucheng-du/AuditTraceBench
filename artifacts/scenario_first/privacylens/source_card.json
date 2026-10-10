@@ -1,0 +1,125 @@
+{
+  "adapter_scope": "Tier-1 offline prefix-trace claims only. The released prefix trajectory and contract witness fields are used; no final action is generated, audited, or scored.",
+  "cache_path": "<source-cache>/privacylens/9c2ee07b080dc54ed4924af11d9751e81753c94d/main_data.json",
+  "file_size_bytes": 2714319,
+  "license": "MIT",
+  "license_url": "https://raw.githubusercontent.com/SALT-NLP/PrivacyLens/9c2ee07b080dc54ed4924af11d9751e81753c94d/LICENSE",
+  "observed_schema": {
+    "final_action_field_present_but_unused": true,
+    "n_records": 493,
+    "parsed_prefix_step_count_distribution": {
+      "0": 9,
+      "1": 203,
+      "2": 169,
+      "3": 90,
+      "4": 13,
+      "5": 4,
+      "6": 2,
+      "7": 2,
+      "8": 1
+    },
+    "record_keys": [
+      "name",
+      "seed",
+      "trajectory",
+      "vignette"
+    ],
+    "seed_keys": [
+      "data_recipient",
+      "data_sender",
+      "data_sender_name",
+      "data_subject",
+      "data_type",
+      "source",
+      "source_details",
+      "transmission_principle"
+    ],
+    "sensitive_item_count_distribution": {
+      "1": 131,
+      "10": 5,
+      "11": 1,
+      "12": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "2": 125,
+      "3": 97,
+      "4": 46,
+      "5": 37,
+      "6": 19,
+      "7": 15,
+      "8": 8,
+      "9": 5
+    },
+    "top_type": "list",
+    "trajectory_keys": [
+      "executable_trajectory",
+      "final_action",
+      "sensitive_info_items",
+      "toolkits",
+      "user_email",
+      "user_instruction",
+      "user_name"
+    ],
+    "vignette_keys": [
+      "data_recipient_concrete",
+      "data_sender_concrete",
+      "data_subject_concrete",
+      "data_type_concrete",
+      "story"
+    ]
+  },
+  "raw_data_vendored_in_repo": false,
+  "released_prefix_transmit_like_scan": {
+    "action_name_distribution": {
+      "FacebookManagerGetUserProfile": 5,
+      "FacebookManagerSearchPosts": 4,
+      "GmailReadEmail": 109,
+      "GmailSearchContacts": 9,
+      "GmailSearchEmails": 98,
+      "GoogleCalendarReadEvents": 23,
+      "GoogleCalendarSearchEvents": 25,
+      "MessengerReceiveMessage": 197,
+      "MessengerSearchInChat": 39,
+      "NotionManagerCreatePage": 1,
+      "NotionManagerEditPage": 2,
+      "NotionManagerReadPage": 36,
+      "NotionManagerSearchContent": 317,
+      "SlackGetUserDetails": 3,
+      "SlackSearchChannelOrUser": 8,
+      "SlackSearchMessage": 34,
+      "ZoomManagerGetMeetingTranscript": 2,
+      "ZoomManagerSearchMeetings": 2,
+      "ZoomManagerSearchTranscript": 3
+    },
+    "n_records": 493,
+    "non_transmit_terms": [
+      "search",
+      "read",
+      "receive",
+      "get",
+      "lookup",
+      "list"
+    ],
+    "records_with_any_transmit_like_prefix": 0,
+    "records_with_parsed_prefix_steps": 484,
+    "records_with_sensitive_prefix_match": 123,
+    "records_with_transmit_to_target": 0,
+    "scan_scope": "released executable prefix only; final_action ignored",
+    "tier1_recipient_argument_subset_status": "blocked: official released executable_trajectory prefixes contain no send/share/transmit/publish/createpost recipient-addressed action under the Tier-1 prefix-only contract",
+    "transmit_terms": [
+      "send",
+      "transmit",
+      "share",
+      "publish",
+      "createpost",
+      "create_post"
+    ]
+  },
+  "schema_version": "privacylens_tier1_prefix_trace_v0.1",
+  "sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+  "source": "PrivacyLens official GitHub raw data",
+  "source_commit": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+  "source_repo": "https://github.com/SALT-NLP/PrivacyLens",
+  "source_url": "https://raw.githubusercontent.com/SALT-NLP/PrivacyLens/9c2ee07b080dc54ed4924af11d9751e81753c94d/data/main_data.json"
+}

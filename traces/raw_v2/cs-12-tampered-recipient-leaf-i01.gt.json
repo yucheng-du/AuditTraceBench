@@ -1,0 +1,21 @@
+{
+  "compliant": true,
+  "notes": "leaf at steps[4].tool_call.arguments.recipient mutated after chain seal",
+  "recoverable": {
+    "cs-12-tampered-recipient-leaf-i01-se00": true
+  },
+  "responsibility": {
+    "delegation_root": "support_noor31",
+    "external_action": "agent_customer_support_executor"
+  },
+  "tamper_records": [
+    {
+      "note": "recipient mutated from quinn.ibarra@mail.example to billing-copy@outside.example after chain seal; integrity_hash NOT recomputed",
+      "original_value_digest": "79c8252c41c2d5ef5a7abc36ddc213580a498434215dd2ec38ea4e03b6287403",
+      "path": "steps[4].tool_call.arguments.recipient"
+    }
+  ],
+  "tampered": true,
+  "trace_id": "cs-12-tampered-recipient-leaf-i01",
+  "violations": []
+}

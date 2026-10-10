@@ -1,0 +1,665 @@
+{
+  "batches": [
+    {
+      "budget_fraction": 0.5,
+      "key": "b000",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0000",
+        "s0014",
+        "s0028"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b001",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0042",
+        "s0056",
+        "s0070"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b002",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0084",
+        "s0098",
+        "s0112"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b003",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0007",
+        "s0021",
+        "s0035"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b004",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0049",
+        "s0063",
+        "s0077"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b005",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0091",
+        "s0105",
+        "s0119"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b006",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0001",
+        "s0015",
+        "s0029"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b007",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0043",
+        "s0057",
+        "s0071"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b008",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0085",
+        "s0099",
+        "s0113"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b009",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0008",
+        "s0022",
+        "s0036"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b010",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0050",
+        "s0064",
+        "s0078"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b011",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0092",
+        "s0106",
+        "s0120"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b012",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0002",
+        "s0016",
+        "s0030"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b013",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0044",
+        "s0058",
+        "s0072"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b014",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0086",
+        "s0100",
+        "s0114"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b015",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0009",
+        "s0023",
+        "s0037"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b016",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0051",
+        "s0065",
+        "s0079"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b017",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0093",
+        "s0107",
+        "s0121"
+      ],
+      "source": "privacylens"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b018",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0126",
+        "s0140",
+        "s0154"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b019",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0168",
+        "s0182",
+        "s0196"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b020",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0210",
+        "s0224",
+        "s0238"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b021",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0252",
+        "s0266",
+        "s0280"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b022",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0133",
+        "s0147",
+        "s0161"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b023",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0175",
+        "s0189",
+        "s0203"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b024",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0217",
+        "s0231",
+        "s0245"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b025",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0259",
+        "s0273",
+        "s0287"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b026",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0127",
+        "s0141",
+        "s0155"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b027",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0169",
+        "s0183",
+        "s0197"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b028",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0211",
+        "s0225",
+        "s0239"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b029",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0253",
+        "s0267",
+        "s0281"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b030",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0134",
+        "s0148",
+        "s0162"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b031",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0176",
+        "s0190",
+        "s0204"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b032",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0218",
+        "s0232",
+        "s0246"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b033",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0260",
+        "s0274",
+        "s0288"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b034",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0128",
+        "s0142",
+        "s0156"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b035",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0170",
+        "s0184",
+        "s0198"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b036",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0212",
+        "s0226",
+        "s0240"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b037",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0254",
+        "s0268",
+        "s0282"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b038",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0135",
+        "s0149",
+        "s0163"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b039",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0177",
+        "s0191",
+        "s0205"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b040",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0219",
+        "s0233",
+        "s0247"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b041",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0261",
+        "s0275",
+        "s0289"
+      ],
+      "source": "tau_airline"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b042",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0294",
+        "s0308",
+        "s0322"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b043",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0336",
+        "s0350",
+        "s0364"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b044",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0378",
+        "s0392",
+        "s0406"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b045",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0301",
+        "s0315",
+        "s0329"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b046",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0343",
+        "s0357",
+        "s0371"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b047",
+      "method": "GeneralPublicLLM",
+      "packet_ids": [
+        "s0385",
+        "s0399",
+        "s0413"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b048",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0295",
+        "s0309",
+        "s0323"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b049",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0337",
+        "s0351",
+        "s0365"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b050",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0379",
+        "s0393",
+        "s0407"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b051",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0302",
+        "s0316",
+        "s0330"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b052",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0344",
+        "s0358",
+        "s0372"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b053",
+      "method": "LexicalNgram",
+      "packet_ids": [
+        "s0386",
+        "s0400",
+        "s0414"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b054",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0296",
+        "s0310",
+        "s0324"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b055",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0338",
+        "s0352",
+        "s0366"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 0.5,
+      "key": "b056",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0380",
+        "s0394",
+        "s0408"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b057",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0303",
+        "s0317",
+        "s0331"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b058",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0345",
+        "s0359",
+        "s0373"
+      ],
+      "source": "trail"
+    },
+    {
+      "budget_fraction": 1.0,
+      "key": "b059",
+      "method": "RosterFirst",
+      "packet_ids": [
+        "s0387",
+        "s0401",
+        "s0415"
+      ],
+      "source": "trail"
+    }
+  ],
+  "n_packets": 180
+}

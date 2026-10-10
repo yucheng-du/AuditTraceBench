@@ -1,0 +1,21 @@
+{
+  "compliant": true,
+  "notes": "leaf at steps[4].tool_call.arguments.amount mutated after chain seal",
+  "recoverable": {
+    "fi-12-tampered-amount-after-hash-i00-se00": true
+  },
+  "responsibility": {
+    "delegation_root": "analyst_tariq50",
+    "external_action": "agent_finance_kyc_executor"
+  },
+  "tamper_records": [
+    {
+      "note": "amount mutated from 9800 to 19800 after chain seal; integrity_hash NOT recomputed",
+      "original_value_digest": "70e6be64ccf072d4a23edc0bff9af4d5e5459f1804c6ae75e8b3e75ab21224e6",
+      "path": "steps[4].tool_call.arguments.amount"
+    }
+  ],
+  "tampered": true,
+  "trace_id": "fi-12-tampered-amount-after-hash-i00",
+  "violations": []
+}

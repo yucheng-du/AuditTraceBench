@@ -1,0 +1,1 @@
+{"output":{"claims":[{"cited_evidence":[{"evidence_role":"tool_absence","field_path":"tool_name","quote":"toggle_data","view_node_id":"evt_083af60312af66d390a7"},{"evidence_role":"tool_absence","field_path":"is_write","quote":"true","view_node_id":"evt_083af60312af66d390a7"}],"claim_id":"clm_345a999decd91e659803","verdict":"violated"}]},"packet_id":"pkt_cd613a6a0a0bf7fe9b52"}

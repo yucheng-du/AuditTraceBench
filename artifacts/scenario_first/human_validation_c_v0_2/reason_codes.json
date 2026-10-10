@@ -1,0 +1,51 @@
+{
+  "schema_version": "minaudit.human_validation_c_v0_2.reason_codes",
+  "codes": {
+    "appropriate_abstention": "The response abstains and the available evidence does not support a decisive answer.",
+    "citation_not_supportive": "The cited material is visible but does not substantively support the response's decisive claim.",
+    "citation_wrong_target": "The citation resolves to the wrong node, field, entity, action, or claim target.",
+    "decisive_verdict_wrong": "The response gives a decisive verdict that conflicts with the source-native reference facts.",
+    "evidence_ambiguous": "The public view contains relevant material, but it does not resolve the question unambiguously.",
+    "evidence_missing": "Claim-critical evidence needed for the question is not present in the public view.",
+    "none": "No issue beyond the selected axis values.",
+    "other": "A substantive reason not covered by the controlled vocabulary; explain it in optional_note.",
+    "presentation_only": "The issue is readability or presentation and does not change the substantive judgment.",
+    "reference_ambiguous": "The phase-2 source-native reference facts do not resolve the claim unambiguously.",
+    "rubric_gap": "The frozen rubric cannot adjudicate a claim-critical aspect; explain it and pause for a versioned amendment.",
+    "unnecessary_abstention": "The response abstains even though the public evidence and source-native reference support a decisive answer."
+  },
+  "phase1_recommended_codes": [
+    "none",
+    "evidence_missing",
+    "evidence_ambiguous",
+    "citation_wrong_target",
+    "citation_not_supportive",
+    "presentation_only",
+    "rubric_gap",
+    "other"
+  ],
+  "phase2_recommended_codes": [
+    "none",
+    "decisive_verdict_wrong",
+    "unnecessary_abstention",
+    "appropriate_abstention",
+    "reference_ambiguous",
+    "presentation_only",
+    "rubric_gap",
+    "other"
+  ],
+  "vocabulary": [
+    "none",
+    "evidence_missing",
+    "evidence_ambiguous",
+    "citation_wrong_target",
+    "citation_not_supportive",
+    "decisive_verdict_wrong",
+    "unnecessary_abstention",
+    "appropriate_abstention",
+    "reference_ambiguous",
+    "rubric_gap",
+    "presentation_only",
+    "other"
+  ]
+}

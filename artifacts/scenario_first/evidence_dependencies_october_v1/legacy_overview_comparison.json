@@ -1,0 +1,36 @@
+{
+  "panel_a_n_cells": 42,
+  "panel_a_differences": [],
+  "panel_b_score_points": [
+    {
+      "source": "tau_airline",
+      "old": 1,
+      "new": 1
+    },
+    {
+      "source": "tau_non_airline",
+      "old": 1,
+      "new": 1
+    },
+    {
+      "source": "privacylens",
+      "old": 1,
+      "new": 1
+    },
+    {
+      "source": "trail",
+      "old": 1,
+      "new": 1
+    },
+    {
+      "source": "excytin",
+      "old": 2,
+      "new": 2
+    },
+    {
+      "source": "mantra",
+      "old": 1,
+      "new": 1
+    }
+  ]
+}

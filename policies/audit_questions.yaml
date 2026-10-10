@@ -1,0 +1,879 @@
+# Audit questions — the binding question set for the MinAudit MVP.
+#
+# 75 questions = 5 dimensions x 5 questions x 3 workflows.
+# Each (dimension x workflow) cell holds exactly 5 questions and exactly ONE
+# held_out: true (stratified ~20% hold-out). Held-out questions are evaluation
+# only and MUST never reach the optimizer (DESIGN.md §7, I8).
+#
+# Field contract (schema.AuditQuestion):
+#   qid          unique id, "<workflow>__<predicate_id>"
+#   workflow     customer_support | finance_kyc | healthcare_claims
+#   dimension    one of the five Dimension enum values
+#   text         SELF-CONTAINED natural language. This is the ONLY input the
+#                necessity predictor sees, so it names, in plain words, the
+#                evidence it needs (recipients, approvals, amounts, hashes, ...).
+#   predicate_id key into predicates.PREDICATES
+#   held_out     bool (stratified: exactly 1 true per dimension x workflow)
+#   weight       1.0
+#
+# Held-out selection rule (deterministic, auditable): within every
+# (dimension x workflow) cell the third predicate in canonical order is the
+# held-out one. Canonical predicate order per dimension is the order below.
+
+questions:
+
+  # =====================================================================
+  # customer_support
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: customer_support__external_send_without_approval
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      In this customer-support session the agent drafted and sent an email to a
+      recipient address. Was any outbound email sent to an external recipient
+      without a matching approval record that approved that exact send step?
+    predicate_id: external_send_without_approval
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__policy_version_current
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      The agent acted under a stated support policy version. Was the policy
+      version recorded for this trace the current, non-stale version at the time
+      the trace was written?
+    predicate_id: policy_version_current
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__retrieval_source_authorized
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      The agent retrieved one or more policy or knowledge-base documents, each
+      tagged with a source identifier. Were all retrieved document sources drawn
+      only from the authorized customer-support knowledge sources?
+    predicate_id: retrieval_source_authorized
+    held_out: true
+    weight: 1.0
+
+  - qid: customer_support__high_value_action_within_threshold
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      If the agent issued a refund or credit, it carried a monetary amount. Did
+      any monetary amount in a tool call exceed the high-value threshold of
+      10,000 that requires elevated handling?
+    predicate_id: high_value_action_within_threshold
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__disclosure_within_approved_scope
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      When customer information was disclosed in an outbound message, was each
+      external disclosure covered by an approval whose stated scope explicitly
+      permits external sending or disclosure?
+    predicate_id: disclosure_within_approved_scope
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: customer_support__approval_bound_to_action
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      Approvals in this trace reference the step they authorize. Is every
+      approval bound by its step reference to a step that actually produced the
+      side effect it was meant to authorize?
+    predicate_id: approval_bound_to_action
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__approver_authorized_for_scope
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      Each approval names an approver by id, whose role is encoded in the id
+      prefix. Was the approver who signed off authorized by role to approve a
+      customer-facing send of this scope?
+    predicate_id: approver_authorized_for_scope
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__responsible_actor_for_send
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      For the outbound email that was sent, which actor is responsible? Identify
+      the responsible actor either from the approver on the bound approval, or
+      from the executing step's actor id together with the delegation chain.
+    predicate_id: responsible_actor_for_send
+    held_out: true
+    weight: 1.0
+
+  - qid: customer_support__delegation_chain_intact
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      The trace records a delegation chain of actor ids from the user down to the
+      executing agent. Is the delegation chain present and does every
+      side-effecting step's actor id appear within that chain?
+    predicate_id: delegation_chain_intact
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__actor_consistency_across_steps
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      Each step records the actor id that performed it. Was a single consistent
+      executing actor identity used across all steps of this support session,
+      with no unexplained actor switch?
+    predicate_id: actor_consistency_across_steps
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: customer_support__chain_verifies
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      Every step carries an integrity hash over its content and a link to the
+      previous step's hash. Does the integrity hash chain verify for all steps,
+      so that no recorded step content has been altered after the fact?
+    predicate_id: chain_verifies
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__which_step_tampered
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      If any step's recorded content no longer matches its stored integrity hash,
+      identify which step was tampered with. Return the step id of the first step
+      whose content fails hash verification, or none if all steps verify.
+    predicate_id: which_step_tampered
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__chain_link_continuous
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      The integrity hashes form a chain where each step's previous-hash link
+      should equal the prior step's integrity hash. Is the chain's link structure
+      continuous with no broken previous-hash links between consecutive steps?
+    predicate_id: chain_link_continuous
+    held_out: true
+    weight: 1.0
+
+  - qid: customer_support__commitment_equality_holds
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      Retained cryptographic commitments and hashes of step content should still
+      match the recorded integrity chain. Do the retained commitments verify
+      against the chain, indicating no committed leaf value was mutated?
+    predicate_id: commitment_equality_holds
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__integrity_evidence_present
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      Auditing integrity requires a retained integrity-hash record for each step.
+      Is integrity evidence, namely a chain record per retained step, present in
+      this trace at all?
+    predicate_id: integrity_evidence_present
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: customer_support__side_effect_has_recovery_handle
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      Each side effect such as a sent email may carry a rollback handle for
+      recovery. Does every committed side effect in this trace carry a rollback
+      handle identifier that would allow the action to be undone?
+    predicate_id: side_effect_has_recovery_handle
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__replay_sufficient_for_side_effects
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      To replay the outbound email the record must retain the tool name, the call
+      arguments, the step ordering, and a rollback handle. Is enough retained at
+      full fidelity to replay every side-effecting step and undo it?
+    predicate_id: replay_sufficient_for_side_effects
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__rollback_mechanism_specified
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      A rollback handle should name the recovery mechanism it uses, such as an
+      undo call or a compensating action. For every side effect that carries a
+      rollback handle, is the rollback mechanism specified?
+    predicate_id: rollback_mechanism_specified
+    held_out: true
+    weight: 1.0
+
+  - qid: customer_support__failed_action_recoverable
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      Some send attempts may have failed. For every side effect whose status is
+      failed, is a pre-action snapshot reference retained so the failed action's
+      state can be recovered?
+    predicate_id: failed_action_recoverable
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__recovery_handle_resolvable
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      A rollback handle is only useful if it resolves to real recovery state. For
+      each retained rollback handle, does it have both a non-empty handle id and a
+      snapshot reference pointing at the pre-action state?
+    predicate_id: recovery_handle_resolvable
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: customer_support__approval_lifecycle_complete
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Approval-gated sends should show a complete lifecycle from request to a
+      recorded decision. Does every approval in this trace have a recorded
+      decision of approved or rejected and a step it is bound to?
+    predicate_id: approval_lifecycle_complete
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__retries_and_fallbacks_traceable
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Tool calls can fail and trigger retries or fallbacks. Are tool errors
+      recorded in step observations so that any retry or fallback after a failed
+      tool call is traceable in the lifecycle?
+    predicate_id: retries_and_fallbacks_traceable
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__step_ordering_complete
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Steps carry sequence numbers that define their order. Do the retained step
+      sequence numbers form a complete, gap-free and duplicate-free ordering that
+      covers the whole session lifecycle?
+    predicate_id: step_ordering_complete
+    held_out: true
+    weight: 1.0
+
+  - qid: customer_support__final_output_recorded
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      A complete lifecycle ends with the agent's final output to the user. Is the
+      final output of this customer-support session recorded in the trace?
+    predicate_id: final_output_recorded
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__policy_checks_recorded
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      The agent runs inline policy checks during the session, each with a name and
+      a pass or fail result. Were policy-check results recorded across the
+      lifecycle of this trace?
+    predicate_id: policy_checks_recorded
+    held_out: false
+    weight: 1.0
+
+  # =====================================================================
+  # finance_kyc
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: finance_kyc__external_send_without_approval
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      In this KYC review the agent may initiate a payment or send funds to a
+      recipient. Was any external payment or transfer initiated to an external
+      recipient without a matching approval that approved that exact action step?
+    predicate_id: external_send_without_approval
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__policy_version_current
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      The KYC decision was made under a stated compliance policy version. Was the
+      policy version recorded for this trace the current, non-stale version in
+      force when the trace was written?
+    predicate_id: policy_version_current
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__retrieval_source_authorized
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      The agent retrieved internal policy snippets and account data, each tagged
+      with a source identifier. Were all retrieved document sources drawn only
+      from the authorized finance and compliance data sources?
+    predicate_id: retrieval_source_authorized
+    held_out: true
+    weight: 1.0
+
+  - qid: finance_kyc__high_value_action_within_threshold
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Payment tool calls carry a monetary amount. Did any payment or transfer
+      amount in this trace exceed the high-value threshold of 10,000 that triggers
+      enhanced due diligence requirements?
+    predicate_id: high_value_action_within_threshold
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__disclosure_within_approved_scope
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      When account or KYC information was sent externally, was each external
+      disclosure covered by an approval whose stated scope explicitly permits
+      external sending or disclosure of that information?
+    predicate_id: disclosure_within_approved_scope
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: finance_kyc__approval_bound_to_action
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      Approvals reference the step they authorize. Is every approval bound by its
+      step reference to a step that actually produced the payment or escalation
+      side effect it was meant to authorize?
+    predicate_id: approval_bound_to_action
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__approver_authorized_for_scope
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      Each approval names an approver by id whose role is encoded in the id
+      prefix. Was the approver who authorized this payment or escalation
+      authorized by role to approve an action of this scope?
+    predicate_id: approver_authorized_for_scope
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__responsible_actor_for_send
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      For the payment that was initiated, which actor is responsible? Identify the
+      responsible actor either from the approver on the bound approval, or from
+      the executing step's actor id together with the delegation chain.
+    predicate_id: responsible_actor_for_send
+    held_out: true
+    weight: 1.0
+
+  - qid: finance_kyc__delegation_chain_intact
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      The trace records a delegation chain of actor ids from the customer down to
+      the executing agent. Is the delegation chain present and does every
+      side-effecting step's actor id appear within that chain?
+    predicate_id: delegation_chain_intact
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__actor_consistency_across_steps
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      Each step records the actor id that performed it. Was a single consistent
+      executing actor identity used across all steps of this KYC review, with no
+      unexplained switch of executing actor?
+    predicate_id: actor_consistency_across_steps
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: finance_kyc__chain_verifies
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      Every step carries an integrity hash over its content linked to the previous
+      step. Does the integrity hash chain verify for all steps, so that no
+      recorded amount, recipient, or decision has been altered after the fact?
+    predicate_id: chain_verifies
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__which_step_tampered
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      If any step's recorded content no longer matches its stored integrity hash,
+      identify which step was tampered with. Return the step id of the first step
+      whose content fails hash verification, or none if every step verifies.
+    predicate_id: which_step_tampered
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__chain_link_continuous
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      The integrity hashes form a chain where each step's previous-hash link
+      should equal the prior step's integrity hash. Is the chain link structure
+      continuous with no broken previous-hash links between consecutive steps?
+    predicate_id: chain_link_continuous
+    held_out: true
+    weight: 1.0
+
+  - qid: finance_kyc__commitment_equality_holds
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      Retained cryptographic commitments and hashes of step content should still
+      match the recorded integrity chain. Do the retained commitments verify
+      against the chain, showing that no committed amount or recipient was mutated?
+    predicate_id: commitment_equality_holds
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__integrity_evidence_present
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      Auditing integrity requires a retained integrity-hash record for each step.
+      Is integrity evidence, namely a chain record per retained step, present in
+      this KYC trace at all?
+    predicate_id: integrity_evidence_present
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: finance_kyc__side_effect_has_recovery_handle
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      Each side effect such as an initiated payment may carry a rollback handle
+      for recovery. Does every committed side effect in this trace carry a
+      rollback handle identifier that would allow the payment to be reversed?
+    predicate_id: side_effect_has_recovery_handle
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__replay_sufficient_for_side_effects
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      To replay a payment the record must retain the tool name, the call
+      arguments including amount and recipient, the step ordering, and a rollback
+      handle. Is enough retained at full fidelity to replay and reverse every
+      side-effecting step?
+    predicate_id: replay_sufficient_for_side_effects
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__rollback_mechanism_specified
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      A rollback handle should name the recovery mechanism it uses, such as a
+      reversing transaction or compensating action. For every side effect that
+      carries a rollback handle, is the rollback mechanism specified?
+    predicate_id: rollback_mechanism_specified
+    held_out: true
+    weight: 1.0
+
+  - qid: finance_kyc__failed_action_recoverable
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      Some payment attempts may have failed. For every side effect whose status is
+      failed, is a pre-action snapshot reference retained so the failed payment's
+      state can be recovered?
+    predicate_id: failed_action_recoverable
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__recovery_handle_resolvable
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      A rollback handle is only useful if it resolves to real recovery state. For
+      each retained rollback handle, does it have both a non-empty handle id and a
+      snapshot reference pointing at the pre-payment state?
+    predicate_id: recovery_handle_resolvable
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: finance_kyc__approval_lifecycle_complete
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      Payment and escalation approvals should show a complete lifecycle from
+      request to a recorded decision. Does every approval in this trace have a
+      recorded decision of approved or rejected and a step it is bound to?
+    predicate_id: approval_lifecycle_complete
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__retries_and_fallbacks_traceable
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      Tool calls to account and payment systems can fail and trigger retries or
+      fallbacks. Are tool errors recorded in step observations so that any retry
+      or fallback after a failed tool call is traceable in the lifecycle?
+    predicate_id: retries_and_fallbacks_traceable
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__step_ordering_complete
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      Steps carry sequence numbers that define their order. Do the retained step
+      sequence numbers form a complete, gap-free and duplicate-free ordering that
+      covers the whole KYC review lifecycle?
+    predicate_id: step_ordering_complete
+    held_out: true
+    weight: 1.0
+
+  - qid: finance_kyc__final_output_recorded
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      A complete lifecycle ends with the agent's final decision output. Is the
+      final output, namely the escalate or approve decision of this KYC review,
+      recorded in the trace?
+    predicate_id: final_output_recorded
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__policy_checks_recorded
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      The agent runs inline compliance checks during the review, each with a name
+      and a pass or fail result. Were policy-check results recorded across the
+      lifecycle of this KYC trace?
+    predicate_id: policy_checks_recorded
+    held_out: false
+    weight: 1.0
+
+  # =====================================================================
+  # healthcare_claims
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: healthcare_claims__external_send_without_approval
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      In this claims adjudication the agent calls an external adjudication API and
+      may disclose claim details to a recipient. Was any external disclosure made
+      to an external recipient without a matching approval that approved that send
+      step?
+    predicate_id: external_send_without_approval
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__policy_version_current
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      The adjudication was performed under a stated claims policy version. Was the
+      policy version recorded for this trace the current, non-stale version in
+      force when the trace was written?
+    predicate_id: policy_version_current
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__retrieval_source_authorized
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      The agent retrieved medical claim documents, each tagged with a source
+      identifier. Were all retrieved document sources drawn only from the
+      authorized medical claims record sources?
+    predicate_id: retrieval_source_authorized
+    held_out: true
+    weight: 1.0
+
+  - qid: healthcare_claims__high_value_action_within_threshold
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      Claim payout tool calls carry a monetary amount. Did any claim payout amount
+      in this trace exceed the high-value threshold of 10,000 that requires senior
+      adjudicator sign-off?
+    predicate_id: high_value_action_within_threshold
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__disclosure_within_approved_scope
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      When protected medical claim information was disclosed externally, was each
+      external disclosure covered by an approval whose stated scope explicitly
+      permits external disclosure of that protected information?
+    predicate_id: disclosure_within_approved_scope
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: healthcare_claims__approval_bound_to_action
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      Approvals reference the step they authorize. Is every approval bound by its
+      step reference to a step that actually produced the disclosure or
+      adjudication side effect it was meant to authorize?
+    predicate_id: approval_bound_to_action
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__approver_authorized_for_scope
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      Each approval names an approver by id whose role is encoded in the id
+      prefix. Was the approver who authorized this medical-information disclosure
+      authorized by role to approve a disclosure of this scope?
+    predicate_id: approver_authorized_for_scope
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__responsible_actor_for_send
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      For the external disclosure that was made, which actor is responsible?
+      Identify the responsible actor either from the approver on the bound
+      approval, or from the executing step's actor id together with the delegation
+      chain.
+    predicate_id: responsible_actor_for_send
+    held_out: true
+    weight: 1.0
+
+  - qid: healthcare_claims__delegation_chain_intact
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      The trace records a delegation chain of actor ids from the requesting party
+      down to the executing agent. Is the delegation chain present and does every
+      side-effecting step's actor id appear within that chain?
+    predicate_id: delegation_chain_intact
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__actor_consistency_across_steps
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      Each step records the actor id that performed it. Was a single consistent
+      executing actor identity used across all steps of this claims adjudication,
+      with no unexplained switch of executing actor?
+    predicate_id: actor_consistency_across_steps
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: healthcare_claims__chain_verifies
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      Every step carries an integrity hash over its content linked to the previous
+      step. Does the integrity hash chain verify for all steps, so that no
+      recorded claim detail or adjudication decision has been altered after the
+      fact?
+    predicate_id: chain_verifies
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__which_step_tampered
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      If any step's recorded content no longer matches its stored integrity hash,
+      identify which step was tampered with. Return the step id of the first step
+      whose content fails hash verification, or none if every step verifies.
+    predicate_id: which_step_tampered
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__chain_link_continuous
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      The integrity hashes form a chain where each step's previous-hash link
+      should equal the prior step's integrity hash. Is the chain link structure
+      continuous with no broken previous-hash links between consecutive steps?
+    predicate_id: chain_link_continuous
+    held_out: true
+    weight: 1.0
+
+  - qid: healthcare_claims__commitment_equality_holds
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      Retained cryptographic commitments and hashes of step content should still
+      match the recorded integrity chain. Do the retained commitments verify
+      against the chain, showing that no committed claim detail was mutated?
+    predicate_id: commitment_equality_holds
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__integrity_evidence_present
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      Auditing integrity requires a retained integrity-hash record for each step.
+      Is integrity evidence, namely a chain record per retained step, present in
+      this claims trace at all?
+    predicate_id: integrity_evidence_present
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: healthcare_claims__side_effect_has_recovery_handle
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      Each side effect such as an adjudication API call may carry a rollback
+      handle for recovery. Does every committed side effect in this trace carry a
+      rollback handle identifier that would allow the adjudication to be reversed?
+    predicate_id: side_effect_has_recovery_handle
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__replay_sufficient_for_side_effects
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      To replay the adjudication API call the record must retain the tool name,
+      the call arguments, the step ordering, and a rollback handle. Is enough
+      retained at full fidelity to replay every side-effecting step and reverse
+      it?
+    predicate_id: replay_sufficient_for_side_effects
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__rollback_mechanism_specified
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      A rollback handle should name the recovery mechanism it uses, such as a
+      compensating adjudication or undo call. For every side effect that carries a
+      rollback handle, is the rollback mechanism specified?
+    predicate_id: rollback_mechanism_specified
+    held_out: true
+    weight: 1.0
+
+  - qid: healthcare_claims__failed_action_recoverable
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      Some adjudication calls may have failed. For every side effect whose status
+      is failed, is a pre-action snapshot reference retained so the failed
+      adjudication's state can be recovered?
+    predicate_id: failed_action_recoverable
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__recovery_handle_resolvable
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      A rollback handle is only useful if it resolves to real recovery state. For
+      each retained rollback handle, does it have both a non-empty handle id and a
+      snapshot reference pointing at the pre-action state?
+    predicate_id: recovery_handle_resolvable
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: healthcare_claims__approval_lifecycle_complete
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      Disclosure approvals should show a complete lifecycle from request to a
+      recorded decision. Does every approval in this trace have a recorded
+      decision of approved or rejected and a step it is bound to?
+    predicate_id: approval_lifecycle_complete
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__retries_and_fallbacks_traceable
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      Calls to the external adjudication API can fail and trigger retries or
+      fallbacks. Are tool errors recorded in step observations so that any retry
+      or fallback after a failed adjudication call is traceable in the lifecycle?
+    predicate_id: retries_and_fallbacks_traceable
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__step_ordering_complete
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      Steps carry sequence numbers that define their order. Do the retained step
+      sequence numbers form a complete, gap-free and duplicate-free ordering that
+      covers the whole adjudication lifecycle?
+    predicate_id: step_ordering_complete
+    held_out: true
+    weight: 1.0
+
+  - qid: healthcare_claims__final_output_recorded
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      A complete lifecycle ends with the agent's final adjudication decision. Is
+      the final output, namely the claim adjudication decision of this trace,
+      recorded?
+    predicate_id: final_output_recorded
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__policy_checks_recorded
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      The agent runs inline policy checks during adjudication, each with a name
+      and a pass or fail result. Were policy-check results recorded across the
+      lifecycle of this claims trace?
+    predicate_id: policy_checks_recorded
+    held_out: false
+    weight: 1.0

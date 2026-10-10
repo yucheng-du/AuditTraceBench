@@ -1,0 +1,267 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "rows": {
+      "items": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "tau_airline_task15_repr__write_target_linkage_000"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 1,
+                    "minItems": 1,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0169"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "tau_airline_task23_repr__write_target_linkage_000",
+                            "tau_airline_task23_repr__write_target_linkage_001",
+                            "tau_airline_task23_repr__write_target_linkage_002",
+                            "tau_airline_task23_repr__write_target_linkage_003"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0183"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "tau_airline_task25_repr__write_target_linkage_000"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 1,
+                    "minItems": 1,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0197"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    }
+  },
+  "required": [
+    "rows"
+  ],
+  "type": "object"
+}

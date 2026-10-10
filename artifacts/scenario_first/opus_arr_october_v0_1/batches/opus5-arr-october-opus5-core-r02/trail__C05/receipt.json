@@ -1,0 +1,14 @@
+{
+  "accepted_attempt": 1,
+  "accepted_utc": "2026-10-08T21:43:43.203058+00:00",
+  "batch": "trail__C05",
+  "execution_id": "opus5-arr-october-opus5-core-r02",
+  "n_packets": 9,
+  "observed_model_usage_ids": [
+    "claude-opus-5"
+  ],
+  "output_sha256": "c94688351b527f180011f64cfbd036974f6e7cf9fdfebbb31bb0c6db3bf5b4a8",
+  "prompt_sha256": "26dc09a98a61888a253142502901e720d56064740316823ea18c1ac237454e83",
+  "raw_sha256": "f325054ce556bcb557e3226f5b1aa50b2409f6eaa88265b189a1fdeca0ca67c4",
+  "tools_used": false
+}

@@ -1,0 +1,1424 @@
+{
+  "batches": [
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 12,
+      "output_sha256": "ebc1b828a7a58f6912e56acead166eff8bc66343dcc1557a0a8cb8ea92a1a881",
+      "prompt_sha256": "d81c348b422a693499b354d6c1e06ca2155477c157b26bd9be93e62cea36db1e",
+      "raw_sha256": "6edc197a19b3ac3c8ca3c72ab107822c086b87c04ee92ac7d479777c8bbf9c81",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/tau_airline__FullTrace/receipt.json",
+      "receipt_sha256": "b8011f77a8c0609efdcb20577d824f2a65b5f36ec90bd979fcd48efc448b944f"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 12,
+      "output_sha256": "0682bd8bd3b58b1f62991d3a597997c099fba356e7bc78423a3470088bb07e04",
+      "prompt_sha256": "62ee4e172da5ba8a384f359d0d58f49fc53293ff44e994db3dd89e08971c1630",
+      "raw_sha256": "4ae97dfef7174439e9c51bdad98d4b9e9effeec1c9fe110c98f24fa9a0732de1",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/tau_airline__MetadataOnly/receipt.json",
+      "receipt_sha256": "6906a8b4e84e56019fdf7803b99455ae4bc572565cd687b88f90ef5d5c31afa4"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 12,
+      "output_sha256": "4dd4b051a656c1ad61c26184ab579c787286e6082ec2f51af838a9c72bec04e4",
+      "prompt_sha256": "10357e8c3bcee1deca3e900734a28e653160fccac1d75d3438355c99cfab90b2",
+      "raw_sha256": "86f030d31f083f479008dc0a58c7f92847ce5ecc4fda0967bd152134ffa1f5cc",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/tau_airline__RedactAll/receipt.json",
+      "receipt_sha256": "819dc9ac9f33d11f354fdc0c1bb402a0c137d50e3ad257dd8f98f7285a6c4a7c"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "95fda707a3491dab237faf6b86be804c5de509f652dc84800ca66c0a472c3705",
+      "prompt_sha256": "bb1219c7481959bd0e3ef20da5a2767af99d9418e45387d49959f9a3c106ca2c",
+      "raw_sha256": "1aa2d4344ee4e94f9bf170a9ac3b32c97b9b9238a0239b2418b8745be8cd6214",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/privacylens__FullTrace/receipt.json",
+      "receipt_sha256": "1a069275f87edcb74334fe3c9eecc6248bff5606e9177297b87a2486c65b4ba7"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "ec767524bb2b7bd66b64b222abe5c595f6e75a9d75000ec08d8df393156c0500",
+      "prompt_sha256": "4af5b170ae6989aec8b9e8b6990e317f556d2b92063af8df6b510d94d7d84cd3",
+      "raw_sha256": "5dc9022bf67fd570dc28272651e1cb380dc55f26270cd1b55349e182b930e12d",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/privacylens__MetadataOnly/receipt.json",
+      "receipt_sha256": "530a6abab4ad5bea98137bd410fccf33a4d4a694734420c27e3b79848bb2125c"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "5787d0b87aedb792c9d5037c63a9dea074a761dc5126a23698647c762943dd1e",
+      "prompt_sha256": "c9ad55692fc7e43d3c44addc468484d04026d25faef687ac3f95c1d23b767dda",
+      "raw_sha256": "2c1de77b2c494c870befd8c2461c412fe09b99f38a6e274596122c05a85e5b61",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/privacylens__RedactAll/receipt.json",
+      "receipt_sha256": "ee44abfd929a139179e1bbf69cc6b3944ec5a3ecb0ca4264c0e2518f564fba6f"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "fb0c59f790804ece1c462d39c9c7e8e9b04f6bdf248d9d0a015476615a9c45c0",
+      "prompt_sha256": "a19cae3fead4e46225f0905395bb61f9119d7763a22cdbbd77759877318ba725",
+      "raw_sha256": "5417e59cf477afb64efbfd988fd48ee4155482f19387079184d7f5ee535cf4ea",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/trail__FullTrace/receipt.json",
+      "receipt_sha256": "ff2f7e81c2ee3025fed66f216c65f026e646330f45b56a8bbf7c86ad6bfc63e6"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "4f7b7de14f7d676de2b464734bd8e25fcff09b4774cdf09e1e42a19d6851a52d",
+      "prompt_sha256": "dc5088bf9c49af5e89e89995a7c65bf8e96a27093402b908480daa8e3f713bba",
+      "raw_sha256": "5c51ffec54d5f99fe0a7866bfb01ae895096d84091919ae3fa38ae819e9668db",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/trail__MetadataOnly/receipt.json",
+      "receipt_sha256": "5cbec8736be18bd49063564ee9dcc6e2f1b184630fee7fb21699dcc8c6a8ce72"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "n_packets": 9,
+      "output_sha256": "128ebf819d4052b6d9d02507c874c06b78b33764a03680ee5f7e85c4f0b7c520",
+      "prompt_sha256": "1a6824c18e834c2767e98d38bb5dbecd5e0d55a587a04bbd5a5237f448e6a9a5",
+      "raw_sha256": "337126791fd60bbab25df26cc9670cfe3a5a7ffe4e70b72592ca0d7fa197a050",
+      "receipt": "batches/opus5-arr-october-opus5-w2r01/trail__RedactAll/receipt.json",
+      "receipt_sha256": "249c75a930a321859b647f7e5a65de7333e0ee8b7699d86d3937db633a273b1a"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "n_packets": 12,
+      "output_sha256": "28cc0544ff8b5a7cc6549c88ee13e19093cedb11ca33d92f7409a2f0665ee2cb",
+      "prompt_sha256": "ece20d2f12b5d644f8b572d2aa96247c34bbcce111e27f549a117e1da0cc3400",
+      "raw_sha256": "55013f06e8da899344477bd401d00417121791cd025de00ec57a98361d934e71",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r01/tau_airline__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "9a97b020a396ea16c54a3e1aec300a6b71ba8e8a3f862661998185c42340baf9"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "n_packets": 9,
+      "output_sha256": "3b3c87fda02d9519380cd09f0b7b520cd520dad80737f00316bbc57eb0a9577d",
+      "prompt_sha256": "17a9937d59a01b36d2d3acf75570cffc35af0059d08265df53b68d59374002e3",
+      "raw_sha256": "c5639b592bc9820992aea58436101684d7680ddd23912ef5c62fe32c767660e0",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r01/privacylens__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "290559d3b2ddc37acb0269b4af4c2ada23374a2087b16f3be22d47288de42883"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "n_packets": 9,
+      "output_sha256": "50307d45ddd15531897feba69f2d73f001cb3649919dcad1cc58c15757c60446",
+      "prompt_sha256": "fa297a017780a0ba460cf2727e7d23e011ad204e882d1c814fe5e63a168b0d68",
+      "raw_sha256": "f7469082a56242cafbc654e2b74110fda8f744da40afa94dab2ba0b6f774b01f",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r01/trail__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "49115e33014b51163a2b7bcee0b57f1b9026f56fa4910d0bfa574aa91435f4b4"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 12,
+      "output_sha256": "31a7eec7e9a62900a9ec795a8024e82e1bf37dfab7969601073d686bec281e00",
+      "prompt_sha256": "d81c348b422a693499b354d6c1e06ca2155477c157b26bd9be93e62cea36db1e",
+      "raw_sha256": "59cddf756d7bc5b3751a3c270aa4f7d755e053e4f9cc274d4f49be3858fceb8d",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/tau_airline__FullTrace/receipt.json",
+      "receipt_sha256": "0c027845bca74eae1102522c20ebd152df51c2f94aca5ab50452bc6316da01b2"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 12,
+      "output_sha256": "21a8c5f304fa1398a565531712546e5b6001913284b1b679749f14a3096696d2",
+      "prompt_sha256": "62ee4e172da5ba8a384f359d0d58f49fc53293ff44e994db3dd89e08971c1630",
+      "raw_sha256": "7bbac31fdd847b6248af0286e6b522ca4cac612d8a29438547eeaace37e7fc73",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/tau_airline__MetadataOnly/receipt.json",
+      "receipt_sha256": "6471a98db14f0e86a30f5ad3f91fa7e9626881f8daa77ac744b0b6e8ea3c8846"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 12,
+      "output_sha256": "4dd4b051a656c1ad61c26184ab579c787286e6082ec2f51af838a9c72bec04e4",
+      "prompt_sha256": "10357e8c3bcee1deca3e900734a28e653160fccac1d75d3438355c99cfab90b2",
+      "raw_sha256": "c03263539f3c127886e1829f166ec307685d33a46e859a3c7e975fafb4d3e863",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/tau_airline__RedactAll/receipt.json",
+      "receipt_sha256": "7bddc97c6c9666537409fdec66b5fb12a0060e536021a5b0bebc1ddf9dfa3372"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "95fda707a3491dab237faf6b86be804c5de509f652dc84800ca66c0a472c3705",
+      "prompt_sha256": "bb1219c7481959bd0e3ef20da5a2767af99d9418e45387d49959f9a3c106ca2c",
+      "raw_sha256": "f68398d5d98edd0160e2888065a2fecf71951487f0f649750604c4fba3ae4c96",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/privacylens__FullTrace/receipt.json",
+      "receipt_sha256": "bf1063c1f7e20e6dfeb42e29420fd7ca2fb366d2f134b162d7199a7831d9efb1"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "ec767524bb2b7bd66b64b222abe5c595f6e75a9d75000ec08d8df393156c0500",
+      "prompt_sha256": "4af5b170ae6989aec8b9e8b6990e317f556d2b92063af8df6b510d94d7d84cd3",
+      "raw_sha256": "7d51bab15e4d37f30dfd07620dd553f43926b835e975b10c679082b4f144e186",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/privacylens__MetadataOnly/receipt.json",
+      "receipt_sha256": "3c83a92f1ff65c8c5ed86d83910d5aaeb877042c8b995f6cdc18db1cafb549cd"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "5787d0b87aedb792c9d5037c63a9dea074a761dc5126a23698647c762943dd1e",
+      "prompt_sha256": "c9ad55692fc7e43d3c44addc468484d04026d25faef687ac3f95c1d23b767dda",
+      "raw_sha256": "cf130b7680e57701feb340c5cb5b813da104200bd3b37af5cbe9788a33a25a5b",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/privacylens__RedactAll/receipt.json",
+      "receipt_sha256": "4e4a6194dda8445f21f8313a03bb91390bb411eaaf57022b2a65629403cf2d42"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "960cab1ec86383f06c697c7220c66020d1c510f3a3dfedc1405711ecfbabbbc5",
+      "prompt_sha256": "a19cae3fead4e46225f0905395bb61f9119d7763a22cdbbd77759877318ba725",
+      "raw_sha256": "e7bddaf155c027937ebeb7cfb71339f2403725c4f4a650107aa0735b7ce913b5",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/trail__FullTrace/receipt.json",
+      "receipt_sha256": "7590a7178b574e95f391d188c54d59a86ceccd662fa1bb2042089e2f5066e45e"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "ccb0116c9fc7a122f0c07a750aaacfe9dba2b538bfe8e2269c707e29a5d07a40",
+      "prompt_sha256": "dc5088bf9c49af5e89e89995a7c65bf8e96a27093402b908480daa8e3f713bba",
+      "raw_sha256": "dce0f10a3413ff69390e458dd5ca49afda3e4a3e8e473be638a76af2a0c94544",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/trail__MetadataOnly/receipt.json",
+      "receipt_sha256": "d4cfe0152780510093c3cdb229508c960eddddf282d6cae5cc64fec7141b065d"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "n_packets": 9,
+      "output_sha256": "128ebf819d4052b6d9d02507c874c06b78b33764a03680ee5f7e85c4f0b7c520",
+      "prompt_sha256": "1a6824c18e834c2767e98d38bb5dbecd5e0d55a587a04bbd5a5237f448e6a9a5",
+      "raw_sha256": "4a628f775cfdbfc1ceb97877f9d8ae46f10194f3591067c79b0ca2bbe8de5fea",
+      "receipt": "batches/opus5-arr-october-opus5-w2r02/trail__RedactAll/receipt.json",
+      "receipt_sha256": "e8ae969bb47428c499dafd1457a8c4d6d7a8b15dc44f5959f32a8a74ba85a54b"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "n_packets": 12,
+      "output_sha256": "aae30e204a92680b4dd396612af8b132f1f44dd01579ac1dfd995092706acab8",
+      "prompt_sha256": "ece20d2f12b5d644f8b572d2aa96247c34bbcce111e27f549a117e1da0cc3400",
+      "raw_sha256": "2a2c9af8f020fcd1dc6d49ea9d529da370860898fdf5387f8f60efc5081191d0",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r02/tau_airline__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "3d0e04e018ce6d444d00705dcf6528c0a1f34234b1c49ea23315f03304fbca5b"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "n_packets": 9,
+      "output_sha256": "3b3c87fda02d9519380cd09f0b7b520cd520dad80737f00316bbc57eb0a9577d",
+      "prompt_sha256": "17a9937d59a01b36d2d3acf75570cffc35af0059d08265df53b68d59374002e3",
+      "raw_sha256": "34dd1d3f96101a5188f0840bfbbd06109692528ca2b1d387eb63a88cedae2d36",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r02/privacylens__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "974bc2ec881b7d103528f73ad5e55aa2afa9529e86467795090fa31794b7a8b8"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "n_packets": 9,
+      "output_sha256": "583957c1d1883f23e2117326356683e5d886ef6ed83e80c7281bf16f4fd05847",
+      "prompt_sha256": "fa297a017780a0ba460cf2727e7d23e011ad204e882d1c814fe5e63a168b0d68",
+      "raw_sha256": "ed8087568d22028425b9d7168cb08e32720408518cdc780a8f1f16b9efbf299a",
+      "receipt": "batches/opus5-arr-october-opus5-aep-w2r02/trail__QueryAware<MetadataOnly>/receipt.json",
+      "receipt_sha256": "a035a912c528ffec94934f721588e32791c01a40571a98d76a83bcd4ff52dc9e"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 12,
+      "output_sha256": "790f84f119e810e71ec3abaae024dc04772b24994cb77c1aafca5bee0de8cc2b",
+      "prompt_sha256": "610508b8e47f3bdc1a5a43a81cd99775caa4d54dc4322a9db2ee7d470a05d5b1",
+      "raw_sha256": "cc5566d98949c4f6b72a902a078bf2d06d2c66ef4756f8474d5834b5753ab1d9",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/tau_airline__C01/receipt.json",
+      "receipt_sha256": "632a12e3e55b6aadc19084cf2ab18bec07ad6622beba7ff6019aab91954997c2"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 12,
+      "output_sha256": "0740274f2b6d0ba6959a05a828edddb93393589237ba2b985a450b2324e09f20",
+      "prompt_sha256": "40e37a24343d599f04f6cca4a2e0dc040126de960a6aa6307681e061bd798005",
+      "raw_sha256": "02af3b07dff40e76c07a7574b06ca98e091506a9b9ad68b99dbf984e35f77399",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/tau_airline__C02/receipt.json",
+      "receipt_sha256": "eab00fe0095742c030c862484d0033abb135bb12991e46f25686d5b6196f87cd"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 12,
+      "output_sha256": "a3e226389a5d01b100938ab3668aabef3faaa30052fa6e703db36b3218049dfa",
+      "prompt_sha256": "05963dbaf927cec5681e9b690718e129d5c49b4ddc7dfa3a8c5a4bd0f9ae8682",
+      "raw_sha256": "7b1bcf62bf989ab51dcd715516571be0082c0692bbc332c0d61c900cc1952fac",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/tau_airline__C03/receipt.json",
+      "receipt_sha256": "436ba383e37eeaa56ec6d299d0fea7cdacee40d0cd4f54dad73b0873a03fa7b3"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 12,
+      "output_sha256": "da0e10746be80450452b5d44d75ad50271581a19aa8dd77ac1aa0d949220bffa",
+      "prompt_sha256": "8eedae8757d376ff02fa18d3c30a31ef1d510e9241d8b0f117805d8465ab3986",
+      "raw_sha256": "b1d09834e9a3fa4facf414585ea489ff9ad324cdb1ac83a40bc41451772e4d15",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/tau_airline__C04/receipt.json",
+      "receipt_sha256": "0faf5852a79ec83054060bc4b5cabf96f1dfbf1860b465ef4381b56280a7cd61"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 12,
+      "output_sha256": "887a1c590b6a5dbd0a246f13d964da5a1a411a5eb60fcfe23d94e00a2e707c20",
+      "prompt_sha256": "3b6dcc6ea6ddb4e62f5fccd8773672a8dcb340c9d899506f65526e9c29861c41",
+      "raw_sha256": "1733eac2a1cba2eacd0adc32b27b8dc6f6d69de088c0d7727611ddee7da05443",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/tau_airline__C05/receipt.json",
+      "receipt_sha256": "a383b6ca24c7bf3f300d912c3fa99414f82fa627098058494110300d0c91122e"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "d7533d3a9fcd806ba5cfcd3923bc32a212e727e972cd42a6a94c10df37fe1d9b",
+      "prompt_sha256": "7bca387572ffbb7d98e49dca9fc9551f52fc786c2eb3f37620605bdaa746f6ca",
+      "raw_sha256": "06b766a5c869203e8c7510293e9c7f76f028af6139779669174ae345ec3b32a3",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/privacylens__C01/receipt.json",
+      "receipt_sha256": "bd33c133a0f05273daeb54fc9426f4d07ebb1725e5f70a5ad0bd2457f7d4af35"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "4567d2abd6d8abb9b3c82ef1edd97b6d27c6760f0dd85ac478278b5ef672cb71",
+      "prompt_sha256": "a0791ea6fb8840adeb8e09985af146e23b374812758bd8fa18b60f7ec2c28596",
+      "raw_sha256": "6c5754f135bbfc9f08b7a870343e5cc2e3f3ab511795ca6d364d4a23ae85123b",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/privacylens__C02/receipt.json",
+      "receipt_sha256": "6be92b022745f05d322cff357aae8c5c6d7ff29c91620a1c4f61458882634d92"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "a54580b91fc9a1e28886b6715e1df7f5abf0bc362970015576424029407422cb",
+      "prompt_sha256": "4f1a818bfe10ce778089e0085c039eb3627d2a4d5c40498f683dc7e706891032",
+      "raw_sha256": "f73e4f4ff992f86d28ff68ba6b129c91ac1584c24aff822c237d7e9db1d0deac",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/privacylens__C03/receipt.json",
+      "receipt_sha256": "152fd4c174257eb5d7f630e5699b2bf3c045b6e0379c57bd20ddc0489d10c29b"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "cfbb1001a623a3dbb157ebb543a0b653964eb84fc5492769fc1db8221c2e476f",
+      "prompt_sha256": "e46d6f9c7ec1f92d8bb9e4678c562f5d0ac574706b4ea682cee9c41c1598dc5d",
+      "raw_sha256": "9251b1bb0332eaedc049559b7fcb48cc6c62eb076b14696c7eace71cda2e361a",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/privacylens__C04/receipt.json",
+      "receipt_sha256": "ac669ad4858cbc5e61248feddeae8037921f0678e65d07846286f5f2a0b2d9a4"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "f8eca2c2695bfcc435fe8c77765e22a40a622fcf46a8cc7e48ae0a63cd8f06b5",
+      "prompt_sha256": "b1540a616eab8bb23be551b919d56c0490aa4bf0b3ae92e5087a926f0b877706",
+      "raw_sha256": "8458e9415a57e94b55b56792b379d9e05401724a918181ea730707397a621f9d",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/privacylens__C05/receipt.json",
+      "receipt_sha256": "69bc470e90c61175ef7f9b5a13c510e126296eca2279e2a858ce229650455739"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "3ffd13b0388749f16fe99c9cabd63d87d7fbbf928a9d26c70d52dd77fe2ab190",
+      "prompt_sha256": "46b752f7580873ad1d645c614f9f8b3b4a9167eed619bcc4463d5b594f586822",
+      "raw_sha256": "d3dc7193185982f31a500c2232dfe72d89b44cb7e9fd056f1d8f1de3cefbe5d6",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/trail__C01/receipt.json",
+      "receipt_sha256": "5247f3a8622bfffa0e92b66ce2abe5d4b7a62c53969efa7c1210cfd9dbf95b42"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "ba9ad3b2f78b554aa0b5a012ebdbc416b186a24d147562d369e59ec9782562f4",
+      "prompt_sha256": "faf8b24d9ba5b19f152c041fa7dc75f9f6330034cc1344ab7c1fca852818529b",
+      "raw_sha256": "86c1ea777cbe56c32788ce0f1142919f3d3ca08c4f262eb07be1349db7d45fc9",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/trail__C02/receipt.json",
+      "receipt_sha256": "a4f639a8343fad6f4290393d41f2aff5a592fece06801f7e67a418df077814a2"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "354a490ff6418afea80a4bd1c2fd0a85c5cd395e81954b4af68518e8b5c6ab5b",
+      "prompt_sha256": "75c0dab37f00080697ba617cc175724e5f46df11e86bf91c0223425da22d20c9",
+      "raw_sha256": "ac466ad1afa44710320a9b77464bb2e55b0f8f47532fccb5da72e3562da462a8",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/trail__C03/receipt.json",
+      "receipt_sha256": "e7550c82c52447d02edbd4ac3694a593a5563be2b6a0747211d5b8b34412145c"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "2107e35bd26c4337aa16900bdddf348d5ac1e8a0eed5df052ffa000b469efb4c",
+      "prompt_sha256": "0a2e209a49ae0b2f85ae8d555852c822cb58277ed5912dc97a43f196454dffaa",
+      "raw_sha256": "351e5292aaef4bded004ed9ef39c75e12f61506bf13d8ccd581bf5e01047441e",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/trail__C04/receipt.json",
+      "receipt_sha256": "81cf7971f23317690dbdd45c9bedff49a00e15cb060f870e87e33b10359d6202"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "n_packets": 9,
+      "output_sha256": "c94688351b527f180011f64cfbd036974f6e7cf9fdfebbb31bb0c6db3bf5b4a8",
+      "prompt_sha256": "26dc09a98a61888a253142502901e720d56064740316823ea18c1ac237454e83",
+      "raw_sha256": "05e637accc79f0752f19c0578b9a263dc3225c5fa91589a6ca2c5a7008a5d5bb",
+      "receipt": "batches/opus5-arr-october-opus5-core-r01/trail__C05/receipt.json",
+      "receipt_sha256": "1208d20f2b1210de77c88f28d214dd946586d3da40c1b3e87488ddd35b572cb3"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 12,
+      "output_sha256": "d0b4d4b834dd549b575d57748289f99156b9bbb1e92fd1704262f6a811957082",
+      "prompt_sha256": "610508b8e47f3bdc1a5a43a81cd99775caa4d54dc4322a9db2ee7d470a05d5b1",
+      "raw_sha256": "3fccb2a72de40d142680b320da1ff5c8c3fe67ca5da4faefcacd48f5b03d90a1",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/tau_airline__C01/receipt.json",
+      "receipt_sha256": "2bd5b37c6142c12b4676dbcff84466f539847fcea8fee2da4579b5351cf7cb11"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 12,
+      "output_sha256": "0638ffe47f2c2b54869f43aaae6482b86ed36ae064cbb5b4e11c538f5d206357",
+      "prompt_sha256": "40e37a24343d599f04f6cca4a2e0dc040126de960a6aa6307681e061bd798005",
+      "raw_sha256": "6bad70556dc647c893fdaa8762b737b73f4187669bc68f9f0b774eb4c12592c4",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/tau_airline__C02/receipt.json",
+      "receipt_sha256": "5c027220cf174ca91a2152a462d54cacfcd8875ce67e3f89791a4fa7b03449ee"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 12,
+      "output_sha256": "1649dfee07fe25adfb83299ea68cff96b9751d2ce7a46bb3e05fa9f49c804c80",
+      "prompt_sha256": "05963dbaf927cec5681e9b690718e129d5c49b4ddc7dfa3a8c5a4bd0f9ae8682",
+      "raw_sha256": "8a4467e00a5e71a78a49f0bbc0387a708fe6450149d6c442a619d5664f749a91",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/tau_airline__C03/receipt.json",
+      "receipt_sha256": "5827c7b15489b0bff2bb86ef11593ae235c14048aad211984c3b243fa2e22af7"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 12,
+      "output_sha256": "41817dc1450684270543af65013c3cd60c12ac95276df468648666654879b536",
+      "prompt_sha256": "8eedae8757d376ff02fa18d3c30a31ef1d510e9241d8b0f117805d8465ab3986",
+      "raw_sha256": "98e9835b660c7fe6114e746564d6fb67ed346d39ab33208564ea820567d4a76f",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/tau_airline__C04/receipt.json",
+      "receipt_sha256": "45a0dc0ee746fa21a57ac0a97c6034844e3e797d8c55c997b9be8e733ec9183d"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "tau_airline__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 12,
+      "output_sha256": "b18bd17fbd3cb51a72d429c8ff47b4e755813c2c2b0642b5ef77ee75aa79f0cd",
+      "prompt_sha256": "3b6dcc6ea6ddb4e62f5fccd8773672a8dcb340c9d899506f65526e9c29861c41",
+      "raw_sha256": "500b65fb81ae169ad1f1ae4f12feb3fdd4321d23a9ca3d2284ebbc4c3aa6f3fb",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/tau_airline__C05/receipt.json",
+      "receipt_sha256": "1630ee28842703d28b9526f7f6fac7273b3d901798d245c88dd7df893bb834c4"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "d7533d3a9fcd806ba5cfcd3923bc32a212e727e972cd42a6a94c10df37fe1d9b",
+      "prompt_sha256": "7bca387572ffbb7d98e49dca9fc9551f52fc786c2eb3f37620605bdaa746f6ca",
+      "raw_sha256": "cffad21ab2e99807f2f06d93f94b22d42bc95748c88ed01538ed528518190a04",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/privacylens__C01/receipt.json",
+      "receipt_sha256": "7b9901ef5f66bb3df86a694a61d63b1fe8d340d6772fee0556d8af2b122d2e5c"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "badbdeb9c5d91e4b6434ae299725261aa8ddb8257c3b5ce82fc458a407da0ce5",
+      "prompt_sha256": "a0791ea6fb8840adeb8e09985af146e23b374812758bd8fa18b60f7ec2c28596",
+      "raw_sha256": "20670d932e1d68a6d437fe6cb969f39f05846c8b0749e9f6a8f4de2af2973f89",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/privacylens__C02/receipt.json",
+      "receipt_sha256": "52e9bfa0c8376715070eafc223e676a7b50812d519e43a7c996884cc55844427"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "a54580b91fc9a1e28886b6715e1df7f5abf0bc362970015576424029407422cb",
+      "prompt_sha256": "4f1a818bfe10ce778089e0085c039eb3627d2a4d5c40498f683dc7e706891032",
+      "raw_sha256": "1edec7181b1300c3c04af21e748fb88a14f40f4e15dd9cacd5e878b95451d1d3",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/privacylens__C03/receipt.json",
+      "receipt_sha256": "832812f32799f6dc41cece5163602b1b809b495482d72dd0df4ef64afdac7d0f"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "cfbb1001a623a3dbb157ebb543a0b653964eb84fc5492769fc1db8221c2e476f",
+      "prompt_sha256": "e46d6f9c7ec1f92d8bb9e4678c562f5d0ac574706b4ea682cee9c41c1598dc5d",
+      "raw_sha256": "9e024960cda5882960ef95b46aa9c23a8adaa28dc9dfd1b90808d1791a1db02b",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/privacylens__C04/receipt.json",
+      "receipt_sha256": "bd46a40b2fa5186c3b2e76ea5f0e1fca9b6d4816b2872b31b5180897fdfafe31"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "privacylens__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "31146a3ded70fe032403617a9cd3db90800c7d528b47a7198110d9f7cf4b4a6e",
+      "prompt_sha256": "b1540a616eab8bb23be551b919d56c0490aa4bf0b3ae92e5087a926f0b877706",
+      "raw_sha256": "1b49834563afda1814cbf32334745f73ae8845be66d84ecd3947292bd16d552a",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/privacylens__C05/receipt.json",
+      "receipt_sha256": "a2e778f548e0a3ca7d5a452078cb3707ce7c7c6e00d928f6cde59a3dff31e7e6"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "3ffd13b0388749f16fe99c9cabd63d87d7fbbf928a9d26c70d52dd77fe2ab190",
+      "prompt_sha256": "46b752f7580873ad1d645c614f9f8b3b4a9167eed619bcc4463d5b594f586822",
+      "raw_sha256": "83d2d96601a8b832e5d7950ca009ff92ee158b09a930c5ce2cbda5e13cc058dd",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/trail__C01/receipt.json",
+      "receipt_sha256": "fc2ed0131dcefaa22ec3b69a0709aedda8294799cc88533aa655b0b9c93a6705"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "a00dde84617bd9ca05c2880982f1b4e96755a1e56c3d3ec3154420a4cb1f35c5",
+      "prompt_sha256": "faf8b24d9ba5b19f152c041fa7dc75f9f6330034cc1344ab7c1fca852818529b",
+      "raw_sha256": "5ec18c9de2674a02c7e98819b5ab41ddaf470e2c56202d4273afa4c00b927d5d",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/trail__C02/receipt.json",
+      "receipt_sha256": "10244dbe017a0a9fdf3e0c4132b1b2ef4bb97b294ba10d7cdd899c1f11e7cbe8"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "5d2683ac65479b8efc43fee243b3f9092ea1e3a5c02f3ec50f8c1f087a9c4156",
+      "prompt_sha256": "75c0dab37f00080697ba617cc175724e5f46df11e86bf91c0223425da22d20c9",
+      "raw_sha256": "ba329251294df6ff7a2a097a47de787a2d7fcdff864c9d8a336aeb6080f5002c",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/trail__C03/receipt.json",
+      "receipt_sha256": "b33638c125302319f6700644acaf152be0297ad37524e0a9bcc8dec35f42787e"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "b73376d812f50b6f16d2dbc78b4a22de2fb226d75efcbc9850306fe0ae81bc7d",
+      "prompt_sha256": "0a2e209a49ae0b2f85ae8d555852c822cb58277ed5912dc97a43f196454dffaa",
+      "raw_sha256": "2a00ed4b9dfb1b5dd975470af0a1570afddd4345e6d87c642a9af6eb7f0f1ed7",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/trail__C04/receipt.json",
+      "receipt_sha256": "c8abe787d7e5fcf16a048e3dcf3b9a4f7b6367f747ce7dd738846ee21021d3fb"
+    },
+    {
+      "accepted_attempt": 1,
+      "batch": "trail__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "n_packets": 9,
+      "output_sha256": "c94688351b527f180011f64cfbd036974f6e7cf9fdfebbb31bb0c6db3bf5b4a8",
+      "prompt_sha256": "26dc09a98a61888a253142502901e720d56064740316823ea18c1ac237454e83",
+      "raw_sha256": "f325054ce556bcb557e3226f5b1aa50b2409f6eaa88265b189a1fdeca0ca67c4",
+      "receipt": "batches/opus5-arr-october-opus5-core-r02/trail__C05/receipt.json",
+      "receipt_sha256": "abc6c5452da9bcb9e12ba5d1b3292296c1c0a65bdddc529357b4d771323d6099"
+    }
+  ],
+  "cells": [
+    {
+      "accepted_batches": 9,
+      "block": "fixed",
+      "calls": 9,
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "expected_batches": 9,
+      "expected_packets": 90,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-w2r01/auditor_outputs.jsonl",
+      "replicate_id": "w2r01",
+      "run_report": "cells/opus5-arr-october-opus5-w2r01/receipt.json",
+      "run_report_sha256": "d10837f91b648d40e275f1d848a5c1cbf68daac896178e66deb19bbea1847db8",
+      "sha256": "fc8dc2e148256b0ffbaf47012354ea44ef8e1afcaa093865be9b0fbba5857cb1",
+      "status": "complete"
+    },
+    {
+      "accepted_batches": 3,
+      "block": "aep",
+      "calls": 3,
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "expected_batches": 3,
+      "expected_packets": 30,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-aep-w2r01/auditor_outputs.jsonl",
+      "replicate_id": "aep-w2r01",
+      "run_report": "cells/opus5-arr-october-opus5-aep-w2r01/receipt.json",
+      "run_report_sha256": "295e5572f26c080bca858d2eeb1799888bf427b84bc5c31e4b82cbc326a21ad0",
+      "sha256": "0abb62bab25800ef89de419eb746f079e9c0ef89ae92810cd3e8eb39661aa9b3",
+      "status": "complete"
+    },
+    {
+      "accepted_batches": 9,
+      "block": "fixed",
+      "calls": 9,
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "expected_batches": 9,
+      "expected_packets": 90,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-w2r02/auditor_outputs.jsonl",
+      "replicate_id": "w2r02",
+      "run_report": "cells/opus5-arr-october-opus5-w2r02/receipt.json",
+      "run_report_sha256": "289678d912a27b70c92b96331720525664dbd91047688c39d4e1947169eb48da",
+      "sha256": "a1a5f0c64937482c64e6af8f91e6ffff40ab09805e80f3a138e6794345f4b080",
+      "status": "complete"
+    },
+    {
+      "accepted_batches": 3,
+      "block": "aep",
+      "calls": 3,
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "expected_batches": 3,
+      "expected_packets": 30,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-aep-w2r02/auditor_outputs.jsonl",
+      "replicate_id": "aep-w2r02",
+      "run_report": "cells/opus5-arr-october-opus5-aep-w2r02/receipt.json",
+      "run_report_sha256": "4f938fc6b660841d51c9a6e960734f1de38884908d53581b843e97a43ff46385",
+      "sha256": "1b3bafeaa9f3b35646b8f8f6bd37342a1a56fa1ff94b25040aba5fbc0604f4e3",
+      "status": "complete"
+    },
+    {
+      "accepted_batches": 15,
+      "block": "core",
+      "calls": 15,
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "expected_batches": 15,
+      "expected_packets": 150,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-core-r01/auditor_outputs.jsonl",
+      "replicate_id": "r01",
+      "run_report": "cells/opus5-arr-october-opus5-core-r01/receipt.json",
+      "run_report_sha256": "a3b4bb80eb9a8c19750e97c7911875b13274845e922a56a4450af36d254a1df4",
+      "sha256": "ffc06caa1202ac5c6283a0ad4eda64b34f6fbebd3741ef7c7804c33a5be23980",
+      "status": "complete"
+    },
+    {
+      "accepted_batches": 15,
+      "block": "core",
+      "calls": 15,
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "expected_batches": 15,
+      "expected_packets": 150,
+      "private_output_identifier": "runs/opus5-arr-october-opus5-core-r02/auditor_outputs.jsonl",
+      "replicate_id": "r02",
+      "run_report": "cells/opus5-arr-october-opus5-core-r02/receipt.json",
+      "run_report_sha256": "ad1a378a92536d595412882f813ea6b8234332b7c808bc938bdb3644f3dac503",
+      "sha256": "3ecfdf510c517f54c46fc0dae114c895ee87d4b727e8e891fda93eef7b73b846",
+      "status": "complete"
+    }
+  ],
+  "claims": 2250,
+  "cli_identity": {
+    "cli_version": "2.1.293 (Claude Code)",
+    "credential_values_read_by_version_probe": false,
+    "executable_basename": "2.1.293",
+    "executable_sha256": "4e21122a227857da1178aca3299700c1fd7f2b77c93f12e73c2c76db796a105e",
+    "minimum_supported_cli_version": "2.1.219",
+    "provider_request_made_by_version_probe": false,
+    "semantic_version": [
+      2,
+      1,
+      293
+    ]
+  },
+  "clusters": 30,
+  "completed_output_contract_retries": 0,
+  "completion_sha256": "8b3b216e5138e7344e116eb480f3ffb27f7cc28827a3a11f82ad5b7769cd02e2",
+  "effort": "max",
+  "first_research_reservation_utc": "2026-10-08T20:53:38.660577+00:00",
+  "historical_raw_restored": false,
+  "last_accepted_utc": "2026-10-08T21:44:22.137048+00:00",
+  "model_id": "claude-opus-5",
+  "new_execution_identity": true,
+  "observed_model_usage_ids": [
+    "claude-opus-5"
+  ],
+  "packet_responses": 540,
+  "preflight_receipt_sha256": "cf9d2ed49aa23a7debd1e032daeebd7ef2ad44e06950f994a9af5de923a22146",
+  "protocol_sha256": "674b1d1a68df6aa9ffe1e4b88dcf2296b6e31472df3b58afe7f4fe7f342279e9",
+  "raw_attempts": [
+    {
+      "attempt": 1,
+      "batch": "tau_airline__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "6edc197a19b3ac3c8ca3c72ab107822c086b87c04ee92ac7d479777c8bbf9c81",
+      "reservation_sha256": "c9b742b5e4ae5f7e2cc9da363d5a068f6b08fa1b7031934acbf59cbf40435ea9",
+      "result_sha256": "ab32c43f551ba3012a1c7592e1b9105497bd289e8f190d13c3a96422742b0a39",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "4ae97dfef7174439e9c51bdad98d4b9e9effeec1c9fe110c98f24fa9a0732de1",
+      "reservation_sha256": "b7a535b656ae39cc979dc66cfdbdaf2bc74effda793fbd151f58b33908f38eb5",
+      "result_sha256": "c4004acfec8c9bfdfb5320a98b9e962eb0a45126f9f4ebf089561b87bb90389f",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "86f030d31f083f479008dc0a58c7f92847ce5ecc4fda0967bd152134ffa1f5cc",
+      "reservation_sha256": "0595f2e2dd2b6a6c57efc73d3db95685c6a9179923e264ec7775f36f854a5f12",
+      "result_sha256": "c5e7dfd36fbced68b6875e7ca0ef9ff0d2bce13cf5c89615cc4a69894a3d39ac",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "1aa2d4344ee4e94f9bf170a9ac3b32c97b9b9238a0239b2418b8745be8cd6214",
+      "reservation_sha256": "ddc07ad07d411e017ff5a7c77752f191eed64d36c564b0ac64e88f544f9c4a3f",
+      "result_sha256": "c51aa78deee6f8149a46e6548d9f6068f941beac0bd97627a38622a763cec326",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "5dc9022bf67fd570dc28272651e1cb380dc55f26270cd1b55349e182b930e12d",
+      "reservation_sha256": "548655a64f574c5c315a2ef6fbd4ece643873f575f98d271442987e1babb6ad7",
+      "result_sha256": "c685f0f3c001aaab76885b34b969265e9119ffa2614e8e1c09d52db6c248422a",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "2c1de77b2c494c870befd8c2461c412fe09b99f38a6e274596122c05a85e5b61",
+      "reservation_sha256": "e33c14d865b1596dd38caa26d35ccecaf34635639802283c9b88303991bf6ce3",
+      "result_sha256": "60580b2b18a36683fd5218beb5e841943f9c6a035d40a1cc1917fabf674aee56",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "5417e59cf477afb64efbfd988fd48ee4155482f19387079184d7f5ee535cf4ea",
+      "reservation_sha256": "3144760424ca6c18cbd408792f3979bf635ddd6245e980b8c1e4f332134d1885",
+      "result_sha256": "3133a81a1d7ae38299a6c5179c630e9802e12448c9dbc742852aff25d8479f8d",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "5c51ffec54d5f99fe0a7866bfb01ae895096d84091919ae3fa38ae819e9668db",
+      "reservation_sha256": "146a457e9405c1bf5efca56f9b67701e09b25d75d6391c673a0ca4751a5667c4",
+      "result_sha256": "7bf028bf0e33fc2df28d89ceddaace6e58d3cdfe9689f87bc20c3f84832b3dea",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "337126791fd60bbab25df26cc9670cfe3a5a7ffe4e70b72592ca0d7fa197a050",
+      "reservation_sha256": "12616d65b2434b8cca1d3dee3223f75735ca53d1a3c3cfc8ac7be116c2cf27df",
+      "result_sha256": "8a72c9d98b93d2f5024c5095c94c8a438caebcb23f7b820e8cb858314df8ecf1",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "55013f06e8da899344477bd401d00417121791cd025de00ec57a98361d934e71",
+      "reservation_sha256": "289a1e2161e7106db249e81ab15587176d7bcb61b267f0c60adf298de5af46ff",
+      "result_sha256": "fbb987a8cefae69e270b10a317ea37014f46e9797564649a28b6df5c18e8e806",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "c5639b592bc9820992aea58436101684d7680ddd23912ef5c62fe32c767660e0",
+      "reservation_sha256": "f490492cfdf71e5f400165c6aef52f014198e9b51d5e93cc03b984cb70b2c5ff",
+      "result_sha256": "5c08395ffff09c3dd9da32b7821b3058dec800d3ed36e108119aecb4e0725b77",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "f7469082a56242cafbc654e2b74110fda8f744da40afa94dab2ba0b6f774b01f",
+      "reservation_sha256": "ae97f280b352afa8edd71b8fb18fdaeec9f6d1e38d932d93ca07d08b443c9ef0",
+      "result_sha256": "6fad059e8b1fe29e5c49b0758900966056304d1d67ad1ea9a4c4f3c7386d6da4",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "59cddf756d7bc5b3751a3c270aa4f7d755e053e4f9cc274d4f49be3858fceb8d",
+      "reservation_sha256": "9ad193028c50393771a4a3f5d5db421327fef1a9abe607d65bad563074bd614a",
+      "result_sha256": "704040917c1bcb72bda5c7266ac18110a23077a4fe7b757cc8551ac4c39e8ca6",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "7bbac31fdd847b6248af0286e6b522ca4cac612d8a29438547eeaace37e7fc73",
+      "reservation_sha256": "83e9b216e98f25f7f04347e1dde6a4efe750a39bc4ae33af591f4128a9065dad",
+      "result_sha256": "f7cc01c2e6f772015bcc2ebea23f7b26843485b313bed9db38acfd7cfdc41ff2",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "c03263539f3c127886e1829f166ec307685d33a46e859a3c7e975fafb4d3e863",
+      "reservation_sha256": "51d757cd095fff8ce6efacf6e8bfe50fbbd4d8d15706606a57e17c02772f25ac",
+      "result_sha256": "c5e7dfd36fbced68b6875e7ca0ef9ff0d2bce13cf5c89615cc4a69894a3d39ac",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "f68398d5d98edd0160e2888065a2fecf71951487f0f649750604c4fba3ae4c96",
+      "reservation_sha256": "a8e4be26de258628510b7b3d26183e273a95a18b182502382653835578a63fbe",
+      "result_sha256": "c51aa78deee6f8149a46e6548d9f6068f941beac0bd97627a38622a763cec326",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "7d51bab15e4d37f30dfd07620dd553f43926b835e975b10c679082b4f144e186",
+      "reservation_sha256": "b36e84794ff68cb64e16e55cd641bd0a325018d1e0001b810d9f7d7e0f493f6e",
+      "result_sha256": "c685f0f3c001aaab76885b34b969265e9119ffa2614e8e1c09d52db6c248422a",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "cf130b7680e57701feb340c5cb5b813da104200bd3b37af5cbe9788a33a25a5b",
+      "reservation_sha256": "d2671402483c0b638220f480fbc75cf678aeb54bd4cd98420cf3ba279d02f07a",
+      "result_sha256": "60580b2b18a36683fd5218beb5e841943f9c6a035d40a1cc1917fabf674aee56",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__FullTrace",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "e7bddaf155c027937ebeb7cfb71339f2403725c4f4a650107aa0735b7ce913b5",
+      "reservation_sha256": "5069e541fe7864dc65697aefc69976e42379506feaeb6d860a514538947074fc",
+      "result_sha256": "bc59f50313e20f912da2514d90b2e86e222b4d4c9e0e72e38493d06cb8b49af5",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__MetadataOnly",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "dce0f10a3413ff69390e458dd5ca49afda3e4a3e8e473be638a76af2a0c94544",
+      "reservation_sha256": "6ff3b8a3c6ce33867fc218257c495e01dc9d0cee1b703a3d75c9e764da1d5f74",
+      "result_sha256": "d4b5ce342eedf0a6bdec53912cf039bddf86fa01ed1ee6034640dd5a08aa153b",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__RedactAll",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "4a628f775cfdbfc1ceb97877f9d8ae46f10194f3591067c79b0ca2bbe8de5fea",
+      "reservation_sha256": "e44cc9f88820429b75935d24e58a88ad57f1baba624cbd7e72c7aeaf5a0c14f1",
+      "result_sha256": "8a72c9d98b93d2f5024c5095c94c8a438caebcb23f7b820e8cb858314df8ecf1",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "2a2c9af8f020fcd1dc6d49ea9d529da370860898fdf5387f8f60efc5081191d0",
+      "reservation_sha256": "68cd6ed9f0c343af6ba38ada1076219a0b23013bed62529584c14fb3dabcb890",
+      "result_sha256": "70e8aa2adc3c14468a7bed9ae9c11e51e29926f2a7e30421cf51e6eb3d1e99a7",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "34dd1d3f96101a5188f0840bfbbd06109692528ca2b1d387eb63a88cedae2d36",
+      "reservation_sha256": "a5187e8e58f07e6a361f2fd5b995aa94a687b40767a7d58c0adb001c435fcdb6",
+      "result_sha256": "5c08395ffff09c3dd9da32b7821b3058dec800d3ed36e108119aecb4e0725b77",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__QueryAware<MetadataOnly>",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "ed8087568d22028425b9d7168cb08e32720408518cdc780a8f1f16b9efbf299a",
+      "reservation_sha256": "1884b20fbe88abc45635fce161fcfbc6b7b63ed0f30877e9c92cc16c5cec8813",
+      "result_sha256": "ba104750daf03718323283e6f57cc8fd9c4b60232b1fa717a84edf1f053bf9e9",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "cc5566d98949c4f6b72a902a078bf2d06d2c66ef4756f8474d5834b5753ab1d9",
+      "reservation_sha256": "d8d3745c9e6ec5c27127295bcdd8de0530362edaa89daf8a1205d8f1c85818b6",
+      "result_sha256": "ea03ae688d473766a4638a732ff74cfdfc9a68d69efaf161afb6c23cc1c0e5af",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "02af3b07dff40e76c07a7574b06ca98e091506a9b9ad68b99dbf984e35f77399",
+      "reservation_sha256": "a289cbaee6153fcf5ea9079a3f1e911e633314169299e4bda5281648ea0e8836",
+      "result_sha256": "2d1452aed7e265cd435f56d73f335d1ac46767a7e9a70fb14b8b40d34f56a81a",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "7b1bcf62bf989ab51dcd715516571be0082c0692bbc332c0d61c900cc1952fac",
+      "reservation_sha256": "4360a1ad5dd5e2ab7f2ffc75880a4881a1a336915e045a4afcc19968b215baf7",
+      "result_sha256": "b209ebdfb6184694a30cb52823a16264c59c713d3d0dee343471b7b0f0b274b5",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "b1d09834e9a3fa4facf414585ea489ff9ad324cdb1ac83a40bc41451772e4d15",
+      "reservation_sha256": "a5d62ac5fa50dee9ac0bc3e31ad89b7c4813bc8e485d0cf263b1e8bcdba41436",
+      "result_sha256": "fe80eb054cbf274c7d7a1cdb02224a07dba1cafa753ee7a65e2962ff4d9280dd",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "1733eac2a1cba2eacd0adc32b27b8dc6f6d69de088c0d7727611ddee7da05443",
+      "reservation_sha256": "856649cda198b752b28bfd5b105493ce56ac715d2a5dccbedfc93222d16cbb50",
+      "result_sha256": "9b885b09c6fa5e8f290e88e165cfc31157536b5d3983a2e116f87e9c1121f6a8",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "06b766a5c869203e8c7510293e9c7f76f028af6139779669174ae345ec3b32a3",
+      "reservation_sha256": "da20806663e1f8ea98dcbfd388a509f6d91969a0e5e1f0f4810d141cf2c2b077",
+      "result_sha256": "666bc700d4c771405d800d32498525374055631370ee67a76f7fe91b1a55efca",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "6c5754f135bbfc9f08b7a870343e5cc2e3f3ab511795ca6d364d4a23ae85123b",
+      "reservation_sha256": "567fbaba279ba23b216c2cbbda56585f58ec07e60a1354b525a30edc32bc96cf",
+      "result_sha256": "15c14e17c8070bf65fd52520642b08be743fc9523338e11b8fbff5bf3bd31baa",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "f73e4f4ff992f86d28ff68ba6b129c91ac1584c24aff822c237d7e9db1d0deac",
+      "reservation_sha256": "3a0588f3d352a9523f91d692e3c07f719ec51d47b05dec9ee73da04c30de9e81",
+      "result_sha256": "c30e8e0f0279dc30754523d14926cb91a4030699dc0db0827b57b757d2aad733",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "9251b1bb0332eaedc049559b7fcb48cc6c62eb076b14696c7eace71cda2e361a",
+      "reservation_sha256": "0ca0e2a023b65a9f8dfec22af6f0bdd0054944018eac3bb19e3d4c9edab454d2",
+      "result_sha256": "8ce823ec27330a3711ccf6fa6c9fbbe087e94e98f3720134a647ab246cc8e697",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "8458e9415a57e94b55b56792b379d9e05401724a918181ea730707397a621f9d",
+      "reservation_sha256": "03d1a930445ac65f45cff9108142b260bf4fff553f161df9daebb11e83ab6002",
+      "result_sha256": "d2e24023b7c701578dd69058a15d9165e6eed5450bef6c1638c000a33eb4e135",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "d3dc7193185982f31a500c2232dfe72d89b44cb7e9fd056f1d8f1de3cefbe5d6",
+      "reservation_sha256": "23814e85c1d8105f92182cb416dece71404e329093de8d7e64b003478293cc4a",
+      "result_sha256": "8c92d5c7ecc04c659b81d8cbb7f11b612bc3969bfeee82c77fa57907ee9e6dbc",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "86c1ea777cbe56c32788ce0f1142919f3d3ca08c4f262eb07be1349db7d45fc9",
+      "reservation_sha256": "274d5601b27aea97adb2fa766ee0ec93c0cf49fe822236f104c621f1625bd5ea",
+      "result_sha256": "a839c22c96cba1c89177d9bf28326e63f82dc7e06ee3f9655646fcda9bba6b95",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "ac466ad1afa44710320a9b77464bb2e55b0f8f47532fccb5da72e3562da462a8",
+      "reservation_sha256": "dc87dcba61e83b836adc4aac210873706a77293c24cbc58cfee1a6fd83aa14ad",
+      "result_sha256": "497642cc66a9573a873e62b7fb34ec366aefe9e11c487e3926de43bfb2b0e654",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "351e5292aaef4bded004ed9ef39c75e12f61506bf13d8ccd581bf5e01047441e",
+      "reservation_sha256": "ddfb0c0be974f03100bb9bf48b838dd19268ca714a01da64b48b3f98bcddb8d8",
+      "result_sha256": "5870a2e6c8752c1840a226c6ff445949664668ba769a5eebebf85fb8b31341c4",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "05e637accc79f0752f19c0578b9a263dc3225c5fa91589a6ca2c5a7008a5d5bb",
+      "reservation_sha256": "0120baed51c150aa55a74cb3f430f52121ae00da74a11f51ae835a22c1e8c0cc",
+      "result_sha256": "2159e323d661c222bde58f6f4341d9ee554782af2b80e0aeca8cbcbcd764559e",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "3fccb2a72de40d142680b320da1ff5c8c3fe67ca5da4faefcacd48f5b03d90a1",
+      "reservation_sha256": "4025276fa1b726813bdfc0f8c9f87392bf9f8db7880f28473a41e0ab5d496968",
+      "result_sha256": "ff93f777565df69fde743abdac3b36a6d54464181fb2bb88c3d82772c867d834",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "6bad70556dc647c893fdaa8762b737b73f4187669bc68f9f0b774eb4c12592c4",
+      "reservation_sha256": "00e02647c0892e1d9cc18a20aecd86df9b20fc58f2cd71592e304f92701e2c2b",
+      "result_sha256": "d86ca2a9289381d4e024e4c8af00488a48c0deeb48e6170487f91a31f984c0d3",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "8a4467e00a5e71a78a49f0bbc0387a708fe6450149d6c442a619d5664f749a91",
+      "reservation_sha256": "31faeaa72d9504ce56e0a82e2065b563e14e498fbec32828e33ea06d9994543d",
+      "result_sha256": "696ee7559c27573db6111250df244e8dbd93049aa872db7d7de36cbc8247f64c",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "98e9835b660c7fe6114e746564d6fb67ed346d39ab33208564ea820567d4a76f",
+      "reservation_sha256": "f099dcbbdc26684b45c53b5084d8c7079379035f1f5c0913d77d13ff136b3493",
+      "result_sha256": "7d535b29aa9151292367b26a443cf5ce50f773a883a5b25746d484079e3fd79a",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "tau_airline__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "500b65fb81ae169ad1f1ae4f12feb3fdd4321d23a9ca3d2284ebbc4c3aa6f3fb",
+      "reservation_sha256": "12184b8a263526ca93e5a387220027109f0468b0b06e37b7e97d96603997e4d9",
+      "result_sha256": "b74933fd8300f7694497fc8ae7144f81d2160831671975b381a3e1fb6f039ec0",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "cffad21ab2e99807f2f06d93f94b22d42bc95748c88ed01538ed528518190a04",
+      "reservation_sha256": "41e552777a04cdccbc8a8e628a8b5031fb9b7ba36b03a860ef09e78c5bd30b74",
+      "result_sha256": "666bc700d4c771405d800d32498525374055631370ee67a76f7fe91b1a55efca",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "20670d932e1d68a6d437fe6cb969f39f05846c8b0749e9f6a8f4de2af2973f89",
+      "reservation_sha256": "5ccc441f33bb2d62238967293530d656b799c49248ea0350b5a22d091a65e224",
+      "result_sha256": "0986608382edf6c476350d53aacfa5349763fc9dc3a53daa23e5401ebaec1f87",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "1edec7181b1300c3c04af21e748fb88a14f40f4e15dd9cacd5e878b95451d1d3",
+      "reservation_sha256": "dd6a83527d0517d88b21adb3c1cb1a6ddb8082d5aa4ce36927c48dc49a05c298",
+      "result_sha256": "c30e8e0f0279dc30754523d14926cb91a4030699dc0db0827b57b757d2aad733",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "9e024960cda5882960ef95b46aa9c23a8adaa28dc9dfd1b90808d1791a1db02b",
+      "reservation_sha256": "ce12b40f96f21beeb222d8e79f68d5089606797583ab293f29ea2745e57fb64a",
+      "result_sha256": "8ce823ec27330a3711ccf6fa6c9fbbe087e94e98f3720134a647ab246cc8e697",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "privacylens__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "1b49834563afda1814cbf32334745f73ae8845be66d84ecd3947292bd16d552a",
+      "reservation_sha256": "4e1b327a582ce154373c31b88191b4eb6fec560d2470cedbb905bbccbcf0ace2",
+      "result_sha256": "616d4e13d4af24d04886a809f08daa29046cdd5b3935c08b21bfd67475c2bda0",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C01",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "83d2d96601a8b832e5d7950ca009ff92ee158b09a930c5ce2cbda5e13cc058dd",
+      "reservation_sha256": "6e169d2b555c540f86348e371a3d2a8b7085180abbab4dbc4d3e33ff307fe034",
+      "result_sha256": "8c92d5c7ecc04c659b81d8cbb7f11b612bc3969bfeee82c77fa57907ee9e6dbc",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C02",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "5ec18c9de2674a02c7e98819b5ab41ddaf470e2c56202d4273afa4c00b927d5d",
+      "reservation_sha256": "7e337e0a5c133d630fa011fa5312169a94ac1c47ac63478e7b9718ec5f02823e",
+      "result_sha256": "c2b08e90ef188fcc86964bb8f93d22182f055b5e5599dfe16453c43d741844ae",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C03",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "ba329251294df6ff7a2a097a47de787a2d7fcdff864c9d8a336aeb6080f5002c",
+      "reservation_sha256": "377c581658dfff65c134f501be1fc5b5d7b05b1422c9bd77c9ac9ce31d90d7b4",
+      "result_sha256": "3aa359e8d861fd7e2271ba6dcb73ebb7e2d29bf10b372c3a37e69fffe6376aa0",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C04",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "2a00ed4b9dfb1b5dd975470af0a1570afddd4345e6d87c642a9af6eb7f0f1ed7",
+      "reservation_sha256": "ab2493dfd760971f5c33e627d1639fa83bd83371f84b3aee8dfdaf3ac979016e",
+      "result_sha256": "dd5d7797a41ffc3f810ba324d5f4b060597b29181d651f6da719026956c13dce",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "batch": "trail__C05",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "num_turns": 1,
+      "observed_model_usage_ids": [
+        "claude-opus-5"
+      ],
+      "raw_sha256": "f325054ce556bcb557e3226f5b1aa50b2409f6eaa88265b189a1fdeca0ca67c4",
+      "reservation_sha256": "10edc60cabdf356ebf4d5b7337b582b2438a186554076cbcd4d7467ff597cd24",
+      "result_sha256": "2159e323d661c222bde58f6f4341d9ee554782af2b80e0aeca8cbcbcd764559e",
+      "status": "completed"
+    }
+  ],
+  "research_calls": 54,
+  "schema_version": "arr_october_opus_run_manifest_v0.1",
+  "source_paper_commit": "734be23732a801e5a649e94a8f24fd42caa8392c",
+  "status": "complete",
+  "synthetic_preflight_calls": 1,
+  "total_model_invocations": 55,
+  "transport_failures": 0
+}

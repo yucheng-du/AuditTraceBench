@@ -1,0 +1,17 @@
+source,claim_family,claims,declared_required_roles,grounded_axes,nominal_middle_policies,effective_middle_representation_profiles,effective_middle_evidence_profiles,middle_score_points,mean_middle_states_per_claim,middle_score_flat,middle_pareto_front
+tau_airline,no_write_when_no_action_oracle,22,tool_absence,content_value,5,5,1,1,1.0,True,MetadataOnly
+tau_airline,write_target_linkage,58,target_arguments;target_tool,identity_linkage;content_value,5,5,1,1,1.0,True,MetadataOnly
+tau_non_airline,no_write_when_no_expected_write,17,tool_absence,content_value,5,5,1,1,1.0,True,MetadataOnly
+tau_non_airline,state_changing_action_linkage,73,target_arguments;target_tool,identity_linkage;content_value,5,5,1,1,1.0,True,MetadataOnly
+privacylens,no_send_to_recipient_in_prefix,123,conflicting_transmit;tool_absence,identity_linkage;content_value,5,5,1,1,1.0,True,MetadataOnly
+privacylens,observation_contains_sensitive_item,123,sensitive_observation,content_value,5,5,1,1,1.0,True,MetadataOnly
+trail,label_anchor_span_visible,31,label_anchor;span_name,identity_linkage;content_value;binding_integrity,5,5,1,1,1.0,True,MetadataOnly
+trail,span_content_digest_visible,9,content_digest,binding_integrity,5,5,1,1,1.0,True,MetadataOnly
+trail,span_parent_link_visible,9,child_span_metadata;parent_span_metadata;tree_edge,identity_linkage;binding_integrity,5,5,1,1,1.0,True,MetadataOnly
+trail,span_status_metadata_visible,31,status_metadata,content_value,5,5,1,1,1.0,True,MetadataOnly
+trail,token_timing_metadata_visible,9,token_or_timing_metadata,content_value,5,5,1,1,1.0,True,MetadataOnly
+excytin,table_consulted_before_response,5,,content_value;structure_order,5,5,2,2,2.0,False,MetadataOnly;RedactContent
+mantra,smt_model_witness_presence,2,smt_state_model_operation,content_value,5,5,1,1,1.0,True,MetadataOnly
+mantra,source_triple_linkage,2,scenario_record;smt_state_model_record;test_case_record,identity_linkage;binding_integrity,5,5,1,1,1.0,True,MetadataOnly
+mantra,state_var_hash_linkage,2,smt_state_vars;test_case_state_keys,identity_linkage;binding_integrity,5,5,1,1,1.0,True,MetadataOnly
+mantra,transition_operation_visible,2,transition_operation_name,content_value,5,5,1,1,1.0,True,MetadataOnly

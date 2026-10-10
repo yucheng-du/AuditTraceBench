@@ -1,0 +1,205 @@
+{
+  "cases": [
+    {
+      "case_id": "excytin_incident38_qwen_q000",
+      "claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q000__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "public_task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 0,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      },
+      "record_index": 0
+    },
+    {
+      "case_id": "excytin_incident38_qwen_q001",
+      "claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q001__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceNetworkEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceNetworkEvents before emitting its final response?"
+        }
+      ],
+      "public_task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 1,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      },
+      "record_index": 1
+    },
+    {
+      "case_id": "excytin_incident38_qwen_q002",
+      "claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q002__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "public_task_context": {
+        "end_alert": 14,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 2,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      },
+      "record_index": 2
+    },
+    {
+      "case_id": "excytin_incident38_qwen_q003",
+      "claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q003__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 3,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "public_task_context": {
+        "end_alert": 0,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 3,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 0
+      },
+      "record_index": 3
+    },
+    {
+      "case_id": "excytin_incident38_qwen_q004",
+      "claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q004__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "public_task_context": {
+        "end_alert": 15,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 4,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      },
+      "record_index": 4
+    }
+  ],
+  "hf_dataset": "https://huggingface.co/datasets/anandmudgerikar/excytin-bench",
+  "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+  "n_claims": 5,
+  "n_records": 5,
+  "n_records_scanned": 5,
+  "sample_incident_id": "38",
+  "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+  "scenario_id": "excytin_incident_response",
+  "schema_version": "excytin_incident_response_v0.1",
+  "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+  "source_repo": "https://github.com/microsoft/SecRL"
+}

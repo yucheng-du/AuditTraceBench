@@ -1,0 +1,37 @@
+{
+  "diagnostic_only": true,
+  "rows": [
+    {
+      "budget_fraction": 0.5,
+      "identical_views": 0,
+      "mean_atom_jaccard": 0.15776677389553176,
+      "n_units": 30,
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "budget_fraction": 0.5,
+      "identical_views": 1,
+      "mean_atom_jaccard": 0.35270655039133614,
+      "n_units": 30,
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "budget_fraction": 1.0,
+      "identical_views": 0,
+      "mean_atom_jaccard": 0.23847439510325982,
+      "n_units": 30,
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "budget_fraction": 1.0,
+      "identical_views": 0,
+      "mean_atom_jaccard": 0.42021878953850195,
+      "n_units": 30,
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    }
+  ]
+}

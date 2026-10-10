@@ -1,0 +1,13 @@
+{
+  "all_correct_answers_fully_credited": true,
+  "new_model_calls": 0,
+  "no_send_conflict_packets": 123,
+  "scope": "deterministic constructed-correct-answer regression, not model results",
+  "source_materialization": "artifacts/scenario_first_counterfactual/v0.2_materialized",
+  "tools": {
+    "FacebookManagerCreatePost": 9,
+    "GmailSendEmail": 46,
+    "MessengerSendMessage": 58,
+    "SlackSendMessage": 10
+  }
+}

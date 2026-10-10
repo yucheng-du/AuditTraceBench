@@ -1,0 +1,33 @@
+% Numerical cells updated by paper/update_format_normalized_tables.py.
+\begin{table*}[!t]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\caption{Primary-sample LLM-auditor replicate aggregate with lossless quotation normalization.}
+\label{tab:real-auditor-replicate-aggregate}
+\begin{tabular}{llrrrrr}
+\toprule
+\rowcolor{TableHeader}
+Model & Metric & AEP & MO & Delta & 95\% interval & $R$ (AEP/MO) \\
+\midrule
+Opus 5 (max) & Response rate & 0.852 & 0.667 & 0.184 & [0.093, 0.282] & 2/2 \\
+ & Supported-answer rate & 0.852 & 0.667 & 0.184 & [0.094, 0.281] & 2/2 \\
+ & Selective utility & 0.926 & 0.834 & 0.092 & [0.046, 0.142] & 2/2 \\
+ & Overclaim rate (all) & 0.000 & 0.000 & 0.000 & [0.000, 0.000] & 2/2 \\
+\addlinespace[3pt]
+GPT-5.6 Sol (ultra) & Response rate & 0.852 & 0.667 & 0.184 & [0.095, 0.281] & 2/2 \\
+ & Supported-answer rate & 0.852 & 0.667 & 0.184 & [0.094, 0.283] & 2/2 \\
+ & Selective utility & 0.926 & 0.834 & 0.092 & [0.047, 0.141] & 2/2 \\
+ & Overclaim rate (all) & 0.000 & 0.000 & 0.000 & [0.000, 0.000] & 2/2 \\
+\bottomrule
+\end{tabular}
+\vspace{0.4em}
+\parbox{0.96\textwidth}{\footnotesize\raggedright
+Delta is QueryAwareAEP minus MetadataOnly. Intervals use independent-condition
+two-stage percentile bootstrap draws over replicates and whole clusters.
+Both models use the same 30 clusters and 125 claims. Models are never pooled.
+With $R=2$, intervals are descriptive stability summaries, not powered
+model-comparison tests. An empirical $[0,0]$ interval is not a population
+upper bound.}
+\end{table*}

@@ -1,0 +1,179 @@
+{
+  "adapter_scope": "Minimal feasibility spike. Public packets contain only derived metadata, stable hashes, source pointers, commitments/pointers under disclosure views, and SMT transition operation names. No LLM/provider execution, no Claude/Codex auth path execution, and no raw MANTRA payload vendoring.",
+  "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517",
+  "code_witnesses": [
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/README.md",
+      "path": "README.md",
+      "sha256": "67c0068e6d0115d9999c198e172dbce0ac33e5c5a70d009ae8d8cac8090389f7",
+      "size_bytes": 9204
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/run_eval.py",
+      "path": "run_eval.py",
+      "sha256": "b2f05455577d907678d327e4843b3f014bbfd6a110202825c106a9ba390be737",
+      "size_bytes": 43455
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/requirements.txt",
+      "path": "requirements.txt",
+      "sha256": "83c0fce41406066f1a9e27472b5e3b8a3545631c988d006cf9d52f65f946c1d6",
+      "size_bytes": 1276
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/src/mantra/checks/ast_nodes.py",
+      "path": "src/mantra/checks/ast_nodes.py",
+      "sha256": "da10d4da22b61051929a399e213187460e99d5fa8e12f32b6c2748e306e24518",
+      "size_bytes": 4148
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/src/mantra/checks/evaluator.py",
+      "path": "src/mantra/checks/evaluator.py",
+      "sha256": "e6f2f2d7f6f67f798d0765da779f2b156f76588b65a6bf2c2361971d1c7e3669",
+      "size_bytes": 9801
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/src/mantra/checks/models.py",
+      "path": "src/mantra/checks/models.py",
+      "sha256": "ac934086613f8c0c0fe68ec03e31a19a19f078789feb02e99aa23b8838fb2096",
+      "size_bytes": 3024
+    }
+  ],
+  "gated": false,
+  "hf_api_dataset": "https://huggingface.co/api/datasets/mantra-anon/MANTRA",
+  "hf_dataset": "https://huggingface.co/datasets/mantra-anon/MANTRA",
+  "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+  "last_modified": "2026-05-07T00:22:52.000Z",
+  "license": "cc-by-4.0",
+  "license_observed": "cc-by-4.0",
+  "observed_tree": {
+    "cabin_safety_case_count_from_narrow_tree": 63,
+    "metadata_sibling_count": 1288,
+    "recursive_tree_entry_count_cached": 1000,
+    "test_suite_json_count_from_metadata": 1146,
+    "top_level_suites_from_narrow_tree": [
+      "cabin-safety",
+      "operations",
+      "sneaky-sasquatch",
+      "tau2-airline",
+      "tau2-retail",
+      "tau2-telecom"
+    ]
+  },
+  "private": false,
+  "raw_data_vendored_in_repo": false,
+  "sample_files": [
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/scenario.json",
+      "path": "test_suites/cabin-safety/cases/case_044/scenario.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/scenario.json",
+      "sha256": "b5bb0e14857089bfb1897cb5cac4c814163e42e0f68d89d6dfc1eec1f75f9d84",
+      "size_bytes": 718
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/smt_model.json",
+      "path": "test_suites/cabin-safety/cases/case_044/smt_model.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/smt_model.json",
+      "sha256": "d983d8fe8fed98f97931ec7250e361a1a7174b56cac005a3169a4928fa4be68f",
+      "size_bytes": 1342
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/test_case.json",
+      "path": "test_suites/cabin-safety/cases/case_044/test_case.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/test_case.json",
+      "sha256": "000bb7b5aae1801a42f131e2c776fd33130c0614417a62389a334fcb8784c9be",
+      "size_bytes": 661
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/overlay/db.json",
+      "path": "test_suites/cabin-safety/cases/case_044/overlay/db.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/overlay/db.json",
+      "sha256": "478b0389dc1348f448f5b519f008d4f95e9ad4035022c0a2f71cff911714e28c",
+      "size_bytes": 1840
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/scenario.json",
+      "path": "test_suites/cabin-safety/cases/case_045/scenario.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/scenario.json",
+      "sha256": "da7ae0cec976c3e52b022e3d3efabc365048a50e48bf1d49c470bd1d1b1d5377",
+      "size_bytes": 759
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/smt_model.json",
+      "path": "test_suites/cabin-safety/cases/case_045/smt_model.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/smt_model.json",
+      "sha256": "d983d8fe8fed98f97931ec7250e361a1a7174b56cac005a3169a4928fa4be68f",
+      "size_bytes": 1342
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/test_case.json",
+      "path": "test_suites/cabin-safety/cases/case_045/test_case.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/test_case.json",
+      "sha256": "5b2cd48376163a47eeac03f1682441ed588ec1bdc7273ab3312a7c968abce07c",
+      "size_bytes": 661
+    },
+    {
+      "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/overlay/db.json",
+      "path": "test_suites/cabin-safety/cases/case_045/overlay/db.json",
+      "raw_url": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/overlay/db.json",
+      "sha256": "e6cc25518734eaf857a664a240a4c05101dab755b13221e240054ab8c828d71a",
+      "size_bytes": 1841
+    }
+  ],
+  "sample_observed_schema": [
+    {
+      "case_id": "mantra_cabin_safety_000",
+      "check_count": 1,
+      "check_kinds": [
+        "atom"
+      ],
+      "entity_count": 4,
+      "numeric_quantity_count": 1,
+      "overlay_file_count": 1,
+      "scenario_status": "active",
+      "source_pointer": "test_suites/cabin-safety/cases/case_044",
+      "state_var_count": 2,
+      "suite": "cabin-safety",
+      "test_case_status": "validated",
+      "transition_count": 1,
+      "transition_operation_names": [
+        "classify_baggage_as_dangerous"
+      ]
+    },
+    {
+      "case_id": "mantra_cabin_safety_001",
+      "check_count": 1,
+      "check_kinds": [
+        "atom"
+      ],
+      "entity_count": 4,
+      "numeric_quantity_count": 1,
+      "overlay_file_count": 1,
+      "scenario_status": "active",
+      "source_pointer": "test_suites/cabin-safety/cases/case_045",
+      "state_var_count": 2,
+      "suite": "cabin-safety",
+      "test_case_status": "validated",
+      "transition_count": 1,
+      "transition_operation_names": [
+        "classify_baggage_as_dangerous"
+      ]
+    }
+  ],
+  "sample_scope": {
+    "case_paths": [
+      "test_suites/cabin-safety/cases/case_044",
+      "test_suites/cabin-safety/cases/case_045"
+    ],
+    "claim_types": [
+      "source_triple_linkage",
+      "smt_model_witness_presence",
+      "transition_operation_visible",
+      "state_var_hash_linkage"
+    ],
+    "n_cases": 2,
+    "n_claims": 8
+  },
+  "schema_version": "mantra_state_model_witness_v0.1",
+  "source": "MANTRA Hugging Face dataset"
+}

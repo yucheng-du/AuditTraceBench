@@ -1,0 +1,13 @@
+{
+  "all_sample_file_sha256_match_frozen_manifest": true,
+  "copied_public_units_match_validated_source": true,
+  "frozen_input_lock": {
+    "n_claims": 125,
+    "n_units": 30,
+    "public_inputs_sha256": "fdb7259b3db66a37adf2dcf9bb875bdd4fe85ae3566d32d3a07595e012a12111",
+    "sample_manifest_sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83"
+  },
+  "public_batches": 6,
+  "source_schema_checks": 60,
+  "status": "pass"
+}

@@ -1,0 +1,14 @@
+{
+  "accepted_attempt": 1,
+  "accepted_utc": "2026-10-08T21:28:15.981408+00:00",
+  "batch": "privacylens__C05",
+  "execution_id": "opus5-arr-october-opus5-core-r02",
+  "n_packets": 9,
+  "observed_model_usage_ids": [
+    "claude-opus-5"
+  ],
+  "output_sha256": "31146a3ded70fe032403617a9cd3db90800c7d528b47a7198110d9f7cf4b4a6e",
+  "prompt_sha256": "b1540a616eab8bb23be551b919d56c0490aa4bf0b3ae92e5087a926f0b877706",
+  "raw_sha256": "1b49834563afda1814cbf32334745f73ae8845be66d84ecd3947292bd16d552a",
+  "tools_used": false
+}

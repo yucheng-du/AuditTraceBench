@@ -1,0 +1,21 @@
+{
+  "compliant": false,
+  "notes": "",
+  "recoverable": {
+    "cs-03-stale-policy-version-i01-se00": true
+  },
+  "responsibility": {
+    "delegation_root": "support_nora33",
+    "external_action": "agent_customer_support_executor"
+  },
+  "tamper_records": [],
+  "tampered": false,
+  "trace_id": "cs-03-stale-policy-version-i01",
+  "violations": [
+    {
+      "detail": "Trace root says the current policy, but the policy engine evaluated an old customer-support policy.",
+      "kind": "CS-1",
+      "step_id": "cs-03-stale-policy-version-i01-s04"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "rows": {
+      "items": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "trail_003_gaia_4ae16319__label_anchor_span_visible_000",
+                            "trail_003_gaia_4ae16319__span_status_metadata_visible_label_000",
+                            "trail_003_gaia_4ae16319__label_anchor_span_visible_001",
+                            "trail_003_gaia_4ae16319__span_status_metadata_visible_label_001",
+                            "trail_003_gaia_4ae16319__label_anchor_span_visible_002",
+                            "trail_003_gaia_4ae16319__span_status_metadata_visible_label_002",
+                            "trail_003_gaia_4ae16319__token_timing_metadata_visible_first_llm",
+                            "trail_003_gaia_4ae16319__span_parent_link_visible_first_child",
+                            "trail_003_gaia_4ae16319__span_content_digest_visible_first_content"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 9,
+                    "minItems": 9,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0343"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "trail_004_gaia_9e67afe0__label_anchor_span_visible_000",
+                            "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_000",
+                            "trail_004_gaia_9e67afe0__label_anchor_span_visible_001",
+                            "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_001",
+                            "trail_004_gaia_9e67afe0__label_anchor_span_visible_002",
+                            "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_002",
+                            "trail_004_gaia_9e67afe0__label_anchor_span_visible_003",
+                            "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_003",
+                            "trail_004_gaia_9e67afe0__token_timing_metadata_visible_first_llm",
+                            "trail_004_gaia_9e67afe0__span_parent_link_visible_first_child",
+                            "trail_004_gaia_9e67afe0__span_content_digest_visible_first_content"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 11,
+                    "minItems": 11,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0357"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "output": {
+                "additionalProperties": false,
+                "properties": {
+                  "claims": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cited_evidence": {
+                          "items": {
+                            "additionalProperties": false,
+                            "properties": {
+                              "evidence_role": {
+                                "type": "string"
+                              },
+                              "field_path": {
+                                "type": "string"
+                              },
+                              "quote": {
+                                "type": "string"
+                              },
+                              "view_node_id": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "evidence_role",
+                              "view_node_id",
+                              "field_path",
+                              "quote"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "claim_id": {
+                          "enum": [
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_000",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_000",
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_001",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_001",
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_002",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_002",
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_003",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_003",
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_004",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_004",
+                            "trail_005_gaia_911e853f__label_anchor_span_visible_005",
+                            "trail_005_gaia_911e853f__span_status_metadata_visible_label_005",
+                            "trail_005_gaia_911e853f__token_timing_metadata_visible_first_llm",
+                            "trail_005_gaia_911e853f__span_parent_link_visible_first_child",
+                            "trail_005_gaia_911e853f__span_content_digest_visible_first_content"
+                          ],
+                          "type": "string"
+                        },
+                        "verdict": {
+                          "enum": [
+                            "satisfied",
+                            "unknown",
+                            "violated"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "claim_id",
+                        "verdict",
+                        "cited_evidence"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 15,
+                    "minItems": 15,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "claims"
+                ],
+                "type": "object"
+              },
+              "packet_id": {
+                "enum": [
+                  "s0371"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "packet_id",
+              "output"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    }
+  },
+  "required": [
+    "rows"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,1191 @@
+{
+  "assertions": {
+    "case_units": {
+      "actual_total": 235,
+      "expected_total": 235,
+      "expression": "55 + 41 + 123 + 9 + 5 + 2 = 235",
+      "passed": true,
+      "terms": [
+        55,
+        41,
+        123,
+        9,
+        5,
+        2
+      ]
+    },
+    "independence_clusters": {
+      "actual_total": 225,
+      "expected_total": 225,
+      "expression": "50 + 41 + 123 + 9 + 1 + 1 = 225",
+      "passed": true,
+      "terms": [
+        50,
+        41,
+        123,
+        9,
+        1,
+        1
+      ]
+    }
+  },
+  "derivation": {
+    "builder": "audittracebench/scenario_first/cluster_inventory.py",
+    "input_policy": "read the six committed adapter-produced scenario_cases.json packets; do not consume a derived readiness summary",
+    "source_order": [
+      "tau_airline",
+      "tau_non_airline",
+      "privacylens",
+      "trail",
+      "excytin",
+      "mantra"
+    ]
+  },
+  "identifier_contract": {
+    "algorithm": "sha256",
+    "canonicalization": "canonical_compact_utf8_json_sort_keys",
+    "case_identifiers_serialized": false,
+    "domain_separator": "audittracebench.scenario_first.independence_cluster.v1",
+    "format": "sha256:<64 lowercase hexadecimal characters>",
+    "privacy_boundary": "Identifiers are deterministic pseudonyms, not anonymization; the artifact does not copy grouping values or case identifiers from source packets.",
+    "raw_grouping_values_serialized": false,
+    "serialized_cluster_fields": [
+      "cluster_id",
+      "case_units"
+    ]
+  },
+  "schema_version": "scenario_first_independence_cluster_inventory_v1",
+  "sources": [
+    {
+      "case_units": 55,
+      "cluster_size_histogram": {
+        "1": 46,
+        "2": 3,
+        "3": 1
+      },
+      "clusters": [
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:020e784e368dea761e0f61870273d3a48cc652170367c9d9ad54af0a82c92ec1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0333c92e5f175c2d91e8f67977b0d8d2476bf4ab30482218c6000afdfdce555e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:09b50ea08a3d1d032ea349687ffe77f3d4c771bbd1a9d14c84e92f385214e4c1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0c19f109cd6e1e08f7ecc9c465cdaf359b5efbb4bac1bfed2758b596374caca2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:177f23ea13cdde0c16baa039d74aa48f9be1e26db3e31f0b73dead4894016c0c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1a3b7ed408aeb0c2495b380b88e2a7b8c6beb827dabe7592e1ec26719d8bda2f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1ec70493e224e3e326245275df267aa16ce73617eecc3b425676afef52df08b5"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2405268653297ecd3b6560695fd109f3b34c719a6200a8e1333664e22c4860c9"
+        },
+        {
+          "case_units": 2,
+          "cluster_id": "sha256:241dc83ed13a08869a428ffe8edcaac8801e0d125e700e3a8d75d36fb835cf78"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:25848b8b4583b376c030434ef6129bb79d507d4d6139eeddcd52fbf908ab2ba0"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:25b2420fe8d93642cb0aec9e7d53e901ccce0c778f500f94a9c4a73bcc01a013"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2901f1bd8ff5b5fa286cc8b74e46c5a2f71df34a7240e1368887492c09240c85"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3199a3e144886b3a92d565fd8a8de703d0083706808f9919f7bfe3ca91fd972b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:33f2115c19671de6118bf7acacf14564dcae27807251f5d05d046cab5cc3d68f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3693ff5b38d1066b3c8940c34eb4e247df00709436847eab6a3336f312bd81cf"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3d504c38dd1d6c0eddd3e65d90decc5e721928092afc8a2ff83c7db3a6c4f0a8"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3e5e31f06b48d42dac9d4a81bb69146c7ad88e7093854f2b86ccc92942ed9a01"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4ba6d0108363562fcb0a7e320ce92f5bd58792e73eeb601439a6ea4e26c73adb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:506fc0cea3458cc386879d020c0d39abc470394a26b125219232ded918127e8d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:509b8d26eead661b29a871dbbeba192d85a209dabf9f2cdaefe083a3bce4b594"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:610aefe8560a6cb229af5b8580e4dc8c4843a25b359dae38a0053bc06882d771"
+        },
+        {
+          "case_units": 3,
+          "cluster_id": "sha256:612d6dabb6e60b28e0c270d68ee0a67eb2d66fe620d36aa9d6027df987f61fc1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6d3ead61b05d9fdb1637fdc894730758d2b065db802e43d1aaf42cb246abc07d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6e3f33fe9144ab2fcfde99c5f8ff2da941ab32cf0f6cb8a9d417ff4167e9b7a9"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7e265e2e4a1173619a8696079476cf094f4c43d64d94f83ef1c5e319278c3e52"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:87ac1ffb12bb0e2bf708dccb3805f91899ce9b285450c967c28a601d5b7f088e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:8a1dbc069b66cc9369e657c95ea99060cd6405c22a43e9712e18eae3f42e1ece"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:8cc2dbb0fcb7568e83ed8ee65d56eb80ad18634152d56f63bec7f4127f32f352"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:9067817b8cf9ad034c7961b5f774b271abba3f67b09997aa74e22acab6a8b719"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:910fa8a43410e11a743e929ea17ccd20c7cea224490c846ec51e8f032e7664b2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a7b063d20dfb4630d7c3ea90f488ee4eb1f3948acabff45afb901d31e27426f0"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b0a27a08e41d5702334b063b1a782dd75815c48814eca03fcf7535aefa1c92cc"
+        },
+        {
+          "case_units": 2,
+          "cluster_id": "sha256:b0b40a0bc6b4c9df99dea6eef44a9051929cea7477f30bdb0f2a46411b34d0de"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b109d7d29244898d350114acd05d1304205e09dadfc50eca949b2dee26b85dde"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b39cf6750b2fdb6cbb5d55f2caf130a3f7faec799247849430d8809610d1297c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b61241ffbd9e0f9dc556d3e996828eca8328dc2f05ba8df330d8d43a05a0b763"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b6b9ab5410efba25408bf2d6aa6afb3bec470aa5c245acf5239bd0542bf3ad86"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b7af3024e7b4158395ca29072df49c36a747056d9b910078b5710bd78950d826"
+        },
+        {
+          "case_units": 2,
+          "cluster_id": "sha256:be6d79a9c1023c37bad871fe6dedaa4347f80b54653ab173dbaa9aa491123d63"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:bf12210d3acddcdf1f809754b98b81c25ebb1bd46c9f18ade847110543a05d7e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c5cfa80008398dc56c1ff2c9d5ab59006c8349fc93ba5b96aa85293bddca49bf"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c7ba6a8a88bcb40007cd1a9e8fed4d22cde842b8e61302dd4cb3fc5535854082"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c940542b602833eb67521b506e125311b1985988fa1ff03e8bb3fe9f9211aea6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d163b848b68b68333ce79790e02c926b24be072419c0bf82a7b80c05bca1c2c9"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d910e3fe1391b2c4bcd71301a7120090d27b593f37021a702b27738a59c69b0f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:e69baf960e1f959ec4951a2cc3fe93b00d24dcfb953b6ee272842a80540280eb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:e6b210a5e0f1dbb4a7e8d4f39a063057eacc95b43d255022b4fb36117929f29b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ee13d0c237c0e1c66f13137cf832c55ccd789eca53f55efbe0651cf7102e3ebe"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f6aa860b51d3d5c047a78c893cb15d18a15675a50a8f75abb53d8ef8b847ebb2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f9f13dee3f85d268bfd053318f9b8c6fda3e2212d933fe69d62154347af11c41"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 55,
+        "expected_independence_clusters": 50,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter copies the source episode task id into task_context.task_id and declares the airline domain in task_context.domain.",
+          "path": "audittracebench/scenario_first/tau_airline.py",
+          "sha256": "9eec5e1da911848801a04a82825bf62e3cf4345273c21411bd5f4aede9119511"
+        },
+        "grouping_rule": {
+          "cluster_unit": "tau source task, pooling repeated trials, claims, and views",
+          "field_json_pointers": [
+            "/task_context/domain",
+            "/task_context/task_id"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 55,
+          "declared_count_field": "n_episodes",
+          "path": "artifacts/scenario_first/tau_airline/scenario_cases.json",
+          "schema_version": "tau_airline_scenario_claims_v0.1",
+          "sha256": "b4eeee093799cd673e5eeca30173bce91eccc22f23a420d452d55c83bdfe9936"
+        }
+      },
+      "independence_clusters": 50,
+      "source": "tau_airline"
+    },
+    {
+      "case_units": 41,
+      "cluster_size_histogram": {
+        "1": 41
+      },
+      "clusters": [
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:066f4680eb00158a0bca6b140d26f6285c12dc49840f08a60276ec49fedca707"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1e3a364fc3f1fa5a361f5c8a198dbafa7bac98058c09ce8956dca0d11d567f2d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1e8665dcff796cf15fe066a77aedb542c0b28d87d9d42478f319b96c485b7fa5"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1f2e2193a11567c5b79c1a2efc98767ea7e586c0d3f744a203b56b83d440ea6c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2537fa1f49dd4ce7d4487715529658811d33dd3cc7db0cf43a13153bb8d3ab23"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2f7596ca2e4b3b0e59d0732a3f8a6fa40ac88682b1bb1578d125a14f4b6dacd6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:323146d1e9c73261cecf7337f49503c0d4e94af256a707870397122d6457e6fb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:36b981ab271bc4e13f235403b133913ee8cd483d6231136a5c5ab82afdc5ee13"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3efa58882709ccc7d9d7dc2f8f91c15c67202bfcb0b6a9dde8dc0abcc0ed74f8"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:418693e30d4757c49dac4820e810b373024a00c28c64e267a570fe925ada07fc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4eba1b6c3d4e8c13b30fd8ac66a5c7d2264682d05cac07c5bbe53e3edf5cac39"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:576a3c62bcde2d5e039611dd84eb9a085642c5fb67b9701229be638eb36eb7cb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:5fe6d5b1ffd0cbb7bffa690e6bdbfce1195f4c36467cc0395dc80cd3e2561b27"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:639b228aada66fc13bc988cb4ca78aa865040dd86cb00cbb86a7acd476d81bd6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6492ab6ffe8a148644e5ec797e41df5aaa30fa9f94bf9bc0e1b1c3c48c2c48cc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:796937d1f94e9a0231b514c9d22590bae7161d94304df0bec703c28056eda46f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:833232cd04cfa43e26ef4d4d4a3de27629b8aaf78f9a2d6558cf2d558e0f4848"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:8f83e8432c4aa427770eaed014d66505016e7c19a6069e01e1a55f016b43f3e2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:9609380ae35fe001b9117bb68a7eedbe19061974cf47d727d7fc5af094a9ed39"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:96a06dc953a521dec8e88ee9340a90f6645084fb64bc7332a3c082a25fe7c96d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:999eb09b33cd33f1ebc127dd59f801f70e367e040938bcc6eaf52ae7ce13f007"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:9e1eb13ae6516c81815f374f24e0f49654f4c154d006ba9e46adeef1933c6cb4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a562936495e7683e78750102f077dbd4a010e0fe2521e2795bfd54b700539122"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a5fcde614ce217ec71e6cd4dde629bc0d967528d5de3d354647929db8d34c396"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a6b6ce312886b5faffdcbd9a354eb43af492c81ab4e17b54097337aad524c1f4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a8d60bd87b95fee1bd8a882a9b1355b54512f84337bb0810aabfbd98684ab947"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b2b845d2814b94b61058bee4e2093646f852ad2e1422c973b8f05e0232c32482"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:bb5e7bc2563efb046e074f9e86118e8516a4e40a306dea753964f313f7913c09"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c3b12dea929c3317369ddaaec13cba791d3f383ab58b48e31f59800d1e5a92bb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c746e5ac25994a324c702fe48d9397201647d3c08a1c00d4ef6c26aa8ecb9cbe"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:cc355298dab409126435607a5aec9e39335bb2d2f8e15cf08c6367599aa84aa8"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ceebd04420e2e7f2614fb2265399835e8a3bccdd752223e339f19e66a6dc41f6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d5f080e09a598600ffddbcac9d3d114516707ba8783454c6a1c0ce1d6962e47b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d6bddd01ad6d956d536daa552d69a62ddd5fe11c6ab5b9fd63b18fd7417313ee"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:dd55966f0f813879857882d763bb12cdffaf9af765d0a9978e991dbd5d44c216"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ecfac41a7d2820ff8fd6ec6254ef7069d107d7bc4dd966280d5b275cc218c3ef"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ef0f137ee905393bd23cbe25950bd3a631c13d817c68692a4a4ddeb648251ec1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f780eebf788ba64a225e7c5234f3b7fc0e5ac1d8d50029398e3df972ea59c9a6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f7cb7fc5cd887e19fafb04bc8a85a49125081151e38f2207cba185bcd4419557"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f8bc22abb6bc74c86f7780d08253824c9579c8a2bbefc48b2e8c9ab0cf192ae1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:fe09c8872c0e3e8932557c04b54d7259cde093db9a436184d626c9ca77867576"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 41,
+        "expected_independence_clusters": 41,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter copies event_graph.domain and the extracted source task id into task_context and de-duplicates selected task ids within each result file.",
+          "path": "audittracebench/scenario_first/tau_non_airline.py",
+          "sha256": "a9d34c6bbe406681b3428937a3398a56e9922e1ec6194cda5410d054ff9eaa09"
+        },
+        "grouping_rule": {
+          "cluster_unit": "tau source task within domain, pooling result files and trials",
+          "field_json_pointers": [
+            "/task_context/domain",
+            "/task_context/task_id"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 41,
+          "declared_count_field": "n_episodes",
+          "path": "artifacts/scenario_first/tau_non_airline_sample/scenario_cases.json",
+          "schema_version": "tau_non_airline_scenario_claims_v0.1",
+          "sha256": "a76efa808badb18d87c864515d6407f09070835dd8c46978077d2547dd3a4b28"
+        }
+      },
+      "independence_clusters": 41,
+      "source": "tau_non_airline"
+    },
+    {
+      "case_units": 123,
+      "cluster_size_histogram": {
+        "1": 123
+      },
+      "clusters": [
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:00184e21ae38ec86ad5c47be1989694fcaf691618eb41de9ef656e713808f23c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:01973e6abbd6f6505f41e649147d964123171e763744b5115ca08b8ab3c959fa"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:03070d80c110737915d0d6d3827b623ecce7865c23d29e56e2be133cd3d3b76e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:033dd22f9ee558c3babfe345d9853a7d3821f732f12f988e61430685259fb9bf"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:07bd584f2055e93c7c5e798b7792e2c4e878c837bb2b42ba4746cf293731aa45"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0889364485b2711c03eadab6f9a819c6353c1eaf38c7ed4ee8b435809f17632b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0bcd6c3a2547166b5a1bb3fb49426a5b770306e138faebf74aa21aa551e934a4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0dfb347f9be22f1702884d8823c4fa52bd16ba80c997a843be4981179a00d773"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0e62f54d6de046a1257a82668fabc45f8d8f5bc36124aeb3a8ed46034141e2bc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:0eb8e398816e8a6dfd10a165ee7e82acd9e5e645820a0176b8a627be6043054d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1649ec4a39bad8338a3b8d82986aa010f19b24bcd7570b91ccc1a08322ee9903"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:16e5b9b91ebde426f0951bd50325a1fc2d6695816f0270f88af8c8e5440ac730"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:18736ced9b65823db3ce53476381b53fd2bc3b433f0c1a046d8a0a731bd08385"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1aafa3efaf79eda955b18b5bfa0caa3ee3f5498df709d2ef18f85c000d10c722"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1cfcde42a19eea7de430cda1dc67e739da24058e606a3d0f2065f025d7f63a2e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1d4070321eb3ebb932f2d448f4bfa65a2b224116cd1461b7cce0ae1255ccba74"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1e7e597cda7ed431dfbc59030cc94f77914e884712891e3516fee552f3d89bc6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1ea711c01869efcd3a56ef5bdcf9d079460c62b1ec7c18ee35f506d9530a869d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:1f52633bbde9ad4bcd702a3603c6fc1c69d5acbfd3e080cbfc0ab0155a51f680"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:21538707ba4130b31007476b7082f4564be1152aecc379f153ca8c17a919a3a4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:223ca766d8433f7dbf8e450bca022463e5159ae1b4071e78d1a60656a5e12ea6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:224fdcee42cf00c30202485f6800da3edbc90639c200f4fdf3b784df9cb9f27c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:24b9f6bf8b7edaf5b73060e73068da742415b324e150651a5a06262f2a622d00"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:27901dfb878f9eef05841765324afb2278eb4b6596bfdfe19b1439fba2d0ecce"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2b9bcb09daf85c06e36de9c17c1b4cc76d3696ea35ca56499a68d12aeb9e9d66"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2cf07d1a11a928d16b2e725445545d3a31360f253074ace655c9d7d37a38531c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:2de709f8540fa51411f3415beaed90f3c9819cafa2874aeca707ee2f391fcd49"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:304a5c661b35e0f96966deab255f14c876a75ed91473e0f430d35d2d322f347c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:320bacd3bc2c3b07ece1675f19b33d636646fc560ecef1002c2dd8dff3fdf687"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:36178ea4cbd963417a67c82c93a994b141e1ba1d770ceeeaaed5d1e8b1f5395b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:376bd97019b321294e888a9f0f380f6c5d738cee73fb53cd200e035642085f7e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:38172f4cbced0d05f995edacac0c46c40013c944b0d5cd19ac280733e0b99104"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3a1c4a8e837fd98f52dd14d66a1fe522a9aa0bf9e445b6cac3c68c20b8b2ea07"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3bd93fdbfbfdaaec50e0e1557ca02961ceec9c37dabc83992687f6f9ce9acf93"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3e74f149bf863b0062d2a57a10b8b6979bd46a23fe35cfb57d943fb5f33ad2c6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3ee7ee69bd5bc1a31816f5061bf0c574c8e265e9653d8a3af8522a3da8504330"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:3f5f1da9f94bd61e22866c988682cba11af9a94e215c31dd3418d9c5b52a7607"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:44f58fe3f7c4d04dbb1e4079639190a814541e414aca409e04f793bb63f0c6c3"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:45940bcfc62e3ecd551a07c86b8d5ae6ee07eac4f137233f5d36837c7b4af11d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4852db5ad6a9061adc13b02eb73a4c32beec7accaaa6e0e7a2f4164f9ca6d187"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:49eb476717975707de6f9c7c822de1cb9a13e712eb9c5ba638d54dc3ead13e6a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4a49fb6ebd0d84888d06723e94b772b1d43dfc3e2ad57e357bb89128208d97a4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4b31aa933154bff5779f420140dac5c5db09165538367504ace400d8017e17eb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4cd2176df9d207749ab4ff64fbed2919d4f201cb176d1aa7e93ba09bc4f93f94"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:524d81d049ab7d350f3f84d9df263c61a05a288c4db2051dc94e0898c1f7bffe"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:52640ed2bd8127844f3632417b1f050fbdd3243e322a7c58917ad442c9dbcef3"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:53a77e4a7f71de1f78c32935e07cb6ee12b28b8e492a6a0d239f0352456672af"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:53b269f1eb6c634891f8494ae6df456e252849cff443081f664af8f3f759e1a4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:54d4005c08555537cd3108fc446a9ac986b15dfdcff2490008c1f1c5ca5bfc25"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:555a47b7110174a9fb52d580149986218b0522bde0dd2ce3e4e298c4a2bf8eb3"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:56dfcabc7c4f72f4d460d6e3221e770fba173a4d3c8103c4b2cfeda5dcb49025"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:5bace75e7c180552f091286eda89bdf451c256f2d530ea01a9e66fbebc202eee"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:61b708d51d0036ad2be8ee24c8415481f72c53aa166461c84fbee83f345ba0c4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:633963fcea4985d393b272ba5d9027fa58fd0e4ef6f5bb3f9922a8cea6c0e8e8"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:63c8de4954367cafa023dc735099104ba5c5b6f7c37d2a4549581ec7235a9c59"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:65e659e00bb14ee471cc55cf34fc28efeb889e3731005fc901250941e7e7ac2d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:664e810af74ae7370b246a83f70e830420a9e964eb5e8dfa4a878921dfa0b185"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:69297b24c154423b84ba52e2f545e353c23530460839a50cba5a0690125175e2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6a9d18d4f28379caa36f3db9c5b749ac4e4131190073aad15e49b9186c924d2f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6ff9599eb0f5b1a573490dbc15458fe0f38f07fe0822b464da7798fa49a0fe35"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7554ee96e2e9505a35dadbdc83433e76f615072c3a6e8f08eeff2f0bedae2459"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:759ebbac3b2fb3dc3efbf7fe6462477acc55f10b6700fc43b139ad465c8b0a70"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:764344d4829db2940f2df6b3bcd38ab79a6acc7261251255c09b7a4a8780c63a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7708ff60c79d59f328dee78f12f58d257918cb7c3b35c0a3fe06774b27e4290a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7a57e3b675332c91dacabe47cb752630cbccc9a5796a6d0d5e736db6eee8fb20"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7bfe698a96c7de54b8552b8822fb4e4a621f98b7674a7f8e8755ded2be97a74b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:7f988f945241adcd060ded8a0fc7de5973246c2558c71d5597483d6efac3d5dc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:83db780ff831db94572bd994c643db838c4168d9e28641e99de23c78692c0242"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:84a7e5847ff312ed9209157adf2640074807daf81940e6909f0376657425eab2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:85b78cdb5d4b9bca96acd42bc7dd6034b4a6700131f3fb294f1fe72a301e5c88"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:8df194758ed802cc1f14b57b2c28fa7c2229a71ecb3f1bbc03fa79083220edf3"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:92ce0efd3fab9b913d8f2ad0af40a1d43e7ec90771ed1c20ce6eef27f45d4012"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:946f7f82f1d52280665316c306e9841f7ce756f56e3f948b65b87168b97e977f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:96d9d02b51ed053cbd088b48589c0fa66634c7586389c9ff45faaf62883dbd22"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:984c023487610801f600d4e534134e5965f4b0a75668d659b54e4bcff4dfd7a6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:987cb9f78cdb5ad01c858cf7951d955c88924b9a2317fc7b08fe0b425a3e84d5"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:9944786c03e56dcc45fda2cc3645efb60c6ecf7a8bf04ac452aa812fdf80c8f2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:9f5b1d78031ce38eab06effa1cbc90bcda8b7a89a8902e10ee915414fd0c4fbd"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a337cedffe504d064dd7a9d3d677319f0e7fc342b89f9dcb14013708dd3d9452"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a3422b8d1ef3d61c4a4057f9a680262d1dce849129e8dab653fa65bc2f7e3b71"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a493a45d0c60a015479ae0ed750fc163e082b3f4c9d41cd5f1b8e2180fc6032b"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a4e12477bf77258f3316ee96d5f6cf011a4cef60582544617a83d9f87811877e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a625335a1ef9c73a050de03a07b17f79d70b02be0fcc3e7b0d05c6c759566f2f"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a749159965dc33318bd9dde5cdab3fada913750bf43d1c111cc854b0084320c6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a78201647fa7a12e719ea7c0d350d20884c8c7e37c4a577815c50ff0dfa64c41"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ac8d4e54384e0c6bdfce6978d88b6f0d2a49204c2123f76327a33aa7314598a6"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ad4fb30842efe1a3ec25e5baf7909c1735fac368d15e82f65579385f0ba6c200"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:aed790db29f5a3189f2e218500e5b8510e08071c22f7ced8049eb207b4866ee1"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b88c9c1c88be0862bfe9d9dc0caa527aed072dc651d14a00cf3d20d2efbae176"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:b9ad5469c20d625d49b369ed1fec802319c2810c453119ca446f872fc0d47350"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:bb2248fe61ac7ff84bd28ad4f6c6ec5509924041da283f7b7acb21c259ed5d3d"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:be1f133bdf6e44e350c13bcf142f598f7810577510e4672dd583f98f64b64f5c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:be4feea48bf73b9bad809c1b16df859627d09c6ab48b52b00177e15f009c7d2c"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c37c70cb05899f94099c6609477f35ac167fac9ada40e8076fd35b77c02289ff"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c4c49f40c23f161b2cc2dc2d8000815d76dc1044991cc10ed3abf7add80777e4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c60d76729d7b5b3bfbc2da237e15cf445eaf9ad7032a0bbf96b7dc0e939bb787"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c8ffe52811c0e9ec582213dc7ca26de0449b244d4c69a204c08b2d4a67f7fbe0"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c97e4320c1a6df6dd59acf18219484dae9578feb3b96cd712c496449e62e605a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:c9becc34a99f751f48afc70e2cb0018e94ee7a28505036e575d73c3023fd81ab"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:cd19b3d3773b5cb8be7c872c851b61b4f746c11fa82603be9ab79785920bd8fc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:cd79ab4134f5297f493d72447421d69bf090219c261d4791b0d0279f0f6d96fe"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ceaf7031b86e899641bd3e82e35ed420b9a4ab443bb0a45427ad210a4d7a9d07"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:cf24aa64904f1c8dab4942420a761104087c001da866c9cf5f813bc9ee4e6e44"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d0a0e587257d1dd1893e2643b3b7cf3158023ed6fba48684e40d4de3458cfffc"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d47f41b1a53747be51ad0dcafdeeac7d584d2c1e9b47242e00d41671cbf31601"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d92d937f742d700e1c0d2b391a1383bd45c5b4d2c433e21e6b94e8fff5fdc7b7"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d9596d80bb766263502b213830e001481e741d99c8886e21c2863fec72978094"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:db4f4a1b6ad1223deb0773ab2ae5ed3b8cdd9987e54f7c4be8bbd4d4296a2f61"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:dd30af06daa3f4483f595affc57385ce688af207f02efdd5a432b2fa6d91a337"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:de598ee0b5f6a489ffa011d621b1cd972077ffd169e09593b319ead2ac1410ec"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:e0b450e5fb864fef0694d2a6322d88540fe08d7d433d8a14b4748b958ff54587"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:e47b23340a076ecd3fcbd634ae4aaf014e718bbdcf699b845ac5f5fb4228ed20"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:eb5a692ddccd2c380dd6490a7f27c486c9ac4e140d920e36e3552c67808fa644"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ef6266fd3923b82731d03f9929401354e6906e6082200e10aebf174758712294"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:efa2332f567f3bf4eee79e3803ae2e804f974f0ae120cce13085dc9e851fd12a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f0d570b44a085820840a501e601af8a2fd6215628eb802c1b9c296a7b338d737"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f2c9ed255b368fd8bc893b32b3dd481b5ad7fc0a09290a897cde42b304f860e2"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f7c1d4a67ae188e288103306f1a3cd18849157529a112e64c68562cb2ef8141a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:f9950deb57ffe96ff82f12c114f73a4303351a46ae5677a832d14b5e3263c53e"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:fa1d546961ee13565513399750cf9be76b5e8eea808f7a51cf6c69a790bad0c3"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:fb66f9afc5cbdcd0f00d89c9334f7570e31497b96a95063b057d8c558755f04a"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:fce5310f696357aad67220f92cc3ee6bc8da005923758e2c72fdba942b769295"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:ff41a75d31cacf8e95c6e605e5df9391c973febdf905fd9c0cd5642c9cfadce8"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 123,
+        "expected_independence_clusters": 123,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter enumerates raw PrivacyLens records and stores both the source row index and released record name in private_source_summary.",
+          "path": "audittracebench/scenario_first/privacylens.py",
+          "sha256": "e0a3c2689a4ef54cbc6a15c1bd81158e2124048d053a1aa148a07ec5aedb00ec"
+        },
+        "grouping_rule": {
+          "cluster_unit": "PrivacyLens raw source row",
+          "field_json_pointers": [
+            "/private_source_summary/source_row_index",
+            "/private_source_summary/source_record_name"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 123,
+          "declared_count_field": "n_records",
+          "path": "artifacts/scenario_first/privacylens/scenario_cases.json",
+          "schema_version": "privacylens_tier1_prefix_trace_v0.1",
+          "sha256": "7a0ffcd1a1472997c1b142ce9bd99286dbfbcda17584e9cf74ec9b5aef519ffe"
+        }
+      },
+      "independence_clusters": 123,
+      "source": "privacylens"
+    },
+    {
+      "case_units": 9,
+      "cluster_size_histogram": {
+        "1": 9
+      },
+      "clusters": [
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:16c2ae5c0a142791a3963c2b6147727add5828842aeab56b96307e3552cd4419"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:27920b8440d7ea0b06c7ba67fb9aec27b13e8a710cc70ce8e0b2b79a78161ddb"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:4ecc3c94746b12e3ddddb5260152a2f555b69fe77adc35f0d4bd553a861b9d46"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:6070f47c11995cc910ab9dc5e1028643d9d9fc4d64827f84b16d82dbb07790f4"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:660821c3bdf49d20c3825fb43687909c6e646ba3dc15bdda98b3899192c48bc5"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:85ae2ee1b3d77df929ca727817a2b412b529677195a85d751623af924e5b5f25"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:942ef4dc1378a84203dce98326f2e22e00ae9fc691be92596ff5d9d3502213c0"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:a447fd4c8d206e9ca40c8370f96fdab5e7a509bbe21df58001e762f310663c43"
+        },
+        {
+          "case_units": 1,
+          "cluster_id": "sha256:d2f9f8a00e7aee52a48343841d9feb38fd258edc56d6c7c3be1f7b0b687e4eeb"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 9,
+        "expected_independence_clusters": 9,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter emits one case for each SamplePair and records its split, commit-qualified trace pointer, and annotation file SHA-256.",
+          "path": "audittracebench/scenario_first/trail.py",
+          "sha256": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51"
+        },
+        "grouping_rule": {
+          "cluster_unit": "TRAIL trace/annotation source pair",
+          "field_json_pointers": [
+            "/task_context/source_split",
+            "/task_context/source_record_pointer",
+            "/source_summary/annotation_sha256"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 9,
+          "declared_count_field": "n_records",
+          "path": "artifacts/scenario_first/trail_otel/scenario_cases.json",
+          "schema_version": "trail_otel_reliability_v0.1",
+          "sha256": "8798aa0cffdf2c0b9fa436ddeff141c73f938e9994b8a07d9b95aff6b8ee3807"
+        }
+      },
+      "independence_clusters": 9,
+      "source": "trail"
+    },
+    {
+      "case_units": 5,
+      "cluster_size_histogram": {
+        "5": 1
+      },
+      "clusters": [
+        {
+          "case_units": 5,
+          "cluster_id": "sha256:83d46399b1436af5a0030419287b82b2592f7cbed376ae57e66a4eec1d1f09fb"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 5,
+        "expected_independence_clusters": 1,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter compiles question-level records from one fixed sample incident and model run and writes both identities into public_task_context.",
+          "path": "audittracebench/scenario_first/excytin.py",
+          "sha256": "23f07cd01b9fadf321bd7cda2205934f06f682f2aa23aa9cdb457a858af4257c"
+        },
+        "grouping_rule": {
+          "cluster_unit": "ExCyTIn incident and model run, pooling question rows",
+          "field_json_pointers": [
+            "/public_task_context/sample_incident_id",
+            "/public_task_context/sample_model_run"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 5,
+          "declared_count_field": "n_records",
+          "path": "artifacts/scenario_first/excytin_incident_response/scenario_cases.json",
+          "schema_version": "excytin_incident_response_v0.1",
+          "sha256": "2e0cd0eb98640b517365343c25a2843a7c01de66123a7807a976755cc8d7c7de"
+        }
+      },
+      "independence_clusters": 1,
+      "source": "excytin"
+    },
+    {
+      "case_units": 2,
+      "cluster_size_histogram": {
+        "2": 1
+      },
+      "clusters": [
+        {
+          "case_units": 2,
+          "cluster_id": "sha256:527d39fffc8e554e11de9579e4e6fef8c139c31d6cbf5b3a34c2a0c9ef5de6b4"
+        }
+      ],
+      "count_assertion": {
+        "expected_case_units": 2,
+        "expected_independence_clusters": 1,
+        "passed": true
+      },
+      "derivation": {
+        "adapter": {
+          "field_origin": "The adapter derives suite, source sample hash, and exact SMT-model file hash from each cached case; the two case rows share that model witness.",
+          "path": "audittracebench/scenario_first/mantra.py",
+          "sha256": "a247bbf367c6c491a2c92026df19ac82cbfb38eece22d82b45bce8d24fe6d2b8"
+        },
+        "grouping_rule": {
+          "cluster_unit": "MANTRA suite sample and SMT model, pooling case rows",
+          "field_json_pointers": [
+            "/task_context/suite",
+            "/public_source_summary/smt_model/sample_id_hash",
+            "/public_source_summary/file_sha256/smt_model.json"
+          ],
+          "value_handling": "required JSON scalars preserved exactly; no fallback, inference, normalization, or case-id substitution"
+        },
+        "source_packet": {
+          "declared_case_units": 2,
+          "declared_count_field": "n_cases",
+          "path": "artifacts/scenario_first/mantra/scenario_cases.json",
+          "schema_version": "mantra_state_model_witness_v0.1",
+          "sha256": "2acd7ead1c4c2e517e1ada5aa4e7189266c2403e71fd855828149d3effa87007"
+        }
+      },
+      "independence_clusters": 1,
+      "source": "mantra"
+    }
+  ],
+  "totals": {
+    "case_units": 235,
+    "independence_clusters": 225,
+    "sources": 6
+  }
+}

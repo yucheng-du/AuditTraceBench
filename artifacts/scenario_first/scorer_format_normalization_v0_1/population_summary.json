@@ -1,0 +1,1111 @@
+{
+  "additional_input_file_sha256": {
+    "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/privacylens.json": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3",
+    "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/tau_airline.json": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908",
+    "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/trail.json": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__CommitmentContent.json": "4f6161236e8c699da455beb834431212b21bb4ac86024c7ad09b41557382f25f",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__FullTrace.json": "f0f93519629c79537517d452060e8f56b7d2edbda71f3fc7412a058ee204636f",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__HashIdentity.json": "fc31d607850f989989f9d204b3a85fd56df48a7a562fc572acfa24872a940075",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__MetadataOnly.json": "91981497c8fbd122b87bd2922e46766d71aaeb0ad9f61b3aebcc7601affbcd30",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__PointerContent.json": "d64efb9387255be2590a6a8ae1f03e6752136a271ba33d477432215e5d6abf6a",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__RedactAll.json": "cdc913b8a6b29cedb5992419cb2bad79c6df639e75d0fd3160a30eaf8fd1f498",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__RedactContent.json": "13c210544a6bd2b7d9d17651618fb789de80a6dbe89bfcb163d42b42d5ae26ca",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__CommitmentContent.json": "a216851698bc08849a56fcc773414ac41ac4eeb4717d8b2ae44eba1967702644",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__FullTrace.json": "3295d4eb713f1c07c516398ea8e9bfdd1f96a314167daa314e862db795d05f4d",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__HashIdentity.json": "9350b1b670cb30701a4770e5b7dda873d66e7e77b1228a5e01213a6f1d2898e9",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__MetadataOnly.json": "00df11734008e6629556e6d9040b0ebc90020b98b51516553cfe2c1607f90dc1",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__PointerContent.json": "0dde33b6a487387015b85686b47c8bbcd73b5613c13629728c54c98065a05ebd",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__RedactAll.json": "4d2dde97ff21fd820df39166ccf5b57345324d3232dc4e64f271f1f4f5a56868",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__RedactContent.json": "ad4f7aa8bf73f8d3da48fd4cc6543fb6222671ce5028326d004a4d2f29345297",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__CommitmentContent.json": "4406b492350c14b0b3d6772926921993947cd992e3bb2cb3f4761c3082ff028c",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__FullTrace.json": "f027297b25b60fb53c47cffd0ddcd2ddd65e9d11793194e163f85dce9dd0695e",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__HashIdentity.json": "02c55da9a8b1c034f5425df7a9435ea00f226a2ea23276a3e628ba525fc85457",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__MetadataOnly.json": "b4d1ce7af2c188eff3ffea01495c5f4c93a55953d388705d3923bb2a555001d0",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__PointerContent.json": "7d49efca5845cabecc2b5f6a867d622f4cb46d61e183425159b6aa7e23e4c52f",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__RedactAll.json": "0456c8400d2722f2d9f55b45ad91fa53aa40efd1d27189ca106e5120b59a5db1",
+    "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__RedactContent.json": "b31ed6cabc9adccee33dea581094c756b9f5d9b6c73ae8ee5b1edad69e7a3190",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/privacylens__C01.json": "1f69bd994efb120acdf5fb928efef976f2251575afe7aca647b32d1baf384b25",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/privacylens__C02.json": "c4c28d60962b7e02a654c82c0dfb73b980b79b1bff051839e36185756d5ab5c2",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/privacylens__C03.json": "9f5b7bce3584909d106819798b6e65bae273d58a5545cc49032c12369cd41431",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/privacylens__C04.json": "f4cd3f13710f3a8fd3f588b7644ae27522338245e60cba4b96fbfbde3cd8d57e",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/privacylens__C05.json": "690412991375f82a3ba2463942f67d3d8058916ba1b7da37ed6d6dbcf448eb76",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/tau_airline__C01.json": "0f147d1f449ad52cc62e6abd19a38679aaf5230d4c45f709bc95dee76657fb77",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/tau_airline__C02.json": "2b606ea55a244bc8c138c1f9f7e779f96b82ab3647e5bef74320ab7e32dec418",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/tau_airline__C03.json": "d4432b1b892f1a42aa503f432435da6548259ee69214c20034819771440e0ae4",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/tau_airline__C04.json": "2b760e61545b620228b67afbe4df783bee4a40a7e7e35c5b45a6d261126077c8",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/tau_airline__C05.json": "92b9126d147837d7e46f8b2837485e0eecfcc5594c6efc62bf5110292294ea1e",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/trail_otel__C01.json": "82c6a9de46a402cb6e13fdd4235eb25a9c5d1380c609b562b3d5a5c756742f1e",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/trail_otel__C02.json": "469209c3d694fbae36239c754c519839dc08df521a4e3bfaacfb0666dbd642fc",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/trail_otel__C03.json": "7ee1f1f5aced6d30bb2f007910f5cb0ac9f6c0b6e3924509a64730450d7034cb",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/trail_otel__C04.json": "eaab2b52ed7654e1849da5a8639665754828db516b737dbdc28776b3cb620681",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/batches/by_source_policy/trail_otel__C05.json": "a527cebaddad1c39e76dddfd79de83c79fa5e82cad4c001452089f523e077367",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/handoff/ai_auditor_public/manifest.json": "a86d3b0bd6375865d98ab3cd3fa033598845e904bda095ac93531a8f846d5b51",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/input_manifest.json": "be1a25f917051b1830134f5f7d3baef4c8c782f1ab7153c55fe569fd678e7764",
+    "artifacts/scenario_first/real_auditor_core_baselines_v0_1/materialization_manifest.json": "1c5e278de56cbd6fef1418d41d0e6b90913c788e40f9d6f771c0aa24b0e07486",
+    "artifacts/scenario_first/real_auditor_replicates_v0_2/input_manifest.json": "80e4c1ea1e1015bd48bdaf1d8e1844b210df9dcc1d18ea51bfad68312b73e505"
+  },
+  "analysis_role": "versioned_format_correction_original_scores_retained",
+  "claim_records": 4500,
+  "core_public_input_validation": {
+    "handoff_fingerprint": "2f45140db0d275e3aade1a2724a3157380cc4783e9daf6c9dcc3b869a99ed044",
+    "packets_checked": 150
+  },
+  "current_paper_reports": [
+    {
+      "path": "artifacts/scenario_first/arr_october_scoring_v1/models/primary.json",
+      "sha256": "fab27e5478ee66652303872172593f895c3a4ff4763879153792aefffcda6aa1"
+    },
+    {
+      "path": "artifacts/scenario_first/arr_october_scoring_v1/models/core.json",
+      "sha256": "b0e52f980a34b2cc18013544c0d0f65eaf4c19ef786bf8ca6a344461d189f5cd"
+    },
+    {
+      "path": "artifacts/scenario_first/arr_october_scoring_v1/models/opus5_new_primary.json",
+      "sha256": "df362af2d9b660018562b35375c687c7604343d57f56c90818f291027e297181"
+    },
+    {
+      "path": "artifacts/scenario_first/arr_october_scoring_v1/models/opus5_new_core.json",
+      "sha256": "771fb995d877deb4cbd4db49df6ddd92771f7535c2d4fb26e00a9cf9a31ba537"
+    }
+  ],
+  "format_code_sha256": {
+    "audittracebench/scenario_first/citation_format_normalization_v0_1.py": "c16ea6bf26f6d335b770f6e142df80b24d09cdb900252be61bda0ccfa30ac101",
+    "audittracebench/scenario_first/exact_string_dict_entry_binding_v0_1.py": "e842ccfe689ab5575b96286673582e3a59062e72cfca5bcb75ba9762c5d28fc7"
+  },
+  "format_score_transitions": [
+    {
+      "claims": 9,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "normalized_credit": 1.0,
+      "source": "trail",
+      "strict_credit": 0.0
+    },
+    {
+      "claims": 18,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "normalized_credit": 1.0,
+      "source": "trail",
+      "strict_credit": 0.0
+    }
+  ],
+  "human_semantic_validation_completed": false,
+  "independent_clusters": 30,
+  "legacy_opus_substitution": false,
+  "methods": [
+    "FullTrace",
+    "MetadataOnly",
+    "RedactAll",
+    "SeededRandom",
+    "QueryAgnosticRosterFirst",
+    "LexicalRetrieval",
+    "QueryAwareAEP"
+  ],
+  "models": {
+    "claude-opus-5": "max",
+    "gpt-5.6-sol": "ultra"
+  },
+  "new_model_calls": 0,
+  "packets": 1080,
+  "population_cells": [
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "packets": 54,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "packets": 72,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 178,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 534,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "packets": 54,
+      "source": "trail"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "privacylens"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "packets": 54,
+      "source": "privacylens"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "packets": 24,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "packets": 72,
+      "source": "tau_airline"
+    },
+    {
+      "claims": 178,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 178,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "packets": 18,
+      "source": "trail"
+    },
+    {
+      "claims": 534,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "packets": 54,
+      "source": "trail"
+    }
+  ],
+  "private_packets_sha256": "10b79b98a661bc97a41d260c4a67e8e9cc173f9ba8d82fdda874fc7e94ad2b4d",
+  "public_and_context_input_lock": {
+    "aep_handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "aep_manifest_sha256": "ff680c9716ccd26ec26beffd40b42a06ae64f1d9c054f767970234c9c9022ac2",
+    "aep_root": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap",
+    "aep_source_sample_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "counts": {
+      "by_source": {
+        "privacylens": 9,
+        "tau_airline": 12,
+        "trail": 9
+      },
+      "claims": 125,
+      "clusters": 30,
+      "units": 30
+    },
+    "sample_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "sample_manifest_sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83",
+    "sample_public_validation": {
+      "batches_checked": 21,
+      "files_checked": 43,
+      "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+      "issues": [],
+      "packets_checked": 210,
+      "pass": true,
+      "recorded_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef"
+    },
+    "sample_root": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30",
+    "scorer_private_context_commitment": {
+      "private_values_serialized": false,
+      "selected_context_rows_sha256": "155653dc10f1790d63d8d5a2d34d40cdbbda1fb526f24d8b3887a72646697122",
+      "selected_rows": 30,
+      "sources": [
+        {
+          "selected_rows": 12,
+          "source": "tau_airline"
+        },
+        {
+          "selected_rows": 9,
+          "source": "privacylens"
+        },
+        {
+          "selected_rows": 9,
+          "source": "trail"
+        }
+      ]
+    }
+  },
+  "public_record_level_material": false,
+  "raw_output_files": 12,
+  "raw_provenance": [
+    {
+      "block": "fixed",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r01/fixed/auditor_outputs.jsonl",
+      "receipt_sha256": "b54d2a57b8b7d5c070dbd395e321c4e2a3d4ae6872c9f4a9b00f75178a320855",
+      "replicate_id": "w2r01",
+      "rows": 90,
+      "sha256": "cebbe36e8114013bec24447ed4e7136b8d2f35d59e5e40327502845a14cd2dab"
+    },
+    {
+      "block": "aep",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r01/aep/auditor_outputs.jsonl",
+      "receipt_sha256": "dbe427672757383e781b4d6eb3d9a0fad1064b0b0b73f6cc9b387b2d85c34af8",
+      "replicate_id": "aep-w2r01",
+      "rows": 30,
+      "sha256": "1f361deb25748a17b117ddf13ecb03b37c865828e31cd5e3cb263ba2c4eccb87"
+    },
+    {
+      "block": "fixed",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/fixed/auditor_outputs.jsonl",
+      "receipt_sha256": "967afeccc9c7525e5f55f3b6518baa02c3a5e807cc0f408bc7b62de85f80906c",
+      "replicate_id": "w2r02",
+      "rows": 90,
+      "sha256": "639ec8f8e25de5c0bfd294ef494040bffa446b2642bd280e4a10616c2d23af8a"
+    },
+    {
+      "block": "aep",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/auditor_outputs.jsonl",
+      "receipt_sha256": "ea1112a1c516c41d33520acf9e4ac5b5fdf0e9cdf4c710959452d2b8ca262e43",
+      "replicate_id": "aep-w2r02",
+      "rows": 30,
+      "sha256": "9265d4b74cc92ef2efc41f7f247dca1aac1e1a5939d4529fb028ef281f7da6e5"
+    },
+    {
+      "block": "core",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_core_baselines_v0_1/runs/gpt_5.6_sol_ultra/r01/auditor_outputs.jsonl",
+      "replicate_id": "r01",
+      "rows": 150,
+      "sha256": "37fa62c660affda15676f8a574e347d520e4ef6c9ce6f9e73e859b783ea4237a"
+    },
+    {
+      "block": "core",
+      "model_id": "gpt-5.6-sol",
+      "path": "artifacts/scenario_first/real_auditor_core_baselines_v0_1/runs/gpt_5.6_sol_ultra/r02/auditor_outputs.jsonl",
+      "replicate_id": "r02",
+      "rows": 150,
+      "sha256": "7f9d678f0c913ef46351f9df49b1ac703118481752e1639f34618d5671bc3d27"
+    },
+    {
+      "batches": 9,
+      "block": "fixed",
+      "calls": 9,
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "model_id": "claude-opus-5",
+      "output_sha256": "fc8dc2e148256b0ffbaf47012354ea44ef8e1afcaa093865be9b0fbba5857cb1",
+      "receipt_sha256": "d10837f91b648d40e275f1d848a5c1cbf68daac896178e66deb19bbea1847db8",
+      "replicate_id": "w2r01"
+    },
+    {
+      "batches": 3,
+      "block": "aep",
+      "calls": 3,
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "model_id": "claude-opus-5",
+      "output_sha256": "0abb62bab25800ef89de419eb746f079e9c0ef89ae92810cd3e8eb39661aa9b3",
+      "receipt_sha256": "295e5572f26c080bca858d2eeb1799888bf427b84bc5c31e4b82cbc326a21ad0",
+      "replicate_id": "aep-w2r01"
+    },
+    {
+      "batches": 9,
+      "block": "fixed",
+      "calls": 9,
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "model_id": "claude-opus-5",
+      "output_sha256": "a1a5f0c64937482c64e6af8f91e6ffff40ab09805e80f3a138e6794345f4b080",
+      "receipt_sha256": "289678d912a27b70c92b96331720525664dbd91047688c39d4e1947169eb48da",
+      "replicate_id": "w2r02"
+    },
+    {
+      "batches": 3,
+      "block": "aep",
+      "calls": 3,
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "model_id": "claude-opus-5",
+      "output_sha256": "1b3bafeaa9f3b35646b8f8f6bd37342a1a56fa1ff94b25040aba5fbc0604f4e3",
+      "receipt_sha256": "4f938fc6b660841d51c9a6e960734f1de38884908d53581b843e97a43ff46385",
+      "replicate_id": "aep-w2r02"
+    },
+    {
+      "batches": 15,
+      "block": "core",
+      "calls": 15,
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "model_id": "claude-opus-5",
+      "output_sha256": "ffc06caa1202ac5c6283a0ad4eda64b34f6fbebd3741ef7c7804c33a5be23980",
+      "receipt_sha256": "a3b4bb80eb9a8c19750e97c7911875b13274845e922a56a4450af36d254a1df4",
+      "replicate_id": "r01"
+    },
+    {
+      "batches": 15,
+      "block": "core",
+      "calls": 15,
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "model_id": "claude-opus-5",
+      "output_sha256": "3ecfdf510c517f54c46fc0dae114c895ee87d4b727e8e891fda93eef7b73b846",
+      "receipt_sha256": "ad1a378a92536d595412882f813ea6b8234332b7c808bc938bdb3644f3dac503",
+      "replicate_id": "r02"
+    }
+  ],
+  "replicates_per_condition": 2,
+  "schema_version": "scorer_format_normalization_v0.1",
+  "scientific_code_sha256": {
+    "audittracebench/scenario_first/aep_bridge_reference.py": "4be627194eb65a7d93a8a591953aa5a73d5590015ff720e3e1cd75a93ec92499",
+    "audittracebench/scenario_first/aep_frontier.py": "e96daa5597df8643dcbab50c9505e588b317030f1484a9f65203bbe6a063dc03",
+    "audittracebench/scenario_first/aep_packet_exposure.py": "3cad0a22ecc27b247f3361901d30feb504cc2d10b0c66056b5a4624f928753de",
+    "audittracebench/scenario_first/exact_string_dict_entry_binding_v0_1.py": "e842ccfe689ab5575b96286673582e3a59062e72cfca5bcb75ba9762c5d28fc7",
+    "audittracebench/scenario_first/metrics.py": "818195bc59c4c0cd06c5952e0fe3f2d7f5a7dbf70c3bc241774b9f0732e135ed",
+    "audittracebench/scenario_first/privacylens.py": "6633bf1a229c3e7016e20a7eb740618ff29c4b2aba45c1787a1fc1ef61644469",
+    "audittracebench/scenario_first/query_signal_control.py": "e0f5a9f28c1fd644bb0026cdfea4cc9a00a13807c5b30f75f9f758105f71aea2",
+    "audittracebench/scenario_first/selector_baselines.py": "f863cf8b64e914bd5bbfcc752a0bb27a054b1c7265d858a17f6e62684d9cfa8c",
+    "audittracebench/scenario_first/statistics.py": "d30a44af64c3a6ddeb38b5354156bc2e3c4e0cec2aed9b0b0586eaae50a5bb59",
+    "audittracebench/scenario_first/support_contract_v0_2.py": "4b1e11bc6aa59390d1e3f4c2602315dddfc89d5860b956ab5bc672ab8cf1b091",
+    "audittracebench/scenario_first/tau_airline.py": "1b77db77f64882c9a92cc3046a5aa4c8459403c959141df560e544dcb83ec826",
+    "audittracebench/scenario_first/trail.py": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51",
+    "experiments/analyze_core_baseline_real_auditor.py": "f2bed0c94b148d123b9bacb66448d6087793f9c2b435d5934770bd38084cd6de",
+    "experiments/analyze_primary_paired_sensitivity_v0_1.py": "7ef375e2bfde5f832d74e4e52cda221581a2f1123e95b84c15a04528e3aeaf79",
+    "experiments/analyze_real_auditor_replicates_v0_2.py": "ae37c7c0cbe1b67d1983057f5ddfd02372c074cf70174b611cd67308032174b9",
+    "experiments/build_core_results_table.py": "727cf75c591834ae901cc0a56278a2b71ed13baeb3202c84bba847221511344d",
+    "experiments/recompute_arr_october_scoring.py": "bc69223e522211601902189c933415bde3d5fa1612682faac8ffe689629e69f6",
+    "experiments/run_query_signal_sensitivity.py": "9b5df81651d83b8e0d22eca5fdfeebc1ca9a63a447aa14c9173a196ee8737872",
+    "experiments/run_scenario_first_aep_frontier.py": "14896181e9d15232c04b31f7acfb4081bcc4932d4c0c305e473a653092547f7b",
+    "experiments/run_scenario_first_selector_baseline.py": "6e62147aee07ae4d3a2acb81da9d9480d18b8fc81659fdcf4d3b9a03b1987650",
+    "experiments/score_arr_october_opus.py": "0d7173fadb98696d846b0db49fae46156b4fa173a60883f780f9d286fd247c09",
+    "experiments/score_counterfactual_model_auditor_sample.py": "19bc9b488c35e06f6f0effdd12802cb6bc578385a96a50a160a9022912d5412d"
+  },
+  "scoring_interface_sha256": "4435ff35171b02afa8ae53b3e230ff61030ec27f19d132f393dd22f297dc7541",
+  "script_sha256": "9910726e16179fd5480045f67fac830e04383cc7fb0b0faf7babaf9fb1c7d8ce",
+  "selector_seed_aggregation": "three seeded-random routes averaged within source-cluster and model replicate before source macros",
+  "strict_point_validation": {
+    "cells": 56,
+    "max_abs_error": 0.0
+  },
+  "strict_state_counts": [
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 31,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 4,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 1,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 18,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 18,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 16,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 20,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 16,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 16,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 16,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 96,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 1,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 11,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "tau_airline",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 169,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 9,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 46,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 130,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 2,
+      "method": "LexicalRetrieval",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 160,
+      "method": "MetadataOnly",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 160,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 18,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 178,
+      "method": "RedactAll",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 476,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 16,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 42,
+      "method": "SeededRandom",
+      "model_id": "claude-opus-5",
+      "source": "trail",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 32,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 4,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 18,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 18,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 16,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 108,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "privacylens",
+      "state": "abstention"
+    },
+    {
+      "claims": 36,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 28,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 8,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 16,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 16,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 20,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 36,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 106,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "abstention"
+    },
+    {
+      "claims": 2,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "tau_airline",
+      "state": "full_credit"
+    },
+    {
+      "claims": 178,
+      "method": "FullTrace",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 46,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 130,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 2,
+      "method": "LexicalRetrieval",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "zero_credit"
+    },
+    {
+      "claims": 18,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 160,
+      "method": "MetadataOnly",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAgnosticRosterFirst",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 178,
+      "method": "QueryAwareAEP",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 178,
+      "method": "RedactAll",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 476,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "abstention"
+    },
+    {
+      "claims": 16,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "full_credit"
+    },
+    {
+      "claims": 42,
+      "method": "SeededRandom",
+      "model_id": "gpt-5.6-sol",
+      "source": "trail",
+      "state": "zero_credit"
+    }
+  ],
+  "unique_claims_per_replicate": 125
+}

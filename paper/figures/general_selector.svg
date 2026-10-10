@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="156.8mm" height="57.150000mm" viewBox="0 0 444.472441 162.0" role="img" aria-labelledby="title description">
+<title id="title">Audit outcomes under the same external disclosure caps</title>
+<desc id="description">Three selectors at 50% and 100% optional MetadataOnly capacity. Each horizontal bar partitions all claims into supported answers, overclaims, and abstentions using equal-source cluster averages. A general LLM selector gives more supported answers on this fixed sample, with nonzero overclaim at the tighter cap. Overclaim percentages, including zeros, are listed explicitly at right. Supported-answer percentages are printed inside the green segments.</desc>
+<style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+<rect x="0" y="0" width="444.47244094488195" height="162.0" fill="#FFFFFF"/>
+<rect x="78.000000" y="2.500000" width="8.000000" height="8.000000" fill="#71BE9B"/>
+<text x="91.000000" y="9.700000" font-size="9" font-weight="400" text-anchor="start" fill="#24282D">Supported (S)</text>
+<rect x="194.000000" y="2.500000" width="8.000000" height="8.000000" fill="#EC9D6F"/>
+<text x="207.000000" y="9.700000" font-size="9" font-weight="400" text-anchor="start" fill="#24282D">Overclaim (O)</text>
+<rect x="310.000000" y="2.500000" width="8.000000" height="8.000000" fill="#E4EAF7"/>
+<text x="323.000000" y="9.700000" font-size="9" font-weight="400" text-anchor="start" fill="#24282D">Abstain</text>
+<text x="4.000000" y="25.000000" font-size="9.5" font-weight="700" text-anchor="start" fill="#24282D">50% capacity</text>
+<text x="4.000000" y="91.000000" font-size="9.5" font-weight="700" text-anchor="start" fill="#24282D">100% capacity</text>
+<text x="418.000000" y="25.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">O (%)</text>
+<path d="M4 80.5 H434.472441" stroke="#E8EBEE" stroke-width="0.4" fill="none"/>
+<text x="69.000000" y="41.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">General LLM</text>
+<g data-method="GeneralPublicLLM" data-capacity="0.5">
+<rect x="78.000000" y="32.500000" width="244.381766" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.793447293447293"/>
+<text x="200.190883" y="41.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">79.3</text>
+<rect x="322.381766" y="32.500000" width="17.988604" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0.0584045584045584"/>
+<rect x="340.370370" y="32.500000" width="45.629630" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.148148148148148"/>
+</g>
+<text x="418.000000" y="41.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">5.8</text>
+<text x="69.000000" y="57.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">Lexical n-gram</text>
+<g data-method="LexicalNgram" data-capacity="0.5">
+<rect x="78.000000" y="48.500000" width="115.997689" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.376615873838096"/>
+<text x="135.998845" y="57.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">37.7</text>
+<rect x="193.997689" y="48.500000" width="20.176132" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0.0655069210624766"/>
+<rect x="214.173821" y="48.500000" width="171.826179" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.557877205099427"/>
+</g>
+<text x="418.000000" y="57.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">6.6</text>
+<text x="69.000000" y="73.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">Roster-first</text>
+<g data-method="RosterFirst" data-capacity="0.5">
+<rect x="78.000000" y="64.500000" width="128.333333" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.416666666666667"/>
+<text x="142.166667" y="73.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">41.7</text>
+<rect x="206.333333" y="64.500000" width="0.000000" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0"/>
+<rect x="206.333333" y="64.500000" width="179.666667" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.583333333333333"/>
+</g>
+<text x="418.000000" y="73.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">0</text>
+<text x="69.000000" y="107.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">General LLM</text>
+<g data-method="GeneralPublicLLM" data-capacity="1.0">
+<rect x="78.000000" y="98.500000" width="285.185185" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.925925925925926"/>
+<text x="220.592593" y="107.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">92.6</text>
+<rect x="363.185185" y="98.500000" width="0.000000" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0"/>
+<rect x="363.185185" y="98.500000" width="22.814815" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.0740740740740741"/>
+</g>
+<text x="418.000000" y="107.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">0</text>
+<text x="69.000000" y="123.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">Lexical n-gram</text>
+<g data-method="LexicalNgram" data-capacity="1.0">
+<rect x="78.000000" y="114.500000" width="133.575467" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.433686580908803"/>
+<text x="144.787733" y="123.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">43.4</text>
+<rect x="211.575467" y="114.500000" width="51.794903" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0.168165270943049"/>
+<rect x="263.370370" y="114.500000" width="122.629630" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.398148148148148"/>
+</g>
+<text x="418.000000" y="123.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">16.8</text>
+<text x="69.000000" y="139.000000" font-size="9" font-weight="400" text-anchor="end" fill="#24282D">Roster-first</text>
+<g data-method="RosterFirst" data-capacity="1.0">
+<rect x="78.000000" y="130.500000" width="244.082178" height="11.000000" fill="#71BE9B" data-endpoint="supported" data-rate="0.792474603585715"/>
+<text x="200.041089" y="139.000000" font-size="9" font-weight="700" text-anchor="middle" fill="#24282D">79.2</text>
+<rect x="322.082178" y="130.500000" width="0.000000" height="11.000000" fill="#EC9D6F" data-endpoint="overclaim" data-rate="0"/>
+<rect x="322.082178" y="130.500000" width="63.917822" height="11.000000" fill="#E4EAF7" data-endpoint="abstain" data-rate="0.207525396414285"/>
+</g>
+<text x="418.000000" y="139.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">0</text>
+<path d="M78.000000 146 V149" stroke="#CCD2D9" stroke-width="0.5" fill="none"/>
+<text x="78.000000" y="158.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">0%</text>
+<path d="M155.000000 146 V149" stroke="#CCD2D9" stroke-width="0.5" fill="none"/>
+<text x="155.000000" y="158.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">25%</text>
+<path d="M232.000000 146 V149" stroke="#CCD2D9" stroke-width="0.5" fill="none"/>
+<text x="232.000000" y="158.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">50%</text>
+<path d="M309.000000 146 V149" stroke="#CCD2D9" stroke-width="0.5" fill="none"/>
+<text x="309.000000" y="158.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">75%</text>
+<path d="M386.000000 146 V149" stroke="#CCD2D9" stroke-width="0.5" fill="none"/>
+<text x="386.000000" y="158.000000" font-size="8.5" font-weight="400" text-anchor="middle" fill="#454B52">100%</text>
+</svg>

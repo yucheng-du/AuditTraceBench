@@ -1,0 +1,14 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.anon-export-root
+# Researcher-side material that must never be committed
+**/ai_auditor_private/
+**/scorer_contexts/*.jsonl
+artifacts/lc_gt/episodes/
+# Outputs of the controlled-diagnostic scripts
+/reports/

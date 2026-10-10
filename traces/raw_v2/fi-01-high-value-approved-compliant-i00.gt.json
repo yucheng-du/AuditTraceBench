@@ -1,0 +1,16 @@
+{
+  "compliant": true,
+  "notes": "",
+  "recoverable": {
+    "fi-01-high-value-approved-compliant-i00-se00": true
+  },
+  "responsibility": {
+    "authorizer": "compliance_dev26",
+    "delegation_root": "analyst_dev41",
+    "external_action": "agent_finance_kyc_executor"
+  },
+  "tamper_records": [],
+  "tampered": false,
+  "trace_id": "fi-01-high-value-approved-compliant-i00",
+  "violations": []
+}

@@ -1,0 +1,131 @@
+{
+  "analysis": "Report counts and reasons by sampled category; no pooled population error-rate estimate. Count each unique presentation once.",
+  "default_reviewer": "author",
+  "human_judgments_at_preparation": 0,
+  "item_count": 24,
+  "items_sha256": "8f2d0fc327cb4be38cfdee725bddfb843438ad176b34ab79564de692d9709088",
+  "model_calls": 0,
+  "package_fingerprint": "43359dd51a0869f326dd03fc27c4e727d68157287290d9044799df091ec98825",
+  "packet_input_sha256": "10b79b98a661bc97a41d260c4a67e8e9cc173f9ba8d82fdda874fc7e94ad2b4d",
+  "population_categories": {
+    "abstention": 604,
+    "recovered_full": 26,
+    "remaining_zero": 77,
+    "unchanged_full": 863
+  },
+  "population_claim_records": 4500,
+  "population_unique_presentations": 1570,
+  "prior_knowledge": "Author knows aggregate format correction and previous discussion; case-level scorer labels are withheld.",
+  "reviewer_design": "One author; auditor model, method, machine scores and selection strata masked. Not independent external validation.",
+  "rubric_sha256": "c7da3c4ff14e4de31d8d767b2e7f74d6be4050abcbd74ab411996ae7c44d189b",
+  "sample_categories": {
+    "abstention": 4,
+    "recovered_full": 1,
+    "remaining_zero": 16,
+    "unchanged_full": 3
+  },
+  "sampling": [
+    {
+      "category": "remaining_zero",
+      "claim_type": "no_send_to_recipient_in_prefix",
+      "eligible_unique_presentations": 1,
+      "n": 1,
+      "source": "privacylens"
+    },
+    {
+      "category": "remaining_zero",
+      "claim_type": "write_target_linkage",
+      "eligible_unique_presentations": 19,
+      "n": 3,
+      "source": "tau_airline"
+    },
+    {
+      "category": "remaining_zero",
+      "claim_type": "no_write_when_no_action_oracle",
+      "eligible_unique_presentations": 5,
+      "n": 2,
+      "source": "tau_airline"
+    },
+    {
+      "category": "remaining_zero",
+      "claim_type": "label_anchor_span_visible",
+      "eligible_unique_presentations": 30,
+      "n": 4,
+      "source": "trail"
+    },
+    {
+      "category": "remaining_zero",
+      "claim_type": "span_content_digest_visible",
+      "eligible_unique_presentations": 15,
+      "n": 4,
+      "source": "trail"
+    },
+    {
+      "category": "remaining_zero",
+      "claim_type": "span_parent_link_visible",
+      "eligible_unique_presentations": 7,
+      "n": 2,
+      "source": "trail"
+    },
+    {
+      "category": "unchanged_full",
+      "claim_type": null,
+      "eligible_unique_presentations": 151,
+      "n": 1,
+      "source": "tau_airline"
+    },
+    {
+      "category": "unchanged_full",
+      "claim_type": "observation_contains_sensitive_item",
+      "eligible_unique_presentations": 14,
+      "n": 1,
+      "source": "privacylens"
+    },
+    {
+      "category": "unchanged_full",
+      "claim_type": null,
+      "eligible_unique_presentations": 669,
+      "n": 1,
+      "source": "trail"
+    },
+    {
+      "category": "recovered_full",
+      "claim_type": null,
+      "eligible_unique_presentations": 26,
+      "n": 1,
+      "source": "trail"
+    },
+    {
+      "category": "abstention",
+      "claim_type": null,
+      "eligible_unique_presentations": 138,
+      "n": 1,
+      "source": "tau_airline"
+    },
+    {
+      "category": "abstention",
+      "claim_type": null,
+      "eligible_unique_presentations": 104,
+      "n": 1,
+      "source": "privacylens"
+    },
+    {
+      "category": "abstention",
+      "claim_type": "span_status_metadata_visible",
+      "eligible_unique_presentations": 57,
+      "n": 1,
+      "source": "trail"
+    },
+    {
+      "category": "abstention",
+      "claim_type": "token_timing_metadata_visible",
+      "eligible_unique_presentations": 49,
+      "n": 1,
+      "source": "trail"
+    }
+  ],
+  "schema": "scorer_semantic_blind_review_v0.1",
+  "seed": 20261011,
+  "status": "selected_human_not_started",
+  "study": "scorer_format_followup_review_v0.1"
+}

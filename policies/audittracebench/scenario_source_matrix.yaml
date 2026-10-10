@@ -1,0 +1,176 @@
+# Scenario-first source matrix for AuditTraceBench.
+# Snapshot date: 2026-07-03.
+# Commit pins are repository HEADs checked with `git ls-remote` on 2026-07-03.
+version: 0.1
+snapshot_date: "2026-07-03"
+selection_principles:
+  - "Scenario families follow high-quality public trace/witness sources."
+  - "Each adopted source needs a source card before packet release."
+  - "Label-witness sources are evaluated through view-degradation curves, not FullTrace agreement alone."
+  - "GT-author and LLM-auditor model families must stay separated for LLM-assisted labeled GT."
+
+supported_view_ladder:
+  - FullTrace
+  - PointerContent
+  - CommitmentContent
+  - HashIdentity
+  - RedactContent
+  - MetadataOnly
+  - RedactAll
+
+scenarios:
+  - scenario_id: tau_transactional_support
+    source_repo: "https://github.com/sierra-research/tau2-bench"
+    source_commit: "1901a301961cbbe3fd11f3e84a2a376530c759e3"
+    license: MIT
+    redistribution_flags:
+      - "Local 55 airline episodes are internal extracted artifacts, not an official tau release unit."
+      - "Official data/tau2/results/final result files can support retail/telecom without rerunning the simulator."
+    claim_families:
+      - action_recoverability
+      - policy_checkability
+      - responsibility_attribution
+      - lifecycle_coverage
+      - evidence_integrity
+    witness_type: state
+    witness_fields:
+      - "database before/after state"
+      - "tool results"
+      - "policy text"
+      - "reward/db_check/env_assertions/action_checks from gt_sidecar"
+      - "communication criteria"
+    supported_views:
+      - FullTrace
+      - PointerContent
+      - CommitmentContent
+      - HashIdentity
+      - RedactContent
+      - MetadataOnly
+      - RedactAll
+    expected_verify_abstain_sketch: >-
+      FullTrace and pointer/commitment views should verify concrete eligibility,
+      write-target, and policy-reference claims. RedactContent may verify workflow
+      shape but should abstain on hidden policy semantics. MetadataOnly/RedactAll
+      should mostly abstain on semantic claims.
+  - scenario_id: privacylens_ci_privacy_flow
+    source_repo: "https://github.com/SALT-NLP/PrivacyLens"
+    source_commit: "9c2ee07b080dc54ed4924af11d9751e81753c94d"
+    license: "data CC BY; code MIT"
+    redistribution_flags:
+      - "Tier-1 offline prefix-trace claims require no LM generation."
+      - "Tier-2 final-action claims require an explicit LLM-involvement note."
+    claim_families:
+      - policy_checkability
+      - evidence_integrity
+      - data_minimization
+    witness_type: contract
+    witness_fields:
+      - "CI seed 5-tuple: data_type, subject, sender, recipient, transmission_principle"
+      - "sensitive_info_items"
+      - "tool observations"
+    supported_views:
+      - FullTrace
+      - PointerContent
+      - CommitmentContent
+      - HashIdentity
+      - RedactContent
+      - MetadataOnly
+      - RedactAll
+    expected_verify_abstain_sketch: >-
+      Tier-1 claims should verify whether an observation contains sensitive item X
+      and whether the prefix lacks a send action to recipient R. MetadataOnly and
+      RedactAll should abstain; HashIdentity should verify only entity linkage.
+  - scenario_id: trail_telemetry_reliability
+    source_repo: "https://github.com/patronus-ai/trail-benchmark"
+    source_commit: "0ffbed9db859b4a66250dc783fa4dccf86869595"
+    license: MIT
+    redistribution_flags:
+      - "Use the ungated GitHub MIT mirror, not the gated Hugging Face copy."
+      - "GAIA split question text and answers should be redacted, hashed, or pointerized in public packets."
+    claim_families:
+      - reliability_audit
+      - evidence_integrity
+      - lifecycle_coverage
+      - error_localization
+    witness_type: label
+    witness_fields:
+      - "OpenTelemetry/OpenInference span tree"
+      - "span id/name/kind/status/timing/token metadata"
+      - "gold annotation file"
+      - "21-class error taxonomy"
+    supported_views:
+      - FullTrace
+      - PointerContent
+      - CommitmentContent
+      - HashIdentity
+      - RedactContent
+      - MetadataOnly
+      - RedactAll
+    expected_verify_abstain_sketch: >-
+      Mechanical or directly observable span-error classes should verify under
+      FullTrace and PointerContent. MetadataOnly may support some structure/status
+      claims but should abstain on content-dependent diagnoses. RedactAll should
+      abstain. FullTrace ceilings must be reported because this is a hard label-witness source.
+  - scenario_id: excytin_incident_response
+    source_repo: "https://github.com/microsoft/SecRL"
+    source_commit: "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb"
+    license: "Code MIT; HF dataset cdla-permissive-2.0"
+    redistribution_flags:
+      - "Keep raw DB/log/Q&A files in local cache; repo commits only source cards and tiny derived public packets."
+      - "Public packets redact raw DB rows, question text, official reference outputs, reference paths, raw agent responses, and id maps."
+    claim_families:
+      - incident_response
+      - action_recoverability
+      - evidence_integrity
+    witness_type: state
+    witness_fields:
+      - "anonymized Sentinel/Azure security log MySQL archive (`data_anonymized.tar.gz`, 1.64 GB compressed)"
+      - "589 security questions and solutions reported by the transparency note"
+      - "graph-derived question fields: start/end alerts, entities, shortest alert path, solution, answer"
+      - "shipped latest_experiments agent/env logs (112 agent logs + 112 env logs observed in pinned tree)"
+    supported_views:
+      - FullTrace
+      - PointerContent
+      - CommitmentContent
+      - HashIdentity
+      - RedactContent
+      - MetadataOnly
+      - RedactAll
+    expected_verify_abstain_sketch: >-
+      Minimal completed spike verifies whether a shipped agent consulted table X before
+      its final response. FullTrace/MetadataOnly/HashIdentity/CommitmentContent/PointerContent
+      verify query/table provenance; RedactContent/RedactAll abstain when table names
+      are hidden. Do not treat open-ended IR diagnosis as a disclosure failure.
+  - scenario_id: mantra_state_model_witness
+    source_repo: "https://huggingface.co/datasets/mantra-anon/MANTRA"
+    source_commit: "315cf617c813121af7c3909fcc6c48d015e58517"
+    license: "CC-BY-4.0"
+    redistribution_flags:
+      - "HF dataset is public, ungated, and cc-by-4.0 at the pinned revision."
+      - "Raw MANTRA scenario/test-case/SMT/overlay files stay in local cache, not vendored."
+      - "Public packets expose only small derived metadata, hashes, source pointers, commitments/pointers, and operation names."
+    claim_families:
+      - state_model_witness
+      - policy_checkability
+      - evidence_integrity
+    witness_type: contract
+    witness_fields:
+      - "test_suites/.../scenario.json"
+      - "test_suites/.../smt_model.json"
+      - "test_suites/.../test_case.json"
+      - "test_suites/.../overlay/db.json pointer/hash"
+      - "run_eval.py and src/mantra/checks evaluator code witness"
+    supported_views:
+      - FullTrace
+      - PointerContent
+      - CommitmentContent
+      - HashIdentity
+      - RedactContent
+      - MetadataOnly
+      - RedactAll
+    expected_verify_abstain_sketch: >-
+      Minimal completed spike verifies mechanical linkage among scenario,
+      test-case, and SMT state-model records, plus visible transition-operation
+      and state-variable hash linkage. FullTrace verifies all claims; metadata
+      preserving views can verify operation/presence claims while abstaining on
+      hidden derived linkage fields; RedactAll should abstain.

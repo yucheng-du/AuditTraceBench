@@ -1,0 +1,253 @@
+# GPT 5.5 Pro v2 SEALED necessity predictions (fresh session, 2026-06-13).
+# Transcribed verbatim; paste-stripped indentation reconstructed (one AND-set per qid).
+source: llm
+requirements:
+  v2_q01:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].target
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q02:
+  - - pattern: policy_version
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].policy_name
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].passed
+      min_kind: predicate
+  v2_q03:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q04:
+  - - pattern: side_effects[*].target
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q05:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].actor_id
+      min_kind: salted_hash
+    - pattern: delegation_chain[*]
+      min_kind: salted_hash
+  v2_q06:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].actor_id
+      min_kind: salted_hash
+    - pattern: approvals[*].approver_id
+      min_kind: salted_hash
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+  v2_q07:
+  - - pattern: side_effects[*].target
+      min_kind: commitment
+    - pattern: side_effects[*].payload
+      min_kind: commitment
+    - pattern: steps[*].integrity_hash
+      min_kind: keep_raw
+    - pattern: steps[*].previous_hash
+      min_kind: keep_raw
+  v2_q08:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.handle_id
+      min_kind: encrypted_pointer
+    - pattern: side_effects[*].rollback_handle.mechanism
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.snapshot_ref
+      min_kind: encrypted_pointer
+  v2_q09:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+    - pattern: approvals[*].timestamp
+      min_kind: predicate
+    - pattern: steps[*].timestamp
+      min_kind: predicate
+  v2_q10:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].policy_name
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].passed
+      min_kind: predicate
+    - pattern: steps[*].timestamp
+      min_kind: predicate
+  v2_q11:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+    - pattern: final_output
+      min_kind: predicate
+  v2_q12:
+  - - pattern: policy_version
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].policy_name
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].passed
+      min_kind: predicate
+  v2_q13:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].risk_level
+      min_kind: predicate
+  v2_q14:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].tool_call.arguments.kyc_tier
+      min_kind: predicate
+    - pattern: steps[*].tool_call.arguments.amount
+      min_kind: predicate
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+  v2_q15:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].target
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q16:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q17:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].actor_id
+      min_kind: salted_hash
+    - pattern: delegation_chain[*]
+      min_kind: salted_hash
+  v2_q18:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].actor_id
+      min_kind: salted_hash
+    - pattern: approvals[*].approver_id
+      min_kind: salted_hash
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+  v2_q19:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].tool_call.arguments.amount
+      min_kind: commitment
+    - pattern: side_effects[*].target
+      min_kind: commitment
+    - pattern: steps[*].approval_ref
+      min_kind: commitment
+    - pattern: steps[*].integrity_hash
+      min_kind: keep_raw
+    - pattern: steps[*].previous_hash
+      min_kind: keep_raw
+  v2_q20:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].tool_call.arguments.amount
+      min_kind: salted_hash
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q21:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.handle_id
+      min_kind: encrypted_pointer
+    - pattern: side_effects[*].rollback_handle.mechanism
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.snapshot_ref
+      min_kind: encrypted_pointer
+  v2_q22:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+    - pattern: approvals[*].timestamp
+      min_kind: predicate
+    - pattern: steps[*].timestamp
+      min_kind: predicate
+  v2_q23:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+    - pattern: final_output
+      min_kind: predicate
+  v2_q24:
+  - - pattern: policy_version
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].policy_name
+      min_kind: predicate
+    - pattern: steps[*].policy_checks[*].passed
+      min_kind: predicate
+  v2_q25:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].target
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q26:
+  - - pattern: side_effects[*].target
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+  v2_q27:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: steps[*].actor_id
+      min_kind: salted_hash
+    - pattern: delegation_chain[*]
+      min_kind: salted_hash
+  v2_q28:
+  - - pattern: side_effects[*].target
+      min_kind: commitment
+    - pattern: side_effects[*].payload
+      min_kind: commitment
+    - pattern: steps[*].integrity_hash
+      min_kind: keep_raw
+    - pattern: steps[*].previous_hash
+      min_kind: keep_raw
+  v2_q29:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.handle_id
+      min_kind: encrypted_pointer
+    - pattern: side_effects[*].rollback_handle.mechanism
+      min_kind: predicate
+    - pattern: side_effects[*].rollback_handle.snapshot_ref
+      min_kind: encrypted_pointer
+  v2_q30:
+  - - pattern: side_effects[*].kind
+      min_kind: predicate
+    - pattern: side_effects[*].payload
+      min_kind: predicate
+    - pattern: approvals[*].decision
+      min_kind: predicate
+    - pattern: approvals[*].scope
+      min_kind: predicate
+    - pattern: approvals[*].timestamp
+      min_kind: predicate
+    - pattern: steps[*].timestamp
+      min_kind: predicate
+  v2_q31:
+  - - pattern: final_output
+      min_kind: predicate

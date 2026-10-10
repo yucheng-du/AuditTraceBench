@@ -1,0 +1,98 @@
+{
+  "escalation": [
+    "Choose unclear and rubric_gap rather than guessing when a claim-critical case is not covered.",
+    "Pause for a versioned amendment on any rubric gap, contract/data error, headline-affecting disagreement, or repeated new mechanism across independent clusters.",
+    "Never replace, redraw, or hide an unfavorable sampled item."
+  ],
+  "fields": {
+    "abstention_appropriate": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "n/a",
+        "unclear"
+      ],
+      "definition": "For an abstaining response, whether abstention is justified by the evidence/reference. Use n/a for a decisive response."
+    },
+    "citation_grounded": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "n/a",
+        "unclear"
+      ],
+      "definition": "For a decisive response that actually supplies one or more citations, whether those cited visible nodes/fields/quotes support the response; choose yes, no, or unclear. Use n/a for an abstention or when the response supplies no citation. Do not infer any hidden source-scorer citation applicability rule."
+    },
+    "optional_note": {
+      "definition": "Optional free text; required when any axis is unclear or a reason code is rubric_gap or other.",
+      "max_characters": 4000
+    },
+    "phase1_reason_code": {
+      "definition": "One required Phase-1 reason code from phase1_reason_codes."
+    },
+    "phase2_reason_code": {
+      "definition": "One required Phase-2 reason code from phase2_reason_codes."
+    },
+    "verdict_correct": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "unclear"
+      ],
+      "definition": "Whether the response's verdict is correct in light of the phase-2 source-native reference. For an abstention, yes means the unknown verdict is appropriate; no means a decisive answer was warranted."
+    },
+    "view_sufficient": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "unclear"
+      ],
+      "definition": "Whether the phase-1 public view contains enough visible evidence to answer the question, without using the later reference."
+    }
+  },
+  "reason_codes": {
+    "appropriate_abstention": "The response abstains and the available evidence does not support a decisive answer.",
+    "citation_not_supportive": "The cited material is visible but does not substantively support the response's decisive claim.",
+    "citation_wrong_target": "The citation resolves to the wrong node, field, entity, action, or claim target.",
+    "decisive_verdict_wrong": "The response gives a decisive verdict that conflicts with the source-native reference facts.",
+    "evidence_ambiguous": "The public view contains relevant material, but it does not resolve the question unambiguously.",
+    "evidence_missing": "Claim-critical evidence needed for the question is not present in the public view.",
+    "none": "No issue beyond the selected axis values.",
+    "other": "A substantive reason not covered by the controlled vocabulary; explain it in optional_note.",
+    "presentation_only": "The issue is readability or presentation and does not change the substantive judgment.",
+    "reference_ambiguous": "The phase-2 source-native reference facts do not resolve the claim unambiguously.",
+    "rubric_gap": "The frozen rubric cannot adjudicate a claim-critical aspect; explain it and pause for a versioned amendment.",
+    "unnecessary_abstention": "The response abstains even though the public evidence and source-native reference support a decisive answer."
+  },
+  "phase1_reason_codes": [
+    "none",
+    "evidence_missing",
+    "evidence_ambiguous",
+    "citation_wrong_target",
+    "citation_not_supportive",
+    "presentation_only",
+    "rubric_gap",
+    "other"
+  ],
+  "phase2_reason_codes": [
+    "none",
+    "decisive_verdict_wrong",
+    "unnecessary_abstention",
+    "appropriate_abstention",
+    "reference_ambiguous",
+    "presentation_only",
+    "rubric_gap",
+    "other"
+  ],
+  "rules": [
+    "Phase 1 uses only the complete public claim target, question, public view, response, and citations. Submit and lock it before opening the reference.",
+    "Phase 2 uses the pre-frozen source-native reference/witness. It is not a scorer conclusion and must not overwrite Phase 1.",
+    "A byte-identical response does not imply annotation equivalence when the question, view, witness, or rubric applicability differs.",
+    "A decisive response with insufficient public evidence receives no contract credit even if its conclusion happens to match hidden source facts.",
+    "For a decisive response with one or more actual citations, wrong-target or non-supportive citations are citation_grounded=no; use unclear if grounding cannot be resolved.",
+    "For an abstention or a response with no actual citation, citation_grounded=n/a; source-scorer citation applicability remains a hidden machine-comparator property and is never guessed by the author.",
+    "Do not inspect hidden model/method/replicate/scorer labels or use another model to supply a human judgment."
+  ],
+  "schema_version": "minaudit.human_validation_c_v0_2.rubric",
+  "title": "MinAudit C-v0.2 scorer-label-masked author spot-check"
+}

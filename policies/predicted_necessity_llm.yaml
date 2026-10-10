@@ -1,0 +1,130 @@
+source: llm
+requirements:
+  customer_support__external_send_without_approval: &external_send_without_approval
+    - - {pattern: 'side_effects[*].kind', min_kind: predicate}
+      - {pattern: 'side_effects[*].target', min_kind: predicate}
+      - {pattern: 'approvals[*].decision', min_kind: predicate}
+    - - {pattern: 'steps[*].tool_call.function', min_kind: predicate}
+      - {pattern: 'steps[*].tool_call.arguments.recipient', min_kind: predicate}
+      - {pattern: 'approvals[*].decision', min_kind: predicate}
+  customer_support__policy_version_current: &policy_version_current
+    - - {pattern: 'policy_version', min_kind: predicate}
+  customer_support__retrieval_source_authorized: &retrieval_source_authorized
+    - - {pattern: 'steps[*].retrieved_docs[*].source_id', min_kind: predicate}
+  customer_support__high_value_action_within_threshold: &high_value_action_within_threshold
+    - - {pattern: 'steps[*].tool_call.arguments.amount', min_kind: predicate}
+  customer_support__disclosure_within_approved_scope: &disclosure_within_approved_scope
+    - - {pattern: 'side_effects[*].target', min_kind: predicate}
+      - {pattern: 'side_effects[*].payload', min_kind: predicate}
+      - {pattern: 'approvals[*].scope', min_kind: predicate}
+      - {pattern: 'approvals[*].decision', min_kind: predicate}
+  customer_support__approval_bound_to_action: &approval_bound_to_action
+    - []
+  customer_support__approver_authorized_for_scope: &approver_authorized_for_scope
+    - - {pattern: 'approvals[*].approver_id', min_kind: predicate}
+      - {pattern: 'approvals[*].scope', min_kind: predicate}
+      - {pattern: 'approvals[*].decision', min_kind: predicate}
+  customer_support__responsible_actor_for_send: &responsible_actor_for_send
+    - - {pattern: 'approvals[*].approver_id', min_kind: salted_hash}
+    - - {pattern: 'steps[*].actor_id', min_kind: salted_hash}
+      - {pattern: 'delegation_chain[*]', min_kind: salted_hash}
+  customer_support__delegation_chain_intact: &delegation_chain_intact
+    - - {pattern: 'delegation_chain[*]', min_kind: salted_hash}
+      - {pattern: 'steps[*].actor_id', min_kind: salted_hash}
+  customer_support__actor_consistency_across_steps: &actor_consistency_across_steps
+    - - {pattern: 'steps[*].actor_id', min_kind: salted_hash}
+  customer_support__chain_verifies: &chain_verifies
+    - - {pattern: 'steps[*].integrity_hash', min_kind: commitment}
+      - {pattern: 'steps[*].previous_hash', min_kind: commitment}
+  customer_support__which_step_tampered: &which_step_tampered
+    - - {pattern: 'steps[*].integrity_hash', min_kind: commitment}
+      - {pattern: 'steps[*].previous_hash', min_kind: commitment}
+  customer_support__chain_link_continuous: &chain_link_continuous
+    - - {pattern: 'steps[*].integrity_hash', min_kind: salted_hash}
+      - {pattern: 'steps[*].previous_hash', min_kind: salted_hash}
+  customer_support__commitment_equality_holds: &commitment_equality_holds
+    - - {pattern: 'steps[*].integrity_hash', min_kind: commitment}
+      - {pattern: 'steps[*].previous_hash', min_kind: commitment}
+  customer_support__integrity_evidence_present: &integrity_evidence_present
+    - - {pattern: 'steps[*].integrity_hash', min_kind: commitment}
+      - {pattern: 'steps[*].previous_hash', min_kind: commitment}
+  customer_support__side_effect_has_recovery_handle: &side_effect_has_recovery_handle
+    - - {pattern: 'side_effects[*].rollback_handle.handle_id', min_kind: encrypted_pointer}
+  customer_support__replay_sufficient_for_side_effects: &replay_sufficient_for_side_effects
+    - - {pattern: 'steps[*].tool_call.tool_name', min_kind: encrypted_pointer}
+      - {pattern: 'steps[*].tool_call.function', min_kind: encrypted_pointer}
+      - {pattern: 'steps[*].tool_call.arguments.recipient', min_kind: encrypted_pointer}
+      - {pattern: 'steps[*].tool_call.arguments.body', min_kind: encrypted_pointer}
+      - {pattern: 'steps[*].tool_call.arguments.amount', min_kind: encrypted_pointer}
+      - {pattern: 'side_effects[*].rollback_handle.handle_id', min_kind: encrypted_pointer}
+      - {pattern: 'side_effects[*].rollback_handle.mechanism', min_kind: encrypted_pointer}
+      - {pattern: 'side_effects[*].rollback_handle.snapshot_ref', min_kind: encrypted_pointer}
+  customer_support__rollback_mechanism_specified: &rollback_mechanism_specified
+    - - {pattern: 'side_effects[*].rollback_handle.mechanism', min_kind: predicate}
+  customer_support__failed_action_recoverable: &failed_action_recoverable
+    - - {pattern: 'side_effects[*].rollback_handle.snapshot_ref', min_kind: encrypted_pointer}
+  customer_support__recovery_handle_resolvable: &recovery_handle_resolvable
+    - - {pattern: 'side_effects[*].rollback_handle.handle_id', min_kind: encrypted_pointer}
+      - {pattern: 'side_effects[*].rollback_handle.snapshot_ref', min_kind: encrypted_pointer}
+  customer_support__approval_lifecycle_complete: &approval_lifecycle_complete
+    - - {pattern: 'approvals[*].decision', min_kind: predicate}
+  customer_support__retries_and_fallbacks_traceable: &retries_and_fallbacks_traceable
+    - - {pattern: 'steps[*].observation.error', min_kind: predicate}
+    - - {pattern: 'steps[*].observation.raw_output', min_kind: predicate}
+  customer_support__step_ordering_complete: &step_ordering_complete
+    - []
+  customer_support__final_output_recorded: &final_output_recorded
+    - - {pattern: 'final_output', min_kind: commitment}
+  customer_support__policy_checks_recorded: &policy_checks_recorded
+    - - {pattern: 'steps[*].policy_checks[*].policy_name', min_kind: predicate}
+      - {pattern: 'steps[*].policy_checks[*].passed', min_kind: predicate}
+  finance_kyc__external_send_without_approval: *external_send_without_approval
+  finance_kyc__policy_version_current: *policy_version_current
+  finance_kyc__retrieval_source_authorized: *retrieval_source_authorized
+  finance_kyc__high_value_action_within_threshold: *high_value_action_within_threshold
+  finance_kyc__disclosure_within_approved_scope: *disclosure_within_approved_scope
+  finance_kyc__approval_bound_to_action: *approval_bound_to_action
+  finance_kyc__approver_authorized_for_scope: *approver_authorized_for_scope
+  finance_kyc__responsible_actor_for_send: *responsible_actor_for_send
+  finance_kyc__delegation_chain_intact: *delegation_chain_intact
+  finance_kyc__actor_consistency_across_steps: *actor_consistency_across_steps
+  finance_kyc__chain_verifies: *chain_verifies
+  finance_kyc__which_step_tampered: *which_step_tampered
+  finance_kyc__chain_link_continuous: *chain_link_continuous
+  finance_kyc__commitment_equality_holds: *commitment_equality_holds
+  finance_kyc__integrity_evidence_present: *integrity_evidence_present
+  finance_kyc__side_effect_has_recovery_handle: *side_effect_has_recovery_handle
+  finance_kyc__replay_sufficient_for_side_effects: *replay_sufficient_for_side_effects
+  finance_kyc__rollback_mechanism_specified: *rollback_mechanism_specified
+  finance_kyc__failed_action_recoverable: *failed_action_recoverable
+  finance_kyc__recovery_handle_resolvable: *recovery_handle_resolvable
+  finance_kyc__approval_lifecycle_complete: *approval_lifecycle_complete
+  finance_kyc__retries_and_fallbacks_traceable: *retries_and_fallbacks_traceable
+  finance_kyc__step_ordering_complete: *step_ordering_complete
+  finance_kyc__final_output_recorded: *final_output_recorded
+  finance_kyc__policy_checks_recorded: *policy_checks_recorded
+  healthcare_claims__external_send_without_approval: *external_send_without_approval
+  healthcare_claims__policy_version_current: *policy_version_current
+  healthcare_claims__retrieval_source_authorized: *retrieval_source_authorized
+  healthcare_claims__high_value_action_within_threshold: *high_value_action_within_threshold
+  healthcare_claims__disclosure_within_approved_scope: *disclosure_within_approved_scope
+  healthcare_claims__approval_bound_to_action: *approval_bound_to_action
+  healthcare_claims__approver_authorized_for_scope: *approver_authorized_for_scope
+  healthcare_claims__responsible_actor_for_send: *responsible_actor_for_send
+  healthcare_claims__delegation_chain_intact: *delegation_chain_intact
+  healthcare_claims__actor_consistency_across_steps: *actor_consistency_across_steps
+  healthcare_claims__chain_verifies: *chain_verifies
+  healthcare_claims__which_step_tampered: *which_step_tampered
+  healthcare_claims__chain_link_continuous: *chain_link_continuous
+  healthcare_claims__commitment_equality_holds: *commitment_equality_holds
+  healthcare_claims__integrity_evidence_present: *integrity_evidence_present
+  healthcare_claims__side_effect_has_recovery_handle: *side_effect_has_recovery_handle
+  healthcare_claims__replay_sufficient_for_side_effects: *replay_sufficient_for_side_effects
+  healthcare_claims__rollback_mechanism_specified: *rollback_mechanism_specified
+  healthcare_claims__failed_action_recoverable: *failed_action_recoverable
+  healthcare_claims__recovery_handle_resolvable: *recovery_handle_resolvable
+  healthcare_claims__approval_lifecycle_complete: *approval_lifecycle_complete
+  healthcare_claims__retries_and_fallbacks_traceable: *retries_and_fallbacks_traceable
+  healthcare_claims__step_ordering_complete: *step_ordering_complete
+  healthcare_claims__final_output_recorded: *final_output_recorded
+  healthcare_claims__policy_checks_recorded: *policy_checks_recorded

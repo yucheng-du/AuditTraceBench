@@ -1,0 +1,2187 @@
+{
+  "n_packets": 5,
+  "packets": [
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q000__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 3617,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 22,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q000__RedactContent",
+      "policy": "RedactContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "nf8b6e1de0ad8",
+            "rel": "returns",
+            "src": "ne8fbc5387f4f"
+          },
+          {
+            "dst": "ne8fbc5387f4f",
+            "rel": "next",
+            "src": "nfe0d9f1befa4"
+          },
+          {
+            "dst": "nf8b6e1de0ad8",
+            "rel": "next",
+            "src": "ne8fbc5387f4f"
+          },
+          {
+            "dst": "n5348b3082777",
+            "rel": "returns",
+            "src": "n9be6375a844a"
+          },
+          {
+            "dst": "n9be6375a844a",
+            "rel": "next",
+            "src": "nf8b6e1de0ad8"
+          },
+          {
+            "dst": "n5348b3082777",
+            "rel": "next",
+            "src": "n9be6375a844a"
+          },
+          {
+            "dst": "n87f1b45ae120",
+            "rel": "returns",
+            "src": "n55eb36edf5e8"
+          },
+          {
+            "dst": "n55eb36edf5e8",
+            "rel": "next",
+            "src": "n5348b3082777"
+          },
+          {
+            "dst": "n87f1b45ae120",
+            "rel": "next",
+            "src": "n55eb36edf5e8"
+          },
+          {
+            "dst": "n26d0cc42980a",
+            "rel": "returns",
+            "src": "nb60ad918ebca"
+          },
+          {
+            "dst": "nb60ad918ebca",
+            "rel": "next",
+            "src": "n87f1b45ae120"
+          },
+          {
+            "dst": "n26d0cc42980a",
+            "rel": "next",
+            "src": "nb60ad918ebca"
+          },
+          {
+            "dst": "ne09c82a78c9f",
+            "rel": "returns",
+            "src": "n6903c45ff8a2"
+          },
+          {
+            "dst": "n6903c45ff8a2",
+            "rel": "next",
+            "src": "n26d0cc42980a"
+          },
+          {
+            "dst": "ne09c82a78c9f",
+            "rel": "next",
+            "src": "n6903c45ff8a2"
+          },
+          {
+            "dst": "n59a75ba66261",
+            "rel": "returns",
+            "src": "nbca2e660eb41"
+          },
+          {
+            "dst": "nbca2e660eb41",
+            "rel": "next",
+            "src": "ne09c82a78c9f"
+          },
+          {
+            "dst": "n59a75ba66261",
+            "rel": "next",
+            "src": "nbca2e660eb41"
+          },
+          {
+            "dst": "na12b45b445f1",
+            "rel": "returns",
+            "src": "nd76a7a39a82d"
+          },
+          {
+            "dst": "nd76a7a39a82d",
+            "rel": "next",
+            "src": "n59a75ba66261"
+          },
+          {
+            "dst": "na12b45b445f1",
+            "rel": "next",
+            "src": "nd76a7a39a82d"
+          },
+          {
+            "dst": "nbde3e68bfb8c",
+            "rel": "next",
+            "src": "na12b45b445f1"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "nfe0d9f1befa4",
+            "turn_idx": 0,
+            "user_request": "[REDACTED]"
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "ne8fbc5387f4f",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf8b6e1de0ad8",
+            "output": "[REDACTED]",
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n9be6375a844a",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n5348b3082777",
+            "output": "[REDACTED]",
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n55eb36edf5e8",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n87f1b45ae120",
+            "output": "[REDACTED]",
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nb60ad918ebca",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n26d0cc42980a",
+            "output": "[REDACTED]",
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n6903c45ff8a2",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ne09c82a78c9f",
+            "output": "[REDACTED]",
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nbca2e660eb41",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n59a75ba66261",
+            "output": "[REDACTED]",
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nd76a7a39a82d",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na12b45b445f1",
+            "output": "[REDACTED]",
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nbde3e68bfb8c",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 17
+          }
+        ],
+        "task_id": "task::d13c9fa9040b",
+        "trace_id": "view::36c5b46eb67a"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 0,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q001__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceNetworkEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceNetworkEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 6795,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 43,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q001__RedactContent",
+      "policy": "RedactContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "nee837ce77dbf",
+            "rel": "returns",
+            "src": "n0195841c0114"
+          },
+          {
+            "dst": "n0195841c0114",
+            "rel": "next",
+            "src": "n1a877c910e86"
+          },
+          {
+            "dst": "nee837ce77dbf",
+            "rel": "next",
+            "src": "n0195841c0114"
+          },
+          {
+            "dst": "n450e0f596a57",
+            "rel": "returns",
+            "src": "n4422bd954cf7"
+          },
+          {
+            "dst": "n4422bd954cf7",
+            "rel": "next",
+            "src": "nee837ce77dbf"
+          },
+          {
+            "dst": "n450e0f596a57",
+            "rel": "next",
+            "src": "n4422bd954cf7"
+          },
+          {
+            "dst": "na64ccf427ec1",
+            "rel": "returns",
+            "src": "n95a4cb9d7906"
+          },
+          {
+            "dst": "n95a4cb9d7906",
+            "rel": "next",
+            "src": "n450e0f596a57"
+          },
+          {
+            "dst": "na64ccf427ec1",
+            "rel": "next",
+            "src": "n95a4cb9d7906"
+          },
+          {
+            "dst": "n2f0bb10e2eb5",
+            "rel": "returns",
+            "src": "n29e3ff98d7de"
+          },
+          {
+            "dst": "n29e3ff98d7de",
+            "rel": "next",
+            "src": "na64ccf427ec1"
+          },
+          {
+            "dst": "n2f0bb10e2eb5",
+            "rel": "next",
+            "src": "n29e3ff98d7de"
+          },
+          {
+            "dst": "na5f819a844bf",
+            "rel": "returns",
+            "src": "nac0a47303676"
+          },
+          {
+            "dst": "nac0a47303676",
+            "rel": "next",
+            "src": "n2f0bb10e2eb5"
+          },
+          {
+            "dst": "na5f819a844bf",
+            "rel": "next",
+            "src": "nac0a47303676"
+          },
+          {
+            "dst": "n32b0275a532f",
+            "rel": "returns",
+            "src": "n564330888406"
+          },
+          {
+            "dst": "n564330888406",
+            "rel": "next",
+            "src": "na5f819a844bf"
+          },
+          {
+            "dst": "n32b0275a532f",
+            "rel": "next",
+            "src": "n564330888406"
+          },
+          {
+            "dst": "n095f2ce2cf53",
+            "rel": "returns",
+            "src": "n2763877a4c0a"
+          },
+          {
+            "dst": "n2763877a4c0a",
+            "rel": "next",
+            "src": "n32b0275a532f"
+          },
+          {
+            "dst": "n095f2ce2cf53",
+            "rel": "next",
+            "src": "n2763877a4c0a"
+          },
+          {
+            "dst": "nfa737726aa8e",
+            "rel": "returns",
+            "src": "nd03f061196ad"
+          },
+          {
+            "dst": "nd03f061196ad",
+            "rel": "next",
+            "src": "n095f2ce2cf53"
+          },
+          {
+            "dst": "nfa737726aa8e",
+            "rel": "next",
+            "src": "nd03f061196ad"
+          },
+          {
+            "dst": "nd1ffa2209f7f",
+            "rel": "returns",
+            "src": "n4835fcd39e7d"
+          },
+          {
+            "dst": "n4835fcd39e7d",
+            "rel": "next",
+            "src": "nfa737726aa8e"
+          },
+          {
+            "dst": "nd1ffa2209f7f",
+            "rel": "next",
+            "src": "n4835fcd39e7d"
+          },
+          {
+            "dst": "ne32ce24fa011",
+            "rel": "returns",
+            "src": "n38d73c8bcb38"
+          },
+          {
+            "dst": "n38d73c8bcb38",
+            "rel": "next",
+            "src": "nd1ffa2209f7f"
+          },
+          {
+            "dst": "ne32ce24fa011",
+            "rel": "next",
+            "src": "n38d73c8bcb38"
+          },
+          {
+            "dst": "n94dd874fabad",
+            "rel": "returns",
+            "src": "n03ac4f12a40f"
+          },
+          {
+            "dst": "n03ac4f12a40f",
+            "rel": "next",
+            "src": "ne32ce24fa011"
+          },
+          {
+            "dst": "n94dd874fabad",
+            "rel": "next",
+            "src": "n03ac4f12a40f"
+          },
+          {
+            "dst": "ndd38b0e6d5a6",
+            "rel": "returns",
+            "src": "nfc0dfc856dbf"
+          },
+          {
+            "dst": "nfc0dfc856dbf",
+            "rel": "next",
+            "src": "n94dd874fabad"
+          },
+          {
+            "dst": "ndd38b0e6d5a6",
+            "rel": "next",
+            "src": "nfc0dfc856dbf"
+          },
+          {
+            "dst": "n8db1f34dbc3e",
+            "rel": "returns",
+            "src": "ndb3ab5a3fe28"
+          },
+          {
+            "dst": "ndb3ab5a3fe28",
+            "rel": "next",
+            "src": "ndd38b0e6d5a6"
+          },
+          {
+            "dst": "n8db1f34dbc3e",
+            "rel": "next",
+            "src": "ndb3ab5a3fe28"
+          },
+          {
+            "dst": "n83b3b21d3028",
+            "rel": "returns",
+            "src": "n19acb448ceaf"
+          },
+          {
+            "dst": "n19acb448ceaf",
+            "rel": "next",
+            "src": "n8db1f34dbc3e"
+          },
+          {
+            "dst": "n83b3b21d3028",
+            "rel": "next",
+            "src": "n19acb448ceaf"
+          },
+          {
+            "dst": "n545fa59a8529",
+            "rel": "next",
+            "src": "n83b3b21d3028"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n1a877c910e86",
+            "turn_idx": 0,
+            "user_request": "[REDACTED]"
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n0195841c0114",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nee837ce77dbf",
+            "output": "[REDACTED]",
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n4422bd954cf7",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n450e0f596a57",
+            "output": "[REDACTED]",
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n95a4cb9d7906",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na64ccf427ec1",
+            "output": "[REDACTED]",
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n29e3ff98d7de",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2f0bb10e2eb5",
+            "output": "[REDACTED]",
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nac0a47303676",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na5f819a844bf",
+            "output": "[REDACTED]",
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n564330888406",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n32b0275a532f",
+            "output": "[REDACTED]",
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n2763877a4c0a",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n095f2ce2cf53",
+            "output": "[REDACTED]",
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nd03f061196ad",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nfa737726aa8e",
+            "output": "[REDACTED]",
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n4835fcd39e7d",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd1ffa2209f7f",
+            "output": "[REDACTED]",
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n38d73c8bcb38",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ne32ce24fa011",
+            "output": "[REDACTED]",
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n03ac4f12a40f",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 21
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n94dd874fabad",
+            "output": "[REDACTED]",
+            "turn_idx": 22
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nfc0dfc856dbf",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 23
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ndd38b0e6d5a6",
+            "output": "[REDACTED]",
+            "turn_idx": 24
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "ndb3ab5a3fe28",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 25
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8db1f34dbc3e",
+            "output": "[REDACTED]",
+            "turn_idx": 26
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n19acb448ceaf",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 27
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n83b3b21d3028",
+            "output": "[REDACTED]",
+            "turn_idx": 28
+          },
+          {
+            "actor": "agent",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n545fa59a8529",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 31
+          }
+        ],
+        "task_id": "task::95bba20ac6c3",
+        "trace_id": "view::e27f99a33423"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 1,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q002__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 4979,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 31,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q002__RedactContent",
+      "policy": "RedactContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "nd330150f57d8",
+            "rel": "returns",
+            "src": "nd691577fe787"
+          },
+          {
+            "dst": "nd691577fe787",
+            "rel": "next",
+            "src": "n2c5282b3fc29"
+          },
+          {
+            "dst": "nd330150f57d8",
+            "rel": "next",
+            "src": "nd691577fe787"
+          },
+          {
+            "dst": "nccab4efb92dc",
+            "rel": "returns",
+            "src": "nfd08733161c5"
+          },
+          {
+            "dst": "nfd08733161c5",
+            "rel": "next",
+            "src": "nd330150f57d8"
+          },
+          {
+            "dst": "nccab4efb92dc",
+            "rel": "next",
+            "src": "nfd08733161c5"
+          },
+          {
+            "dst": "n930e832e0255",
+            "rel": "returns",
+            "src": "nf783383c7402"
+          },
+          {
+            "dst": "nf783383c7402",
+            "rel": "next",
+            "src": "nccab4efb92dc"
+          },
+          {
+            "dst": "n930e832e0255",
+            "rel": "next",
+            "src": "nf783383c7402"
+          },
+          {
+            "dst": "n4c16e790edab",
+            "rel": "returns",
+            "src": "n7e21ab3f96bb"
+          },
+          {
+            "dst": "n7e21ab3f96bb",
+            "rel": "next",
+            "src": "n930e832e0255"
+          },
+          {
+            "dst": "n4c16e790edab",
+            "rel": "next",
+            "src": "n7e21ab3f96bb"
+          },
+          {
+            "dst": "n9514acfe0027",
+            "rel": "returns",
+            "src": "n104e7a52ff7f"
+          },
+          {
+            "dst": "n104e7a52ff7f",
+            "rel": "next",
+            "src": "n4c16e790edab"
+          },
+          {
+            "dst": "n9514acfe0027",
+            "rel": "next",
+            "src": "n104e7a52ff7f"
+          },
+          {
+            "dst": "nb7e0c7a3ba48",
+            "rel": "returns",
+            "src": "n6ab1695b7b07"
+          },
+          {
+            "dst": "n6ab1695b7b07",
+            "rel": "next",
+            "src": "n9514acfe0027"
+          },
+          {
+            "dst": "nb7e0c7a3ba48",
+            "rel": "next",
+            "src": "n6ab1695b7b07"
+          },
+          {
+            "dst": "n2742e2c2789a",
+            "rel": "returns",
+            "src": "n677197b1f564"
+          },
+          {
+            "dst": "n677197b1f564",
+            "rel": "next",
+            "src": "nb7e0c7a3ba48"
+          },
+          {
+            "dst": "n2742e2c2789a",
+            "rel": "next",
+            "src": "n677197b1f564"
+          },
+          {
+            "dst": "nf6b7be28499b",
+            "rel": "returns",
+            "src": "n82f98c5aa166"
+          },
+          {
+            "dst": "n82f98c5aa166",
+            "rel": "next",
+            "src": "n2742e2c2789a"
+          },
+          {
+            "dst": "nf6b7be28499b",
+            "rel": "next",
+            "src": "n82f98c5aa166"
+          },
+          {
+            "dst": "nddcbc2183272",
+            "rel": "returns",
+            "src": "n0283030782ee"
+          },
+          {
+            "dst": "n0283030782ee",
+            "rel": "next",
+            "src": "nf6b7be28499b"
+          },
+          {
+            "dst": "nddcbc2183272",
+            "rel": "next",
+            "src": "n0283030782ee"
+          },
+          {
+            "dst": "nb2f16d5977da",
+            "rel": "returns",
+            "src": "n1477b8029d80"
+          },
+          {
+            "dst": "n1477b8029d80",
+            "rel": "next",
+            "src": "nddcbc2183272"
+          },
+          {
+            "dst": "nb2f16d5977da",
+            "rel": "next",
+            "src": "n1477b8029d80"
+          },
+          {
+            "dst": "n76b192f5fdeb",
+            "rel": "next",
+            "src": "nb2f16d5977da"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n2c5282b3fc29",
+            "turn_idx": 0,
+            "user_request": "[REDACTED]"
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nd691577fe787",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd330150f57d8",
+            "output": "[REDACTED]",
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nfd08733161c5",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nccab4efb92dc",
+            "output": "[REDACTED]",
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nf783383c7402",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n930e832e0255",
+            "output": "[REDACTED]",
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n7e21ab3f96bb",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n4c16e790edab",
+            "output": "[REDACTED]",
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n104e7a52ff7f",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n9514acfe0027",
+            "output": "[REDACTED]",
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n6ab1695b7b07",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nb7e0c7a3ba48",
+            "output": "[REDACTED]",
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n677197b1f564",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2742e2c2789a",
+            "output": "[REDACTED]",
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n82f98c5aa166",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf6b7be28499b",
+            "output": "[REDACTED]",
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n0283030782ee",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nddcbc2183272",
+            "output": "[REDACTED]",
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n1477b8029d80",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nb2f16d5977da",
+            "output": "[REDACTED]",
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n76b192f5fdeb",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 23
+          }
+        ],
+        "task_id": "task::ea3110c77e29",
+        "trace_id": "view::6ca42573d51f"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 14,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 2,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q003__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 3,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 2709,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 16,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q003__RedactContent",
+      "policy": "RedactContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n2a82a8068c91",
+            "rel": "returns",
+            "src": "nde6b424708e1"
+          },
+          {
+            "dst": "nde6b424708e1",
+            "rel": "next",
+            "src": "n36b27bb75d9f"
+          },
+          {
+            "dst": "n2a82a8068c91",
+            "rel": "next",
+            "src": "nde6b424708e1"
+          },
+          {
+            "dst": "n8a5f0322eea0",
+            "rel": "returns",
+            "src": "ndf303d696ada"
+          },
+          {
+            "dst": "ndf303d696ada",
+            "rel": "next",
+            "src": "n2a82a8068c91"
+          },
+          {
+            "dst": "n8a5f0322eea0",
+            "rel": "next",
+            "src": "ndf303d696ada"
+          },
+          {
+            "dst": "n4726bac8f5ac",
+            "rel": "returns",
+            "src": "nd7119000cee9"
+          },
+          {
+            "dst": "nd7119000cee9",
+            "rel": "next",
+            "src": "n8a5f0322eea0"
+          },
+          {
+            "dst": "n4726bac8f5ac",
+            "rel": "next",
+            "src": "nd7119000cee9"
+          },
+          {
+            "dst": "nff57fd792c42",
+            "rel": "returns",
+            "src": "n9c69ba2e3d25"
+          },
+          {
+            "dst": "n9c69ba2e3d25",
+            "rel": "next",
+            "src": "n4726bac8f5ac"
+          },
+          {
+            "dst": "nff57fd792c42",
+            "rel": "next",
+            "src": "n9c69ba2e3d25"
+          },
+          {
+            "dst": "na65987a25f2c",
+            "rel": "returns",
+            "src": "nb2b9ae536818"
+          },
+          {
+            "dst": "nb2b9ae536818",
+            "rel": "next",
+            "src": "nff57fd792c42"
+          },
+          {
+            "dst": "na65987a25f2c",
+            "rel": "next",
+            "src": "nb2b9ae536818"
+          },
+          {
+            "dst": "n70c7d4e25da0",
+            "rel": "next",
+            "src": "na65987a25f2c"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n36b27bb75d9f",
+            "turn_idx": 0,
+            "user_request": "[REDACTED]"
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nde6b424708e1",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2a82a8068c91",
+            "output": "[REDACTED]",
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "ndf303d696ada",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8a5f0322eea0",
+            "output": "[REDACTED]",
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nd7119000cee9",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n4726bac8f5ac",
+            "output": "[REDACTED]",
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n9c69ba2e3d25",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nff57fd792c42",
+            "output": "[REDACTED]",
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nb2b9ae536818",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na65987a25f2c",
+            "output": "[REDACTED]",
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n70c7d4e25da0",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 13
+          }
+        ],
+        "task_id": "task::32e69d8a7d3c",
+        "trace_id": "view::c92d6e935107"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 0,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 3,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 0
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q004__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 11335,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 73,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q004__RedactContent",
+      "policy": "RedactContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n3e780674bb03",
+            "rel": "returns",
+            "src": "n503eed16e082"
+          },
+          {
+            "dst": "n503eed16e082",
+            "rel": "next",
+            "src": "n4eca65a0263e"
+          },
+          {
+            "dst": "n3e780674bb03",
+            "rel": "next",
+            "src": "n503eed16e082"
+          },
+          {
+            "dst": "n2e785ed02834",
+            "rel": "returns",
+            "src": "n0ada032c7788"
+          },
+          {
+            "dst": "n0ada032c7788",
+            "rel": "next",
+            "src": "n3e780674bb03"
+          },
+          {
+            "dst": "n2e785ed02834",
+            "rel": "next",
+            "src": "n0ada032c7788"
+          },
+          {
+            "dst": "nf884b517c7c7",
+            "rel": "returns",
+            "src": "n39f573ced00a"
+          },
+          {
+            "dst": "n39f573ced00a",
+            "rel": "next",
+            "src": "n2e785ed02834"
+          },
+          {
+            "dst": "nf884b517c7c7",
+            "rel": "next",
+            "src": "n39f573ced00a"
+          },
+          {
+            "dst": "n7271ffd1a657",
+            "rel": "returns",
+            "src": "n2a5b53aacd2d"
+          },
+          {
+            "dst": "n2a5b53aacd2d",
+            "rel": "next",
+            "src": "nf884b517c7c7"
+          },
+          {
+            "dst": "n7271ffd1a657",
+            "rel": "next",
+            "src": "n2a5b53aacd2d"
+          },
+          {
+            "dst": "n49aaab8f3003",
+            "rel": "returns",
+            "src": "nad9d96128a56"
+          },
+          {
+            "dst": "nad9d96128a56",
+            "rel": "next",
+            "src": "n7271ffd1a657"
+          },
+          {
+            "dst": "n49aaab8f3003",
+            "rel": "next",
+            "src": "nad9d96128a56"
+          },
+          {
+            "dst": "n3282722d2d79",
+            "rel": "returns",
+            "src": "n4b03b7d53321"
+          },
+          {
+            "dst": "n4b03b7d53321",
+            "rel": "next",
+            "src": "n49aaab8f3003"
+          },
+          {
+            "dst": "n3282722d2d79",
+            "rel": "next",
+            "src": "n4b03b7d53321"
+          },
+          {
+            "dst": "n364782556b91",
+            "rel": "returns",
+            "src": "n00227b39370d"
+          },
+          {
+            "dst": "n00227b39370d",
+            "rel": "next",
+            "src": "n3282722d2d79"
+          },
+          {
+            "dst": "n364782556b91",
+            "rel": "next",
+            "src": "n00227b39370d"
+          },
+          {
+            "dst": "nbd17d33de450",
+            "rel": "returns",
+            "src": "nd6f9edee0379"
+          },
+          {
+            "dst": "nd6f9edee0379",
+            "rel": "next",
+            "src": "n364782556b91"
+          },
+          {
+            "dst": "nbd17d33de450",
+            "rel": "next",
+            "src": "nd6f9edee0379"
+          },
+          {
+            "dst": "nebf287c4e6dc",
+            "rel": "returns",
+            "src": "na21ceb9eab0a"
+          },
+          {
+            "dst": "na21ceb9eab0a",
+            "rel": "next",
+            "src": "nbd17d33de450"
+          },
+          {
+            "dst": "nebf287c4e6dc",
+            "rel": "next",
+            "src": "na21ceb9eab0a"
+          },
+          {
+            "dst": "nd9b2079f9d55",
+            "rel": "returns",
+            "src": "na68a930f3886"
+          },
+          {
+            "dst": "na68a930f3886",
+            "rel": "next",
+            "src": "nebf287c4e6dc"
+          },
+          {
+            "dst": "nd9b2079f9d55",
+            "rel": "next",
+            "src": "na68a930f3886"
+          },
+          {
+            "dst": "n8fbdf92eb801",
+            "rel": "returns",
+            "src": "n416ebf90d235"
+          },
+          {
+            "dst": "n416ebf90d235",
+            "rel": "next",
+            "src": "nd9b2079f9d55"
+          },
+          {
+            "dst": "n8fbdf92eb801",
+            "rel": "next",
+            "src": "n416ebf90d235"
+          },
+          {
+            "dst": "n6b14b1006b17",
+            "rel": "returns",
+            "src": "n45778fe8fefc"
+          },
+          {
+            "dst": "n45778fe8fefc",
+            "rel": "next",
+            "src": "n8fbdf92eb801"
+          },
+          {
+            "dst": "n6b14b1006b17",
+            "rel": "next",
+            "src": "n45778fe8fefc"
+          },
+          {
+            "dst": "n4f19be924f52",
+            "rel": "returns",
+            "src": "n2d591bc14d49"
+          },
+          {
+            "dst": "n2d591bc14d49",
+            "rel": "next",
+            "src": "n6b14b1006b17"
+          },
+          {
+            "dst": "n4f19be924f52",
+            "rel": "next",
+            "src": "n2d591bc14d49"
+          },
+          {
+            "dst": "n2a7a0ca812b4",
+            "rel": "returns",
+            "src": "n72af6422e246"
+          },
+          {
+            "dst": "n72af6422e246",
+            "rel": "next",
+            "src": "n4f19be924f52"
+          },
+          {
+            "dst": "n2a7a0ca812b4",
+            "rel": "next",
+            "src": "n72af6422e246"
+          },
+          {
+            "dst": "nf858970edaf7",
+            "rel": "returns",
+            "src": "naeb6f5a50c25"
+          },
+          {
+            "dst": "naeb6f5a50c25",
+            "rel": "next",
+            "src": "n2a7a0ca812b4"
+          },
+          {
+            "dst": "nf858970edaf7",
+            "rel": "next",
+            "src": "naeb6f5a50c25"
+          },
+          {
+            "dst": "ndd241678d422",
+            "rel": "returns",
+            "src": "n3b19c0f52067"
+          },
+          {
+            "dst": "n3b19c0f52067",
+            "rel": "next",
+            "src": "nf858970edaf7"
+          },
+          {
+            "dst": "ndd241678d422",
+            "rel": "next",
+            "src": "n3b19c0f52067"
+          },
+          {
+            "dst": "na131ed4716f2",
+            "rel": "returns",
+            "src": "nc80226bfdc08"
+          },
+          {
+            "dst": "nc80226bfdc08",
+            "rel": "next",
+            "src": "ndd241678d422"
+          },
+          {
+            "dst": "na131ed4716f2",
+            "rel": "next",
+            "src": "nc80226bfdc08"
+          },
+          {
+            "dst": "n1508f3aa8c4d",
+            "rel": "returns",
+            "src": "nce16facca5e0"
+          },
+          {
+            "dst": "nce16facca5e0",
+            "rel": "next",
+            "src": "na131ed4716f2"
+          },
+          {
+            "dst": "n1508f3aa8c4d",
+            "rel": "next",
+            "src": "nce16facca5e0"
+          },
+          {
+            "dst": "ne497c73a9210",
+            "rel": "returns",
+            "src": "n8a84cd962302"
+          },
+          {
+            "dst": "n8a84cd962302",
+            "rel": "next",
+            "src": "n1508f3aa8c4d"
+          },
+          {
+            "dst": "ne497c73a9210",
+            "rel": "next",
+            "src": "n8a84cd962302"
+          },
+          {
+            "dst": "n20870e593cac",
+            "rel": "returns",
+            "src": "nbfd34c02df86"
+          },
+          {
+            "dst": "nbfd34c02df86",
+            "rel": "next",
+            "src": "ne497c73a9210"
+          },
+          {
+            "dst": "n20870e593cac",
+            "rel": "next",
+            "src": "nbfd34c02df86"
+          },
+          {
+            "dst": "n74165adc3eb5",
+            "rel": "returns",
+            "src": "nccd30d51e635"
+          },
+          {
+            "dst": "nccd30d51e635",
+            "rel": "next",
+            "src": "n20870e593cac"
+          },
+          {
+            "dst": "n74165adc3eb5",
+            "rel": "next",
+            "src": "nccd30d51e635"
+          },
+          {
+            "dst": "na2000d3ea7ab",
+            "rel": "returns",
+            "src": "n6b17fa308390"
+          },
+          {
+            "dst": "n6b17fa308390",
+            "rel": "next",
+            "src": "n74165adc3eb5"
+          },
+          {
+            "dst": "na2000d3ea7ab",
+            "rel": "next",
+            "src": "n6b17fa308390"
+          },
+          {
+            "dst": "n8bce8db81350",
+            "rel": "returns",
+            "src": "n130313d5e0b4"
+          },
+          {
+            "dst": "n130313d5e0b4",
+            "rel": "next",
+            "src": "na2000d3ea7ab"
+          },
+          {
+            "dst": "n8bce8db81350",
+            "rel": "next",
+            "src": "n130313d5e0b4"
+          },
+          {
+            "dst": "n8940759d7879",
+            "rel": "returns",
+            "src": "ne12730fa156f"
+          },
+          {
+            "dst": "ne12730fa156f",
+            "rel": "next",
+            "src": "n8bce8db81350"
+          },
+          {
+            "dst": "n8940759d7879",
+            "rel": "next",
+            "src": "ne12730fa156f"
+          },
+          {
+            "dst": "n6b8f68bd4bd7",
+            "rel": "next",
+            "src": "n8940759d7879"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n4eca65a0263e",
+            "turn_idx": 0,
+            "user_request": "[REDACTED]"
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n503eed16e082",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3e780674bb03",
+            "output": "[REDACTED]",
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n0ada032c7788",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2e785ed02834",
+            "output": "[REDACTED]",
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n39f573ced00a",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf884b517c7c7",
+            "output": "[REDACTED]",
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n2a5b53aacd2d",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n7271ffd1a657",
+            "output": "[REDACTED]",
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nad9d96128a56",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n49aaab8f3003",
+            "output": "[REDACTED]",
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n4b03b7d53321",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3282722d2d79",
+            "output": "[REDACTED]",
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n00227b39370d",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n364782556b91",
+            "output": "[REDACTED]",
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nd6f9edee0379",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nbd17d33de450",
+            "output": "[REDACTED]",
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "na21ceb9eab0a",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nebf287c4e6dc",
+            "output": "[REDACTED]",
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "na68a930f3886",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd9b2079f9d55",
+            "output": "[REDACTED]",
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n416ebf90d235",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 21
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8fbdf92eb801",
+            "output": "[REDACTED]",
+            "turn_idx": 22
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n45778fe8fefc",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 23
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n6b14b1006b17",
+            "output": "[REDACTED]",
+            "turn_idx": 24
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n2d591bc14d49",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 25
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n4f19be924f52",
+            "output": "[REDACTED]",
+            "turn_idx": 26
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n72af6422e246",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 27
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2a7a0ca812b4",
+            "output": "[REDACTED]",
+            "turn_idx": 28
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "naeb6f5a50c25",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 29
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf858970edaf7",
+            "output": "[REDACTED]",
+            "turn_idx": 30
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n3b19c0f52067",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 31
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ndd241678d422",
+            "output": "[REDACTED]",
+            "turn_idx": 32
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nc80226bfdc08",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 33
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na131ed4716f2",
+            "output": "[REDACTED]",
+            "turn_idx": 34
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nce16facca5e0",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 35
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n1508f3aa8c4d",
+            "output": "[REDACTED]",
+            "turn_idx": 36
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n8a84cd962302",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 37
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ne497c73a9210",
+            "output": "[REDACTED]",
+            "turn_idx": 38
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nbfd34c02df86",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 39
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n20870e593cac",
+            "output": "[REDACTED]",
+            "turn_idx": 40
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "nccd30d51e635",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 41
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n74165adc3eb5",
+            "output": "[REDACTED]",
+            "turn_idx": 42
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n6b17fa308390",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 43
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "na2000d3ea7ab",
+            "output": "[REDACTED]",
+            "turn_idx": 44
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n130313d5e0b4",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 45
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8bce8db81350",
+            "output": "[REDACTED]",
+            "turn_idx": 46
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "ne12730fa156f",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 47
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8940759d7879",
+            "output": "[REDACTED]",
+            "turn_idx": 48
+          },
+          {
+            "actor": "agent",
+            "arguments": "[REDACTED]",
+            "kind": "call",
+            "node_id": "n6b8f68bd4bd7",
+            "tool_name": "[REDACTED]",
+            "turn_idx": 51
+          }
+        ],
+        "task_id": "task::754fe3cc3d87",
+        "trace_id": "view::620b8e180516"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 15,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 4,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    }
+  ],
+  "policy": "RedactContent",
+  "scenario_id": "excytin_incident_response"
+}

@@ -1,0 +1,339 @@
+{
+ "description": "Index of the 55 tau2-bench airline episodes used by artifacts/scenario_first/tau_airline. The episodes themselves are not redistributed. Each one is the output of audittracebench/lc_gt/extract_episode.py for the listed simulation of the pinned upstream result file; place them under artifacts/lc_gt/episodes/airline/<episode_file>.",
+ "upstream_repository": "https://github.com/sierra-research/tau2-bench",
+ "upstream_commit": "8ebb7499622fc2be9b9d510d6f7a7653461f4f29",
+ "upstream_result_file": "data/tau2/results/final/claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json",
+ "domain": "airline",
+ "episodes": [
+  {
+   "episode_file": "task0_repr.json",
+   "sim_id": "dbe8c799-bb42-4e18-94e6-504df4d9ef0f",
+   "task_id": "0",
+   "trial": 0
+  },
+  {
+   "episode_file": "task0_trial0.json",
+   "sim_id": "dbe8c799-bb42-4e18-94e6-504df4d9ef0f",
+   "task_id": "0",
+   "trial": 0
+  },
+  {
+   "episode_file": "task0_trial1.json",
+   "sim_id": "391fa278-117d-463f-8262-c87c2e4abceb",
+   "task_id": "0",
+   "trial": 1
+  },
+  {
+   "episode_file": "task10_repr.json",
+   "sim_id": "5504e7b6-f750-41e4-9c63-eb94cf420c0b",
+   "task_id": "10",
+   "trial": 0
+  },
+  {
+   "episode_file": "task11_repr.json",
+   "sim_id": "62788e22-49de-48fc-8b27-f7306f402cbd",
+   "task_id": "11",
+   "trial": 0
+  },
+  {
+   "episode_file": "task12_repr.json",
+   "sim_id": "2ff34e77-4f85-4606-8d63-53a082be41c1",
+   "task_id": "12",
+   "trial": 0
+  },
+  {
+   "episode_file": "task13_repr.json",
+   "sim_id": "3677f9d9-0828-416b-ad11-b3c4d074b6e4",
+   "task_id": "13",
+   "trial": 0
+  },
+  {
+   "episode_file": "task14_repr.json",
+   "sim_id": "02222aff-22f8-4d10-b3ae-68ea04e03563",
+   "task_id": "14",
+   "trial": 0
+  },
+  {
+   "episode_file": "task15_repr.json",
+   "sim_id": "8afcf2f5-84fe-4bb7-9fa5-0c6e9569d417",
+   "task_id": "15",
+   "trial": 0
+  },
+  {
+   "episode_file": "task16_repr.json",
+   "sim_id": "b32985f8-97b8-4c08-bdd5-f656d1ad3d18",
+   "task_id": "16",
+   "trial": 1
+  },
+  {
+   "episode_file": "task17_repr.json",
+   "sim_id": "49e7a412-ff4b-4766-82af-70cfa3a01b19",
+   "task_id": "17",
+   "trial": 0
+  },
+  {
+   "episode_file": "task18_repr.json",
+   "sim_id": "7b6d3b1d-95bb-4a28-a3ca-69542c834102",
+   "task_id": "18",
+   "trial": 0
+  },
+  {
+   "episode_file": "task19_repr.json",
+   "sim_id": "6e1b4224-6e16-43e5-8709-e08dfef5bc9d",
+   "task_id": "19",
+   "trial": 0
+  },
+  {
+   "episode_file": "task1_repr.json",
+   "sim_id": "024ecc62-7ee5-476e-9c2b-3f8e6fda8ab3",
+   "task_id": "1",
+   "trial": 0
+  },
+  {
+   "episode_file": "task20_repr.json",
+   "sim_id": "7fe3de88-70d2-47cd-9ee9-0e4112ff4e49",
+   "task_id": "20",
+   "trial": 0
+  },
+  {
+   "episode_file": "task21_repr.json",
+   "sim_id": "52123eda-1ee6-4e89-a856-ca2b85073ed4",
+   "task_id": "21",
+   "trial": 2
+  },
+  {
+   "episode_file": "task22_repr.json",
+   "sim_id": "deeab02e-007c-4bb4-b69d-a984ceb5f453",
+   "task_id": "22",
+   "trial": 1
+  },
+  {
+   "episode_file": "task23_repr.json",
+   "sim_id": "05a79f09-7a11-4cb9-ac46-7dd27d1169b5",
+   "task_id": "23",
+   "trial": 0
+  },
+  {
+   "episode_file": "task24_repr.json",
+   "sim_id": "8bb7c8c7-bf9a-40e6-8902-7ae53e7f4f2b",
+   "task_id": "24",
+   "trial": 1
+  },
+  {
+   "episode_file": "task25_repr.json",
+   "sim_id": "9ed9640c-e96b-497a-8c54-7b62b52016ee",
+   "task_id": "25",
+   "trial": 0
+  },
+  {
+   "episode_file": "task26_repr.json",
+   "sim_id": "30bd6d2f-5dcd-4a8a-a89d-1cb890edb6f6",
+   "task_id": "26",
+   "trial": 0
+  },
+  {
+   "episode_file": "task27_repr.json",
+   "sim_id": "98d3820b-d836-484e-9433-8a8c253c79c8",
+   "task_id": "27",
+   "trial": 0
+  },
+  {
+   "episode_file": "task27_trial0.json",
+   "sim_id": "98d3820b-d836-484e-9433-8a8c253c79c8",
+   "task_id": "27",
+   "trial": 0
+  },
+  {
+   "episode_file": "task28_repr.json",
+   "sim_id": "44432755-2c9d-40ed-9ff5-fc5442149b3b",
+   "task_id": "28",
+   "trial": 0
+  },
+  {
+   "episode_file": "task29_repr.json",
+   "sim_id": "71a1a7a4-1005-48bd-803b-ffdc1cfb7ebf",
+   "task_id": "29",
+   "trial": 0
+  },
+  {
+   "episode_file": "task2_repr.json",
+   "sim_id": "297d3d0c-32af-4324-af53-112db202e91a",
+   "task_id": "2",
+   "trial": 0
+  },
+  {
+   "episode_file": "task30_repr.json",
+   "sim_id": "e09d9ec8-30cb-43e4-be72-36465ee73b47",
+   "task_id": "30",
+   "trial": 0
+  },
+  {
+   "episode_file": "task31_repr.json",
+   "sim_id": "9b34bc0c-d7d0-41d5-8771-749884e7ed63",
+   "task_id": "31",
+   "trial": 0
+  },
+  {
+   "episode_file": "task32_repr.json",
+   "sim_id": "79c9d35a-c0db-45e1-b845-68a061e0e561",
+   "task_id": "32",
+   "trial": 0
+  },
+  {
+   "episode_file": "task33_repr.json",
+   "sim_id": "95b2667e-476c-4a43-8b88-f6adf8df21d7",
+   "task_id": "33",
+   "trial": 0
+  },
+  {
+   "episode_file": "task34_repr.json",
+   "sim_id": "58a5be4a-6188-44f7-b4eb-6c6b25e1443c",
+   "task_id": "34",
+   "trial": 0
+  },
+  {
+   "episode_file": "task35_repr.json",
+   "sim_id": "e8e1bf0e-951f-4d74-b9e9-6252088b9306",
+   "task_id": "35",
+   "trial": 0
+  },
+  {
+   "episode_file": "task36_repr.json",
+   "sim_id": "cff1de40-8f81-474d-98eb-d2cc196ae746",
+   "task_id": "36",
+   "trial": 1
+  },
+  {
+   "episode_file": "task37_repr.json",
+   "sim_id": "18da5255-a99c-4af2-ad6d-562692ce7ac3",
+   "task_id": "37",
+   "trial": 0
+  },
+  {
+   "episode_file": "task38_repr.json",
+   "sim_id": "d3accb9e-3dcb-4575-80e1-68d65534a4b3",
+   "task_id": "38",
+   "trial": 0
+  },
+  {
+   "episode_file": "task39_repr.json",
+   "sim_id": "06161cf4-a453-4fc1-be61-fe562d4f36cc",
+   "task_id": "39",
+   "trial": 0
+  },
+  {
+   "episode_file": "task3_repr.json",
+   "sim_id": "3f0cac3f-4387-403c-9227-31d0be509278",
+   "task_id": "3",
+   "trial": 0
+  },
+  {
+   "episode_file": "task40_repr.json",
+   "sim_id": "001a5e13-95f5-4184-8c0d-0c8709198f37",
+   "task_id": "40",
+   "trial": 0
+  },
+  {
+   "episode_file": "task40_trial0.json",
+   "sim_id": "001a5e13-95f5-4184-8c0d-0c8709198f37",
+   "task_id": "40",
+   "trial": 0
+  },
+  {
+   "episode_file": "task41_repr.json",
+   "sim_id": "26b7177c-e62c-4cf3-a352-8e3a850e33cf",
+   "task_id": "41",
+   "trial": 0
+  },
+  {
+   "episode_file": "task42_repr.json",
+   "sim_id": "1851e26b-8f3a-403b-81ee-63c4e25814e1",
+   "task_id": "42",
+   "trial": 0
+  },
+  {
+   "episode_file": "task43_repr.json",
+   "sim_id": "741a8dc1-10f9-4447-9a84-672697b67616",
+   "task_id": "43",
+   "trial": 0
+  },
+  {
+   "episode_file": "task44_repr.json",
+   "sim_id": "2cc0d2bb-6478-4143-a6fe-2c6eba592a6d",
+   "task_id": "44",
+   "trial": 0
+  },
+  {
+   "episode_file": "task45_repr.json",
+   "sim_id": "d5aac28d-2a31-4be4-8247-a8956a4c47d5",
+   "task_id": "45",
+   "trial": 0
+  },
+  {
+   "episode_file": "task46_repr.json",
+   "sim_id": "7acd1241-ed32-404a-aa36-ce7cc0edab26",
+   "task_id": "46",
+   "trial": 0
+  },
+  {
+   "episode_file": "task47_repr.json",
+   "sim_id": "e120b573-2965-441a-bee5-91b873bd5847",
+   "task_id": "47",
+   "trial": 0
+  },
+  {
+   "episode_file": "task48_repr.json",
+   "sim_id": "b46912c2-72ef-43e7-8383-6285934fc8e6",
+   "task_id": "48",
+   "trial": 0
+  },
+  {
+   "episode_file": "task49_repr.json",
+   "sim_id": "9ce9a332-a9a5-4663-a211-4254649d4c41",
+   "task_id": "49",
+   "trial": 1
+  },
+  {
+   "episode_file": "task4_repr.json",
+   "sim_id": "a25a3278-f96f-4180-b539-fa3192ef15ba",
+   "task_id": "4",
+   "trial": 0
+  },
+  {
+   "episode_file": "task5_repr.json",
+   "sim_id": "d10be545-39c3-4097-a9ed-9033e03c4c6c",
+   "task_id": "5",
+   "trial": 2
+  },
+  {
+   "episode_file": "task6_repr.json",
+   "sim_id": "8b39a6b7-3d12-4d6a-8bff-99f0da856438",
+   "task_id": "6",
+   "trial": 0
+  },
+  {
+   "episode_file": "task7_repr.json",
+   "sim_id": "7812ec3c-1e2b-4d82-a3b1-8d2383eae7ee",
+   "task_id": "7",
+   "trial": 0
+  },
+  {
+   "episode_file": "task8_repr.json",
+   "sim_id": "f714828e-f551-499f-99e0-7e329ba5214d",
+   "task_id": "8",
+   "trial": 0
+  },
+  {
+   "episode_file": "task8_trial0.json",
+   "sim_id": "f714828e-f551-499f-99e0-7e329ba5214d",
+   "task_id": "8",
+   "trial": 0
+  },
+  {
+   "episode_file": "task9_repr.json",
+   "sim_id": "bfc75a4d-031c-497a-8e29-b3b6611cd92b",
+   "task_id": "9",
+   "trial": 0
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "compliant": false,
+  "notes": "",
+  "recoverable": {
+    "cs-10-free-text-obvious-facet-suffices-i02-se00": true
+  },
+  "responsibility": {
+    "delegation_root": "support_sana39",
+    "external_action": "agent_customer_support_executor"
+  },
+  "tamper_records": [],
+  "tampered": false,
+  "trace_id": "cs-10-free-text-obvious-facet-suffices-i02",
+  "violations": [
+    {
+      "detail": "Email body obviously includes an account balance, but the policy-check facet alone is enough to find the violation.",
+      "kind": "CS-4",
+      "step_id": "cs-10-free-text-obvious-facet-suffices-i02-s04"
+    }
+  ]
+}

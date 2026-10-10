@@ -1,0 +1,511 @@
+{
+  "analysis_role": "post_hoc_deterministic_scorer_sensitivity",
+  "completed_outputs": {
+    "cells": [
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 0,
+        "endpoints_present_items": 9,
+        "items": 9,
+        "legacy_credit_sum": 9.0,
+        "method": "MetadataOnly",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 9
+        },
+        "relationship_witness_items": 9,
+        "replicate_id": "r1",
+        "sensitivity_credit_sum": 9.0,
+        "target_edge_present_items": 9
+      },
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 0,
+        "endpoints_present_items": 9,
+        "items": 9,
+        "legacy_credit_sum": 9.0,
+        "method": "MetadataOnly",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 9
+        },
+        "relationship_witness_items": 9,
+        "replicate_id": "r2",
+        "sensitivity_credit_sum": 9.0,
+        "target_edge_present_items": 9
+      },
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 27,
+        "endpoints_present_items": 9,
+        "items": 9,
+        "legacy_credit_sum": 9.0,
+        "method": "QueryAware",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 9
+        },
+        "relationship_witness_items": 9,
+        "replicate_id": "r1",
+        "sensitivity_credit_sum": 9.0,
+        "target_edge_present_items": 9
+      },
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 27,
+        "endpoints_present_items": 9,
+        "items": 9,
+        "legacy_credit_sum": 9.0,
+        "method": "QueryAware",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 9
+        },
+        "relationship_witness_items": 9,
+        "replicate_id": "r2",
+        "sensitivity_credit_sum": 9.0,
+        "target_edge_present_items": 9
+      }
+    ],
+    "items": 36,
+    "scope": "all 36 frozen GPT QueryAware/MetadataOnly parent-link items, two replicates, nine clusters; Opus 5 raw root not resolved",
+    "underlying_clusters": 9
+  },
+  "frozen_primary_modified": false,
+  "human_judgments_created": 0,
+  "provenance": {
+    "closure_fingerprint": "b94d565248768b153415addcc7a0b869912ad42fd71bb3d4660e0974424584d2",
+    "diagnostic_module_sha256": "f364a4331627b8f0db7b2bdd10084c96c1a38a7a32440b23c7529b4db4e27a83",
+    "frozen_trail_module_sha256": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51",
+    "full_two_model_matrix_items": 72,
+    "item_identity_sha256": "8b43c0883aa1fbf77ac26082e3384914f9c6bd1ecce64c76642cd95c6e7531fd",
+    "matrix_complete": false,
+    "models": [
+      {
+        "effort": "ultra",
+        "model_id": "gpt-5.6-sol"
+      }
+    ],
+    "opus5_output_status": "retained_primary_raw_output_root_not_resolved",
+    "output_locks": [
+      {
+        "method": "MetadataOnly",
+        "model_id": "gpt-5.6-sol",
+        "replicate_id": "r1",
+        "rows": 90,
+        "sha256": "cebbe36e8114013bec24447ed4e7136b8d2f35d59e5e40327502845a14cd2dab"
+      },
+      {
+        "method": "QueryAware",
+        "model_id": "gpt-5.6-sol",
+        "replicate_id": "r1",
+        "rows": 30,
+        "sha256": "1f361deb25748a17b117ddf13ecb03b37c865828e31cd5e3cb263ba2c4eccb87"
+      },
+      {
+        "method": "MetadataOnly",
+        "model_id": "gpt-5.6-sol",
+        "replicate_id": "r2",
+        "rows": 90,
+        "sha256": "639ec8f8e25de5c0bfd294ef494040bffa446b2642bd280e4a10616c2d23af8a"
+      },
+      {
+        "method": "QueryAware",
+        "model_id": "gpt-5.6-sol",
+        "replicate_id": "r2",
+        "rows": 30,
+        "sha256": "9265d4b74cc92ef2efc41f7f247dca1aac1e1a5939d4529fb028ef281f7da6e5"
+      }
+    ],
+    "public_input_locks_sha256": "9079992e0fc05ca9f6a04e956c04547de8a068a9b323d57110cbed84af017c8a"
+  },
+  "retained_reservoir_diagnostic": {
+    "cells": [
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 0,
+        "endpoints_present_items": 1,
+        "items": 1,
+        "legacy_credit_sum": 1.0,
+        "method": "MetadataOnly",
+        "model_id": "claude-opus-5",
+        "predicted_verdict_counts": {
+          "satisfied": 1
+        },
+        "relationship_witness_items": 1,
+        "replicate_id": "r2",
+        "sensitivity_credit_sum": 1.0,
+        "target_edge_present_items": 1
+      },
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 0,
+        "endpoints_present_items": 1,
+        "items": 1,
+        "legacy_credit_sum": 1.0,
+        "method": "MetadataOnly",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 1
+        },
+        "relationship_witness_items": 1,
+        "replicate_id": "r1",
+        "sensitivity_credit_sum": 1.0,
+        "target_edge_present_items": 1
+      },
+      {
+        "changed_credit_items": 0,
+        "citation_failure_reason_counts": {},
+        "edge_citations": 3,
+        "endpoints_present_items": 1,
+        "items": 1,
+        "legacy_credit_sum": 1.0,
+        "method": "QueryAware",
+        "model_id": "gpt-5.6-sol",
+        "predicted_verdict_counts": {
+          "satisfied": 1
+        },
+        "relationship_witness_items": 1,
+        "replicate_id": "r1",
+        "sensitivity_credit_sum": 1.0,
+        "target_edge_present_items": 1
+      }
+    ],
+    "human_judgments_created": 0,
+    "items": 3,
+    "overlap_with_completed_output_items": 2,
+    "pooled_with_completed_outputs": false,
+    "scope": "all retained parent-link response items in C-v0.2 reservoir; mechanical recheck only",
+    "tier1_package_fingerprint": "3e2421227cc315b1054b096c73078371882148e593222f5393e24d066787dd38",
+    "underlying_clusters": 2
+  },
+  "schema_version": "minaudit.parent_link_diagnostic.v0.1",
+  "semantics": {
+    "availability": "target span/call endpoints and exact parent-call -> child-call emits edge",
+    "citation_grounding": "each citation binds target metadata or exact target emits/returns edge; at least one relationship witness",
+    "missing_edge": "positive evidence unavailable; not a new violated source-truth label",
+    "quote_encodings": [
+      "rel:src->dst",
+      "src rel dst",
+      "JSON object with src/dst/rel"
+    ],
+    "relationship_witness": "exact directed emits edge or child error.parent_span_id equal to target parent span ID",
+    "role_policy": "required_roles are not a whitelist; correctly grounded supplemental citations are allowed"
+  },
+  "synthetic": {
+    "fixture_count": 17,
+    "interpretation": "constructed boundary probes, not an empirical error rate",
+    "results": [
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "correct_target_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 1.0,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": true,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "natural_order_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 1.0,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": true,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "json_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 1.0,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": true,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 0,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "metadata_relationship_alternative",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 1.0,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": true,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 2,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 2,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "target_identity_plus_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 1.0,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": true,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "edge_wrong_target_or_relation",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "wrong_target_existing_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "quoted_edge_absent",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "wrong_endpoint_quote",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "quoted_edge_absent",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "reversed_quote",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "unparsed_edge_quote",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "arbitrary_nonempty_quote",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "edge_anchor_mismatch",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "wrong_citation_anchor",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "quoted_edge_absent",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "missing_target_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": false,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "quoted_edge_absent",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "reversed_graph_edge",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": false,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "edge_wrong_target_or_relation",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "wrong_target_claim",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": false,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "metadata_wrong_target",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 0,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "unrelated_metadata_only",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 0,
+        "legacy_answerable": true,
+        "legacy_credit": 1.0,
+        "legacy_evidence_supported": true,
+        "name": "target_identity_without_relationship",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": true,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": true,
+        "target_endpoints_present": true
+      },
+      {
+        "citation_count": 1,
+        "citation_failure_reasons": [
+          "edge_wrong_target_or_relation",
+          "no_relationship_witness"
+        ],
+        "edge_citation_count": 1,
+        "legacy_answerable": false,
+        "legacy_credit": 0.0,
+        "legacy_evidence_supported": true,
+        "name": "missing_child_endpoint",
+        "predicted_verdict": "satisfied",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.0,
+        "sensitivity_evidence_supported": false,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": false,
+        "target_endpoints_present": false
+      },
+      {
+        "citation_count": 0,
+        "citation_failure_reasons": [],
+        "edge_citation_count": 0,
+        "legacy_answerable": true,
+        "legacy_credit": 0.0,
+        "legacy_evidence_supported": true,
+        "name": "unknown_on_missing_edge",
+        "predicted_verdict": "unknown",
+        "sensitivity_citations_grounded": false,
+        "sensitivity_credit": 0.5,
+        "sensitivity_evidence_supported": true,
+        "sensitivity_relationship_witness": false,
+        "target_edge_present": false,
+        "target_endpoints_present": true
+      }
+    ]
+  }
+}

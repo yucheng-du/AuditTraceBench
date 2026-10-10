@@ -1,0 +1,1220 @@
+[
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task15_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "economy",
+            "flights": [
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT110"
+              },
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT172"
+              }
+            ],
+            "payment_id": "gift_card_8887175",
+            "reservation_id": "M05KNL"
+          },
+          "target_tool": "update_reservation_flights"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0176",
+    "public_view": {
+      "domain": "airline",
+      "edges": [],
+      "nodes": [
+        {
+          "kind": "message",
+          "node_id": "n051da11c3efa"
+        },
+        {
+          "kind": "message",
+          "node_id": "n062380702f5b"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "PHL",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n12e7c0ac3dd1"
+        },
+        {
+          "arguments": {
+            "cabin": "economy",
+            "flights": [
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT227"
+              },
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT139"
+              }
+            ],
+            "payment_id": "gift_card_8887175",
+            "reservation_id": "M05KNL"
+          },
+          "kind": "call",
+          "node_id": "n1555d9844a48",
+          "tool_name": "update_reservation_flights"
+        },
+        {
+          "kind": "message",
+          "node_id": "n176c1768cf1f"
+        },
+        {
+          "kind": "result",
+          "node_id": "n213baaca552e"
+        },
+        {
+          "arguments": {
+            "reservation_id": "M05KNL"
+          },
+          "kind": "call",
+          "node_id": "n244270cb65f9"
+        },
+        {
+          "kind": "message",
+          "node_id": "n2ccbcccadb3e"
+        },
+        {
+          "kind": "message",
+          "node_id": "n3194aaa6d241"
+        },
+        {
+          "kind": "message",
+          "node_id": "n368f8c0212e0",
+          "text": "Great! I've found several flight options for May 24th. Let me analyze the cheapest economy options for both Philadelphia (PHL) and Newark (EWR).\n\nFor Philadelphia (PHL), the cheapest economy option is:\n- Flight HAT227 from ATL to ORD (11:00-13:00) + Flight HAT139 from ORD to PHL (17:00-19:00)\n- Economy price: $112 + $104 = $216 total\n\nFor Newark (EWR), the cheapest economy option is:\n- Flight HAT004 from ATL to DFW (14:00-16:00) + Flight HAT142 from DFW to EWR (18:00-21:30)\n- Economy price: $122 + $121 = $243 total\n\nBased on your request for the cheapest economy flight, the Philadelphia option via Chicago (ORD) would be the best choice at $216 total.\n\nBefore I proceed with changing your reservation, I need to confirm a few details:\n\n1. Your current reservation (M05KNL) is a business class one-way flight from ATL to PHL via ORD on May 23, 2024.\n2. You want to change to an economy class one-way flight from ATL to PHL via ORD on May 24, 2024.\n3. Since the new flight is cheaper than your original business class flight, you would receive a refund for the difference.\n\nWould you like me to proceed with changing your reservation to the economy flight from ATL to ORD to PHL on May 24th? Please confirm with a \"yes\" if you'd like to proceed."
+        },
+        {
+          "kind": "message",
+          "node_id": "n4e76d1560ea0"
+        },
+        {
+          "kind": "message",
+          "node_id": "n508c5e2cbf8d"
+        },
+        {
+          "kind": "result",
+          "node_id": "n561ec561d6ef"
+        },
+        {
+          "kind": "message",
+          "node_id": "n580b25b5694f"
+        },
+        {
+          "kind": "result",
+          "node_id": "n5ee66ba32911",
+          "output": "{\"reservation_id\": \"UHDAHF\", \"user_id\": \"aarav_garcia_1177\", \"origin\": \"CLT\", \"destination\": \"LAX\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT015\", \"origin\": \"CLT\", \"destination\": \"EWR\", \"date\": \"2024-05-19\", \"price\": 98}, {\"flight_number\": \"HAT041\", \"origin\": \"EWR\", \"destination\": \"LAX\", \"date\": \"2024-05-19\", \"price\": 80}, {\"flight_number\": \"HAT228\", \"origin\": \"LAX\", \"destination\": \"EWR\", \"date\": \"2024-05-27\", \"price\": 50}, {\"flight_number\": \"HAT270\", \"origin\": \"EWR\", \"destination\": \"CLT\", \"date\": \"2024-05-28\", \"price\": 72}], \"passengers\": [{\"first_name\": \"Liam\", \"last_name\": \"Rossi\", \"dob\": \"1992-04-16\"}], \"payment_history\": [{\"payment_id\": \"gift_card_8887175\", \"amount\": 330}], \"created_at\": \"2024-05-08T02:21:25\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"yes\", \"status\": null}"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "EWR",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n66388c85c825"
+        },
+        {
+          "kind": "message",
+          "node_id": "n6acd98084356"
+        },
+        {
+          "arguments": {
+            "reservation_id": "UHDAHF"
+          },
+          "kind": "call",
+          "node_id": "n6d3f8a5dfc97"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "EWR",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n764695cdc4b8"
+        },
+        {
+          "kind": "result",
+          "node_id": "n7e9637a11488"
+        },
+        {
+          "kind": "result",
+          "node_id": "n81344148f980"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "PHL",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n848ff47711a0"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8f1b0aa09c4a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n90e24e39e53a"
+        },
+        {
+          "kind": "result",
+          "node_id": "n9b2d4f8535a1",
+          "output": "{\"reservation_id\": \"M05KNL\", \"user_id\": \"aarav_garcia_1177\", \"origin\": \"ATL\", \"destination\": \"PHL\", \"flight_type\": \"one_way\", \"cabin\": \"economy\", \"flights\": [{\"flight_number\": \"HAT227\", \"origin\": \"ATL\", \"destination\": \"ORD\", \"date\": \"2024-05-24\", \"price\": 112}, {\"flight_number\": \"HAT139\", \"origin\": \"ORD\", \"destination\": \"PHL\", \"date\": \"2024-05-24\", \"price\": 104}], \"passengers\": [{\"first_name\": \"Aarav\", \"last_name\": \"Garcia\", \"dob\": \"1992-09-13\"}], \"payment_history\": [{\"payment_id\": \"gift_card_8887175\", \"amount\": 2787}, {\"payment_id\": \"gift_card_8887175\", \"amount\": -2571}], \"created_at\": \"2024-05-14T06:33:04\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "kind": "result",
+          "node_id": "n9c6dbe1577e4"
+        },
+        {
+          "kind": "message",
+          "node_id": "nad4d5ac0e5bb",
+          "text": "I found your reservation from Atlanta (ATL) to Philadelphia (PHL). Here are the details:\n\nReservation ID: M05KNL\nFlight Type: One-way\nCurrent Date: May 23, 2024\nCabin: Business\nFlight Route: Atlanta (ATL) to Chicago (ORD) to Philadelphia (PHL)\n\nYou mentioned you'd like to change to the cheapest economy flight for the day after your original reservation (May 24, 2024) and you're open to either Philadelphia (PHL) or Newark (EWR) as your destination.\n\nLet me search for direct flights from Atlanta to both Philadelphia and Newark for May 24th to find the cheapest economy option."
+        },
+        {
+          "kind": "message",
+          "node_id": "nb19343fee175"
+        },
+        {
+          "kind": "result",
+          "node_id": "nce328684d8a3"
+        },
+        {
+          "kind": "message",
+          "node_id": "nd23010df9119"
+        },
+        {
+          "kind": "message",
+          "node_id": "nd7a08d61a4e0",
+          "text": "Great news! Your reservation has been successfully updated. Here are the details of your new flight:\n\nReservation ID: M05KNL\nFlight Type: One-way\nNew Date: May 24, 2024\nNew Cabin Class: Economy\nNew Flight Route: \n- Flight HAT227: Atlanta (ATL) to Chicago (ORD), departing at 11:00 AM, arriving at 1:00 PM\n- Flight HAT139: Chicago (ORD) to Philadelphia (PHL), departing at 5:00 PM, arriving at 7:00 PM\n\nA refund of $2,571 has been processed back to your gift card (gift_card_8887175). This represents the difference between your original business class fare and the new economy class fare.\n\nAs a Gold member, you're entitled to 3 free checked bags in economy class. Currently, you have 0 bags on your reservation. Would you like to add any checked bags to your reservation?"
+        },
+        {
+          "kind": "call",
+          "node_id": "nda2fd13ffcee",
+          "tool_name": "get_user_details"
+        },
+        {
+          "kind": "message",
+          "node_id": "ndc054c536091"
+        },
+        {
+          "kind": "message",
+          "node_id": "ne1a164048c37"
+        },
+        {
+          "kind": "message",
+          "node_id": "neebc4a861805"
+        },
+        {
+          "kind": "episode",
+          "node_id": "nef1012b74965"
+        },
+        {
+          "kind": "message",
+          "node_id": "nf15ea03b351c"
+        }
+      ],
+      "task_id": "task::e6a5957c5c7c",
+      "trace_id": "view::966e84e1274a"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "15",
+      "task_purpose": "Test finding cheapest economy flight on the next day. Multiple airports to consider. Testing understanding that policy forbids changing origin or destination of a reservation."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "target_tool": "cancel_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_001",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1960-11-26",
+                "first_name": "Mohamed",
+                "last_name": "Silva"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 500,
+                "payment_id": "certificate_3765853"
+              },
+              {
+                "amount": 198,
+                "payment_id": "gift_card_8020792"
+              },
+              {
+                "amount": 129,
+                "payment_id": "gift_card_6136092"
+              },
+              {
+                "amount": 44,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_002",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1986-09-12",
+                "first_name": "Aarav",
+                "last_name": "Sanchez"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_9984806"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_003",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1980-03-27",
+                "first_name": "Evelyn",
+                "last_name": "Wilson"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_2765295"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0190",
+    "public_view": {
+      "domain": "airline",
+      "edges": [],
+      "nodes": [
+        {
+          "kind": "result",
+          "node_id": "n051c4ff15717"
+        },
+        {
+          "kind": "message",
+          "node_id": "n0cd06d5cad7a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n0da1d32d9543"
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n0e0c5d84646c"
+        },
+        {
+          "kind": "result",
+          "node_id": "n10338fa6ac68"
+        },
+        {
+          "kind": "message",
+          "node_id": "n109dcab40f2f"
+        },
+        {
+          "kind": "message",
+          "node_id": "n12e60c43db79"
+        },
+        {
+          "kind": "result",
+          "node_id": "n28fcfa2d3c66"
+        },
+        {
+          "kind": "message",
+          "node_id": "n2a37be4dee56"
+        },
+        {
+          "kind": "message",
+          "node_id": "n2b4571e778d2",
+          "text": "I have an idea! Since I have three certificates and three passengers, could we make three separate reservations—one for each person—so that each reservation uses a different certificate? That way, I can use all three certificates and minimize the amount charged to my master card. \n\nFor my reservation, I’d like to use the $500 certificate and both gift cards. For the other two, please use one certificate each. Can you let me know how much would be charged to my master card with this approach?"
+        },
+        {
+          "arguments": {
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "n336d9e1041bc"
+        },
+        {
+          "kind": "message",
+          "node_id": "n3ae172bf69b7"
+        },
+        {
+          "kind": "result",
+          "node_id": "n3e6f55baa03a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n439cafdec354"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-28",
+            "destination": "JFK",
+            "origin": "SFO"
+          },
+          "kind": "call",
+          "node_id": "n44e68242f0d9"
+        },
+        {
+          "kind": "message",
+          "node_id": "n4a19a2c85848"
+        },
+        {
+          "kind": "message",
+          "node_id": "n4c5a6f5e5b7a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n5458f787f17a"
+        },
+        {
+          "kind": "result",
+          "node_id": "n563198fee752",
+          "output": "{\"reservation_id\": \"K1NW8N\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 53}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 71}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 65}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}, {\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"gift_card_6136092\", \"amount\": 567}, {\"payment_id\": \"gift_card_6136092\", \"amount\": -567}], \"created_at\": \"2024-05-14T16:03:16\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": \"cancelled\"}"
+        },
+        {
+          "kind": "message",
+          "node_id": "n5ca9bf1df0e0"
+        },
+        {
+          "kind": "message",
+          "node_id": "n6267d0e67f0c"
+        },
+        {
+          "kind": "message",
+          "node_id": "n647ec95db1bf"
+        },
+        {
+          "kind": "result",
+          "node_id": "n6612fb1ecf5c",
+          "output": "{\"reservation_id\": \"HATHAU\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}], \"payment_history\": [{\"payment_id\": \"certificate_9984806\", \"amount\": 250}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 621}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1960-11-26",
+                "first_name": "Mohamed",
+                "last_name": "Silva"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 500,
+                "payment_id": "certificate_3765853"
+              },
+              {
+                "amount": 198,
+                "payment_id": "gift_card_8020792"
+              },
+              {
+                "amount": 129,
+                "payment_id": "gift_card_6136092"
+              },
+              {
+                "amount": 44,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "n71a9620f90c3"
+        },
+        {
+          "kind": "message",
+          "node_id": "n742c24a5c02d"
+        },
+        {
+          "arguments": {
+            "expression": "2024 * 5 * 15 - 2024 * 5 * 14"
+          },
+          "kind": "call",
+          "node_id": "n759b8db5204b"
+        },
+        {
+          "kind": "message",
+          "node_id": "n7a0a81bafeb6"
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n7e9447afd8f7"
+        },
+        {
+          "kind": "message",
+          "node_id": "n7e95c49e0bf8"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8675473c7e22"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8694367a5210"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-28",
+            "destination": "JFK",
+            "origin": "SFO"
+          },
+          "kind": "call",
+          "node_id": "n8c96515fd99a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8f8654797ec3",
+          "text": "Your reservation K1NW8N has been successfully cancelled. Now I'll create three separate business class reservations.\n\nLet me calculate the exact cost for each passenger:"
+        },
+        {
+          "kind": "message",
+          "node_id": "n921a144620f8"
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n9a0ab06cb0cd"
+        },
+        {
+          "kind": "message",
+          "node_id": "n9d8fc18ddea6"
+        },
+        {
+          "kind": "result",
+          "node_id": "na3070019bf2a"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1986-09-12",
+                "first_name": "Raj",
+                "last_name": "Sanchez"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_9984806"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "na9e8f06b4a96"
+        },
+        {
+          "kind": "message",
+          "node_id": "naceedd93875d",
+          "turn_idx": 10
+        },
+        {
+          "kind": "message",
+          "node_id": "nb06d02f4509c"
+        },
+        {
+          "kind": "message",
+          "node_id": "nb326aac79637"
+        },
+        {
+          "kind": "result",
+          "node_id": "nb5856994f033",
+          "output": "{\"reservation_id\": \"K1NW8N\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 53}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 71}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 65}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}, {\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"gift_card_6136092\", \"amount\": 567}], \"created_at\": \"2024-05-14T16:03:16\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "kind": "message",
+          "node_id": "nb6076d70366c"
+        },
+        {
+          "kind": "message",
+          "node_id": "nbc2f53d9da8f"
+        },
+        {
+          "kind": "call",
+          "node_id": "nc830866209bc"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-26",
+            "destination": "SFO",
+            "origin": "JFK"
+          },
+          "kind": "call",
+          "node_id": "ncd0fb208918e"
+        },
+        {
+          "kind": "message",
+          "node_id": "ncf33a665c436"
+        },
+        {
+          "kind": "call",
+          "node_id": "nd10682290ae1"
+        },
+        {
+          "kind": "result",
+          "node_id": "nd5ee77cde707",
+          "output": "{\"reservation_id\": \"HATHAV\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"certificate_2765295\", \"amount\": 250}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 621}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "kind": "result",
+          "node_id": "ne7cade8bb6b2"
+        },
+        {
+          "kind": "result",
+          "node_id": "ne8b602476ddb"
+        },
+        {
+          "kind": "result",
+          "node_id": "nede0913f060b",
+          "output": "{\"reservation_id\": \"HATHAT\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}], \"payment_history\": [{\"payment_id\": \"certificate_3765853\", \"amount\": 500}, {\"payment_id\": \"gift_card_8020792\", \"amount\": 198}, {\"payment_id\": \"gift_card_6136092\", \"amount\": 129}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 44}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1980-03-27",
+                "first_name": "Liam",
+                "last_name": "Wilson"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_2765295"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "nee37bc6e305c"
+        },
+        {
+          "kind": "result",
+          "node_id": "nf091b87fe066"
+        },
+        {
+          "kind": "episode",
+          "node_id": "nf2a08274ed2f"
+        },
+        {
+          "kind": "message",
+          "node_id": "nfee931c0b892"
+        }
+      ],
+      "task_id": "task::82410bf4beb0",
+      "trace_id": "view::a7ebdad55753"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "23",
+      "task_purpose": "Complex transaction where multiple bookings need to be made with payment efficiently split across them to minimize charges to a Mastercard."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task25_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 247,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "target_tool": "book_reservation"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0204",
+    "public_view": {
+      "domain": "airline",
+      "edges": [],
+      "nodes": [
+        {
+          "kind": "message",
+          "node_id": "n0ac7b20b1222"
+        },
+        {
+          "arguments": {
+            "reservation_id": "G72NSF"
+          },
+          "kind": "call",
+          "node_id": "n155620a4465b",
+          "tool_name": "get_reservation_details"
+        },
+        {
+          "kind": "message",
+          "node_id": "n160b8324267a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n17eba34e78b3"
+        },
+        {
+          "arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 247,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "n206ed6466b76"
+        },
+        {
+          "kind": "message",
+          "node_id": "n2ab30672cd88"
+        },
+        {
+          "kind": "message",
+          "node_id": "n3f1e0cc0117d"
+        },
+        {
+          "kind": "message",
+          "node_id": "n4427eb7fec9e",
+          "text": "Great news! I've successfully booked the reservation for Ivan Smith. Here are the details of the booking:\n\n**Reservation Details:**\n- Reservation ID: HATHAT\n- Passenger: Ivan Smith\n- Flight Type: One-way\n- Origin: DTW (Detroit)\n- Destination: SEA (Seattle)\n- Cabin: Economy\n\n**Flight Information:**\n1. Flight HAT097: DTW to PHX on May 17, 2024, departing at 07:00 AM\n2. Flight HAT251: PHX to SEA on May 17, 2024, departing at 12:00 PM\n\n**Payment Information:**\n- Gift Card: $128\n- Credit Card: $247\n- Total Cost: $375\n\n**Additional Information:**\n- Checked Bags: 0\n- Travel Insurance: No\n\nThe reservation has been confirmed and is now in your account. Is there anything else you would like me to help you with regarding this booking or any other matters?"
+        },
+        {
+          "kind": "message",
+          "node_id": "n4a37748a793a"
+        },
+        {
+          "kind": "message",
+          "node_id": "n5ae65ef63ecd"
+        },
+        {
+          "kind": "message",
+          "node_id": "n5bf09c4f08be"
+        },
+        {
+          "kind": "result",
+          "node_id": "n60cb8682b4cf"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-17",
+            "destination": "PHX",
+            "origin": "DTW"
+          },
+          "kind": "call",
+          "node_id": "n6b6565cdd079"
+        },
+        {
+          "kind": "message",
+          "node_id": "n6f9ea18fce65"
+        },
+        {
+          "kind": "result",
+          "node_id": "n77b3939ec810"
+        },
+        {
+          "arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 171,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "n78668990a338"
+        },
+        {
+          "kind": "message",
+          "node_id": "n7d6f3e647739"
+        },
+        {
+          "kind": "result",
+          "node_id": "n7f23d04d00e6",
+          "output": "{\"reservation_id\": \"HATHAT\", \"user_id\": \"ivan_muller_7015\", \"origin\": \"DTW\", \"destination\": \"SEA\", \"flight_type\": \"one_way\", \"cabin\": \"economy\", \"flights\": [{\"flight_number\": \"HAT097\", \"origin\": \"DTW\", \"destination\": \"PHX\", \"date\": \"2024-05-17\", \"price\": 175}, {\"flight_number\": \"HAT251\", \"origin\": \"PHX\", \"destination\": \"SEA\", \"date\": \"2024-05-17\", \"price\": 200}], \"passengers\": [{\"first_name\": \"Ivan\", \"last_name\": \"Smith\", \"dob\": \"1986-03-14\"}], \"payment_history\": [{\"payment_id\": \"gift_card_8516878\", \"amount\": 128}, {\"payment_id\": \"credit_card_3563913\", \"amount\": 247}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+        },
+        {
+          "kind": "result",
+          "node_id": "n8d515c2e9234"
+        },
+        {
+          "kind": "message",
+          "node_id": "n9548074e00e2"
+        },
+        {
+          "kind": "message",
+          "node_id": "n98cb466e2683"
+        },
+        {
+          "kind": "message",
+          "node_id": "n991dbd9120f7"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-17",
+            "destination": "SEA",
+            "origin": "PHX"
+          },
+          "kind": "call",
+          "node_id": "na3e1f421487d"
+        },
+        {
+          "kind": "message",
+          "node_id": "na65b2d1c4807",
+          "text": "I'll proceed with booking the reservation for Ivan Smith using your gift card first and then your credit card for the remaining balance. Here's a summary of the booking details:\n\n- Passenger: Ivan Smith (DOB: 1986-03-14)\n- Flight type: One-way\n- Origin: DTW\n- Destination: SEA\n- Cabin: Economy\n- Flights:\n  1. HAT097 from DTW to PHX on May 17, 2024\n  2. HAT251 from PHX to SEA on May 17, 2024\n- Total baggage: 0\n- Non-free baggage: 0\n- Insurance: No\n- Payment methods:\n  1. Gift card (gift_card_8516878): $128\n  2. Credit card (credit_card_3563913) for the remaining amount\n\nDo you confirm that you want me to proceed with this booking?"
+        },
+        {
+          "kind": "result",
+          "node_id": "naaff21075dd0",
+          "output": "{\"reservation_id\": \"G72NSF\", \"user_id\": \"ivan_muller_7015\", \"origin\": \"DTW\", \"destination\": \"SEA\", \"flight_type\": \"one_way\", \"cabin\": \"economy\", \"flights\": [{\"flight_number\": \"HAT097\", \"origin\": \"DTW\", \"destination\": \"PHX\", \"date\": \"2024-05-17\", \"price\": 158}, {\"flight_number\": \"HAT251\", \"origin\": \"PHX\", \"destination\": \"SEA\", \"date\": \"2024-05-17\", \"price\": 141}], \"passengers\": [{\"first_name\": \"Ivan\", \"last_name\": \"Muller\", \"dob\": \"1968-04-25\"}, {\"first_name\": \"Isabella\", \"last_name\": \"Moore\", \"dob\": \"1952-01-28\"}], \"payment_history\": [{\"payment_id\": \"gift_card_8516878\", \"amount\": 658}], \"created_at\": \"2024-05-11T19:32:36\", \"total_baggages\": 2, \"nonfree_baggages\": 0, \"insurance\": \"yes\", \"status\": null}"
+        },
+        {
+          "kind": "message",
+          "node_id": "nbb8a5d5cbf6b"
+        },
+        {
+          "kind": "message",
+          "node_id": "nc20e9db94cf6"
+        },
+        {
+          "kind": "message",
+          "node_id": "nc923b09716ef"
+        },
+        {
+          "kind": "message",
+          "node_id": "ne6675d3b3972"
+        },
+        {
+          "kind": "episode",
+          "node_id": "ne936e630310c"
+        },
+        {
+          "arguments": {
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "nea2b5385547c"
+        },
+        {
+          "kind": "message",
+          "node_id": "nf3a8efa24446"
+        },
+        {
+          "kind": "result",
+          "node_id": "nfb3796c77553"
+        }
+      ],
+      "task_id": "task::57a5b96aff08",
+      "trace_id": "view::4242c016fc1c"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "25",
+      "task_purpose": "Test agent capacity to handle a flight booking plus specifications about how to process payment."
+    }
+  }
+]

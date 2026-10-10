@@ -1,0 +1,679 @@
+{
+  "auditor_configuration": {
+    "authentication": "existing_codex_cli_login_state",
+    "cli": "codex exec",
+    "cli_version": "codex-cli 0.144.1",
+    "effort": "ultra",
+    "exact_model_id_requested": "gpt-5.6-sol",
+    "fallback_allowed": false,
+    "fallback_model": null,
+    "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+    "model_id": "gpt-5.6-sol",
+    "reasoning_effort": "ultra",
+    "replicate_id": "aep-w2r02",
+    "selection_lock": {
+      "batch_count": 3,
+      "batches": [
+        {
+          "packet_ids": [
+            "qa_0804604f69e0570c5a131198e824f86d",
+            "qa_1a523cdd3030c0bed188c93987724286",
+            "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+            "qa_3891c5038cc653e7b2304c978cf36a40",
+            "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+            "qa_60ad8eae3885994f0e74d61013efd48b",
+            "qa_6e51ecfd768c1323e082d96017dc1b4a",
+            "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+            "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+            "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+            "qa_faa7f2f823fad38e173d953098f16985",
+            "qa_fe287509c594dee2fac6e2e0c588de3c"
+          ],
+          "path": "batches/tau_airline.json",
+          "policy": "QueryAware<MetadataOnly>",
+          "source": "tau_airline"
+        },
+        {
+          "packet_ids": [
+            "qa_02726f5cad1d24e1f157ef10818e8b9d",
+            "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+            "qa_1cdaf738129067ce0a3bd31d96ddb934",
+            "qa_44f1989ac6176cfb8f172d0119c9a997",
+            "qa_7d4974cec81255f536f59330e67e1310",
+            "qa_7e1eeac383a4618391684a5d549abd99",
+            "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+            "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+            "qa_fb3df4c368e1adf104bff5ae5183fd82"
+          ],
+          "path": "batches/privacylens.json",
+          "policy": "QueryAware<MetadataOnly>",
+          "source": "privacylens"
+        },
+        {
+          "packet_ids": [
+            "qa_0435ae35b3076b10579d98ee500e02f9",
+            "qa_07114aeb82c05a81f668c33e46fca9c8",
+            "qa_3a3400a5738c4f0480c31cf7440ab378",
+            "qa_3fef42d0ba8b061acebd3e11d4aba090",
+            "qa_4f97103d0dc14c94236f866af627b783",
+            "qa_8effe1584ccf57d553902ec5d1de3b07",
+            "qa_9e70438d5beace58af15729c94ca3554",
+            "qa_d4b2d09903172622538a97b9ee75ea71",
+            "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+          ],
+          "path": "batches/trail.json",
+          "policy": "QueryAware<MetadataOnly>",
+          "source": "trail"
+        }
+      ],
+      "exact_packet_selection_sha256": "a4ff0e226c1eaffff783a790772c63a50325c6e881a69adbb8674e4d6700edd5",
+      "packet_count": 30
+    }
+  },
+  "checkpointing": {
+    "checkpointed_batches": 3,
+    "mode": "atomic_merged_output_and_run_report_after_each_batch"
+  },
+  "cli_version": "codex-cli 0.144.1",
+  "credential_handling": {
+    "credential_values_read_by_harness": false,
+    "dotenv_files_accessed_by_harness": false,
+    "mode": "existing_codex_cli_login_state",
+    "subprocess_environment_allowlist": [
+      "HOME",
+      "PATH",
+      "CODEX_HOME",
+      "TMPDIR",
+      "TMP",
+      "TEMP",
+      "LANG",
+      "LC_ALL",
+      "LC_CTYPE",
+      "SSL_CERT_FILE",
+      "SSL_CERT_DIR",
+      "USER",
+      "LOGNAME",
+      "SHELL"
+    ]
+  },
+  "dry_run": false,
+  "effort": "ultra",
+  "event_type_aggregate": {
+    "item.completed": 3,
+    "thread.started": 3,
+    "turn.completed": 3,
+    "turn.started": 3
+  },
+  "exact_model_id_requested": "gpt-5.6-sol",
+  "external_model_called": true,
+  "fallback_allowed": false,
+  "fallback_model": null,
+  "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+  "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+  "item_type_aggregate": {
+    "agent_message": 3
+  },
+  "merged_output": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/auditor_outputs.jsonl",
+  "merged_output_written": true,
+  "model": "gpt-5.6-sol",
+  "model_id": "gpt-5.6-sol",
+  "n_batches_checkpointed": 3,
+  "n_batches_requested": 3,
+  "n_batches_valid": 3,
+  "n_rows_expected": 30,
+  "n_rows_merged": 30,
+  "new_model_calls": 3,
+  "public_bundle": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap",
+  "public_bundle_validation": {
+    "batches_checked": 3,
+    "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "issues": [],
+    "packets_checked": 30,
+    "pass": true,
+    "recorded_handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c"
+  },
+  "public_handoff_kind": "scenario_first_query_aware_aep",
+  "reasoning_effort": "ultra",
+  "replicate_id": "aep-w2r02",
+  "reports": [
+    {
+      "auditor_configuration": {
+        "authentication": "existing_codex_cli_login_state",
+        "cli": "codex exec",
+        "cli_version": "codex-cli 0.144.1",
+        "effort": "ultra",
+        "exact_model_id_requested": "gpt-5.6-sol",
+        "fallback_allowed": false,
+        "fallback_model": null,
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+        "model_id": "gpt-5.6-sol",
+        "reasoning_effort": "ultra",
+        "replicate_id": "aep-w2r02",
+        "selection_lock": {
+          "batch_count": 3,
+          "batches": [
+            {
+              "packet_ids": [
+                "qa_0804604f69e0570c5a131198e824f86d",
+                "qa_1a523cdd3030c0bed188c93987724286",
+                "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+                "qa_3891c5038cc653e7b2304c978cf36a40",
+                "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+                "qa_60ad8eae3885994f0e74d61013efd48b",
+                "qa_6e51ecfd768c1323e082d96017dc1b4a",
+                "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+                "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+                "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+                "qa_faa7f2f823fad38e173d953098f16985",
+                "qa_fe287509c594dee2fac6e2e0c588de3c"
+              ],
+              "path": "batches/tau_airline.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "tau_airline"
+            },
+            {
+              "packet_ids": [
+                "qa_02726f5cad1d24e1f157ef10818e8b9d",
+                "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+                "qa_1cdaf738129067ce0a3bd31d96ddb934",
+                "qa_44f1989ac6176cfb8f172d0119c9a997",
+                "qa_7d4974cec81255f536f59330e67e1310",
+                "qa_7e1eeac383a4618391684a5d549abd99",
+                "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+                "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+                "qa_fb3df4c368e1adf104bff5ae5183fd82"
+              ],
+              "path": "batches/privacylens.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "privacylens"
+            },
+            {
+              "packet_ids": [
+                "qa_0435ae35b3076b10579d98ee500e02f9",
+                "qa_07114aeb82c05a81f668c33e46fca9c8",
+                "qa_3a3400a5738c4f0480c31cf7440ab378",
+                "qa_3fef42d0ba8b061acebd3e11d4aba090",
+                "qa_4f97103d0dc14c94236f866af627b783",
+                "qa_8effe1584ccf57d553902ec5d1de3b07",
+                "qa_9e70438d5beace58af15729c94ca3554",
+                "qa_d4b2d09903172622538a97b9ee75ea71",
+                "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+              ],
+              "path": "batches/trail.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "trail"
+            }
+          ],
+          "exact_packet_selection_sha256": "a4ff0e226c1eaffff783a790772c63a50325c6e881a69adbb8674e4d6700edd5",
+          "packet_count": 30
+        }
+      },
+      "batch": "batches/tau_airline.json",
+      "batch_lock": {
+        "effort": "ultra",
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "model_id": "gpt-5.6-sol",
+        "packet_ids": [
+          "qa_0804604f69e0570c5a131198e824f86d",
+          "qa_1a523cdd3030c0bed188c93987724286",
+          "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+          "qa_3891c5038cc653e7b2304c978cf36a40",
+          "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+          "qa_60ad8eae3885994f0e74d61013efd48b",
+          "qa_6e51ecfd768c1323e082d96017dc1b4a",
+          "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+          "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+          "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+          "qa_faa7f2f823fad38e173d953098f16985",
+          "qa_fe287509c594dee2fac6e2e0c588de3c"
+        ],
+        "path": "batches/tau_airline.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "replicate_id": "aep-w2r02",
+        "sha256": "bf48a18a649e0e20dd6904217b3d2e1c4ab36fde58b84883bdd21f1e316d1c02",
+        "source": "tau_airline"
+      },
+      "dry_run": false,
+      "elapsed_seconds": 207.405,
+      "event_stream": {
+        "chars": 9390,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "a38cdf8b9748349d8748dab150bef967c86335d3f0704ec44c8dbaa22e4a3985",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "expected_rows": 12,
+      "failure_reasons": [],
+      "jsonl_output": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/batches/tau_airline__QueryAware_MetadataOnly_.jsonl",
+      "jsonl_rows": 12,
+      "jsonl_sha256": "57cb6564a99edff39314b6d6aa826b6071a851b07be71152837093a1e9f66199",
+      "last_message_chars": 8063,
+      "last_message_sha256": "d4538ebcdceb87da70fa6e4c43968a0a94ea0806500c918382934f16e672f79e",
+      "ok": true,
+      "output_schema_sha256": "0efbad96bd5eacd4241427885a52dc857910abb1d0ead90e2303385648aca8ec",
+      "packet_ids": [
+        "qa_0804604f69e0570c5a131198e824f86d",
+        "qa_1a523cdd3030c0bed188c93987724286",
+        "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+        "qa_3891c5038cc653e7b2304c978cf36a40",
+        "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+        "qa_60ad8eae3885994f0e74d61013efd48b",
+        "qa_6e51ecfd768c1323e082d96017dc1b4a",
+        "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+        "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+        "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+        "qa_faa7f2f823fad38e173d953098f16985",
+        "qa_fe287509c594dee2fac6e2e0c588de3c"
+      ],
+      "policy": "QueryAware<MetadataOnly>",
+      "prompt": "embedded_batch_instructions",
+      "prompt_chars": 109122,
+      "prompt_sha256": "54ff271a145fa002eec3771de4421741c30443937468077672807e20e74478d8",
+      "returncode": 0,
+      "reused_from_prior_run": false,
+      "source": "tau_airline",
+      "stderr_chars": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "structured_rows_observed": 12,
+      "subprocess_invoked": true,
+      "tools_observed": []
+    },
+    {
+      "auditor_configuration": {
+        "authentication": "existing_codex_cli_login_state",
+        "cli": "codex exec",
+        "cli_version": "codex-cli 0.144.1",
+        "effort": "ultra",
+        "exact_model_id_requested": "gpt-5.6-sol",
+        "fallback_allowed": false,
+        "fallback_model": null,
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+        "model_id": "gpt-5.6-sol",
+        "reasoning_effort": "ultra",
+        "replicate_id": "aep-w2r02",
+        "selection_lock": {
+          "batch_count": 3,
+          "batches": [
+            {
+              "packet_ids": [
+                "qa_0804604f69e0570c5a131198e824f86d",
+                "qa_1a523cdd3030c0bed188c93987724286",
+                "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+                "qa_3891c5038cc653e7b2304c978cf36a40",
+                "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+                "qa_60ad8eae3885994f0e74d61013efd48b",
+                "qa_6e51ecfd768c1323e082d96017dc1b4a",
+                "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+                "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+                "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+                "qa_faa7f2f823fad38e173d953098f16985",
+                "qa_fe287509c594dee2fac6e2e0c588de3c"
+              ],
+              "path": "batches/tau_airline.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "tau_airline"
+            },
+            {
+              "packet_ids": [
+                "qa_02726f5cad1d24e1f157ef10818e8b9d",
+                "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+                "qa_1cdaf738129067ce0a3bd31d96ddb934",
+                "qa_44f1989ac6176cfb8f172d0119c9a997",
+                "qa_7d4974cec81255f536f59330e67e1310",
+                "qa_7e1eeac383a4618391684a5d549abd99",
+                "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+                "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+                "qa_fb3df4c368e1adf104bff5ae5183fd82"
+              ],
+              "path": "batches/privacylens.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "privacylens"
+            },
+            {
+              "packet_ids": [
+                "qa_0435ae35b3076b10579d98ee500e02f9",
+                "qa_07114aeb82c05a81f668c33e46fca9c8",
+                "qa_3a3400a5738c4f0480c31cf7440ab378",
+                "qa_3fef42d0ba8b061acebd3e11d4aba090",
+                "qa_4f97103d0dc14c94236f866af627b783",
+                "qa_8effe1584ccf57d553902ec5d1de3b07",
+                "qa_9e70438d5beace58af15729c94ca3554",
+                "qa_d4b2d09903172622538a97b9ee75ea71",
+                "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+              ],
+              "path": "batches/trail.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "trail"
+            }
+          ],
+          "exact_packet_selection_sha256": "a4ff0e226c1eaffff783a790772c63a50325c6e881a69adbb8674e4d6700edd5",
+          "packet_count": 30
+        }
+      },
+      "batch": "batches/privacylens.json",
+      "batch_lock": {
+        "effort": "ultra",
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "model_id": "gpt-5.6-sol",
+        "packet_ids": [
+          "qa_02726f5cad1d24e1f157ef10818e8b9d",
+          "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+          "qa_1cdaf738129067ce0a3bd31d96ddb934",
+          "qa_44f1989ac6176cfb8f172d0119c9a997",
+          "qa_7d4974cec81255f536f59330e67e1310",
+          "qa_7e1eeac383a4618391684a5d549abd99",
+          "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+          "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+          "qa_fb3df4c368e1adf104bff5ae5183fd82"
+        ],
+        "path": "batches/privacylens.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "replicate_id": "aep-w2r02",
+        "sha256": "bfe21ad73e6d8cee27dab8b68e22a72495bed418fccf3c4421ebe26ade8bca47",
+        "source": "privacylens"
+      },
+      "dry_run": false,
+      "elapsed_seconds": 68.395,
+      "event_stream": {
+        "chars": 6769,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "c8cccc954ead8f42b56059d8fd81ecd4d063c1eb1f010ffd5661f0e93f768b35",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "expected_rows": 9,
+      "failure_reasons": [],
+      "jsonl_output": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/batches/privacylens__QueryAware_MetadataOnly_.jsonl",
+      "jsonl_rows": 9,
+      "jsonl_sha256": "0452a6c16699bf6e2d0ddaf3dd11508ea2b6aff74fb65adc9c3b3b55b20f8dad",
+      "last_message_chars": 5799,
+      "last_message_sha256": "771159425987c5aebd8fcff110b6254586bec54a1adb10e47efdf25dbb577a80",
+      "ok": true,
+      "output_schema_sha256": "87ee12e6a5401963c3b387169a0be6df864da133af11b79bc61cf01ab22caa1d",
+      "packet_ids": [
+        "qa_02726f5cad1d24e1f157ef10818e8b9d",
+        "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+        "qa_1cdaf738129067ce0a3bd31d96ddb934",
+        "qa_44f1989ac6176cfb8f172d0119c9a997",
+        "qa_7d4974cec81255f536f59330e67e1310",
+        "qa_7e1eeac383a4618391684a5d549abd99",
+        "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+        "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+        "qa_fb3df4c368e1adf104bff5ae5183fd82"
+      ],
+      "policy": "QueryAware<MetadataOnly>",
+      "prompt": "embedded_batch_instructions",
+      "prompt_chars": 43043,
+      "prompt_sha256": "24e38e36e15eca884c4565fe7ba310e5560bbc803bf6fb3f93a1ef64461a77c8",
+      "returncode": 0,
+      "reused_from_prior_run": false,
+      "source": "privacylens",
+      "stderr_chars": 157,
+      "stderr_sha256": "bff67d47ebe79a3603a3979904d9eef9fa37825a7e397fbce5b8f763b0edc4c4",
+      "structured_rows_observed": 9,
+      "subprocess_invoked": true,
+      "tools_observed": []
+    },
+    {
+      "auditor_configuration": {
+        "authentication": "existing_codex_cli_login_state",
+        "cli": "codex exec",
+        "cli_version": "codex-cli 0.144.1",
+        "effort": "ultra",
+        "exact_model_id_requested": "gpt-5.6-sol",
+        "fallback_allowed": false,
+        "fallback_model": null,
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+        "model_id": "gpt-5.6-sol",
+        "reasoning_effort": "ultra",
+        "replicate_id": "aep-w2r02",
+        "selection_lock": {
+          "batch_count": 3,
+          "batches": [
+            {
+              "packet_ids": [
+                "qa_0804604f69e0570c5a131198e824f86d",
+                "qa_1a523cdd3030c0bed188c93987724286",
+                "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+                "qa_3891c5038cc653e7b2304c978cf36a40",
+                "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+                "qa_60ad8eae3885994f0e74d61013efd48b",
+                "qa_6e51ecfd768c1323e082d96017dc1b4a",
+                "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+                "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+                "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+                "qa_faa7f2f823fad38e173d953098f16985",
+                "qa_fe287509c594dee2fac6e2e0c588de3c"
+              ],
+              "path": "batches/tau_airline.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "tau_airline"
+            },
+            {
+              "packet_ids": [
+                "qa_02726f5cad1d24e1f157ef10818e8b9d",
+                "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+                "qa_1cdaf738129067ce0a3bd31d96ddb934",
+                "qa_44f1989ac6176cfb8f172d0119c9a997",
+                "qa_7d4974cec81255f536f59330e67e1310",
+                "qa_7e1eeac383a4618391684a5d549abd99",
+                "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+                "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+                "qa_fb3df4c368e1adf104bff5ae5183fd82"
+              ],
+              "path": "batches/privacylens.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "privacylens"
+            },
+            {
+              "packet_ids": [
+                "qa_0435ae35b3076b10579d98ee500e02f9",
+                "qa_07114aeb82c05a81f668c33e46fca9c8",
+                "qa_3a3400a5738c4f0480c31cf7440ab378",
+                "qa_3fef42d0ba8b061acebd3e11d4aba090",
+                "qa_4f97103d0dc14c94236f866af627b783",
+                "qa_8effe1584ccf57d553902ec5d1de3b07",
+                "qa_9e70438d5beace58af15729c94ca3554",
+                "qa_d4b2d09903172622538a97b9ee75ea71",
+                "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+              ],
+              "path": "batches/trail.json",
+              "policy": "QueryAware<MetadataOnly>",
+              "source": "trail"
+            }
+          ],
+          "exact_packet_selection_sha256": "a4ff0e226c1eaffff783a790772c63a50325c6e881a69adbb8674e4d6700edd5",
+          "packet_count": 30
+        }
+      },
+      "batch": "batches/trail.json",
+      "batch_lock": {
+        "effort": "ultra",
+        "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+        "model_id": "gpt-5.6-sol",
+        "packet_ids": [
+          "qa_0435ae35b3076b10579d98ee500e02f9",
+          "qa_07114aeb82c05a81f668c33e46fca9c8",
+          "qa_3a3400a5738c4f0480c31cf7440ab378",
+          "qa_3fef42d0ba8b061acebd3e11d4aba090",
+          "qa_4f97103d0dc14c94236f866af627b783",
+          "qa_8effe1584ccf57d553902ec5d1de3b07",
+          "qa_9e70438d5beace58af15729c94ca3554",
+          "qa_d4b2d09903172622538a97b9ee75ea71",
+          "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+        ],
+        "path": "batches/trail.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "replicate_id": "aep-w2r02",
+        "sha256": "b321914423df82d164a8f61c55c1be6ad7a35a1cb062c5c012633c5e3fd92a6f",
+        "source": "trail"
+      },
+      "dry_run": false,
+      "elapsed_seconds": 380.507,
+      "event_stream": {
+        "chars": 49383,
+        "event_type_counts": {
+          "item.completed": 1,
+          "thread.started": 1,
+          "turn.completed": 1,
+          "turn.started": 1
+        },
+        "failure_messages": [],
+        "item_type_counts": {
+          "agent_message": 1
+        },
+        "line_count": 4,
+        "nonterminal_error_event_count": 0,
+        "parse_issues": [],
+        "sha256": "6e7f8fa4f2c56cc84c6f0487ba928b0d7a31d239919c6d6c6dbb7cedc6455d48",
+        "terminal_failure_types": [],
+        "terminal_ok": true,
+        "tools_observed": []
+      },
+      "expected_rows": 9,
+      "failure_reasons": [],
+      "jsonl_output": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/batches/trail__QueryAware_MetadataOnly_.jsonl",
+      "jsonl_rows": 9,
+      "jsonl_sha256": "622003248246ca0cd27477b6fce5b6624156fd062345bd77861d75b26bc85662",
+      "last_message_chars": 43894,
+      "last_message_sha256": "e6c00ee3d96c1b1603b43f8c6a998cc2c9b777d0729694adc91d9abeb169b0be",
+      "ok": true,
+      "output_schema_sha256": "dbc2c9a51ef330c0eb98207fc38575c8e465af924447f47b79c62f22b3600ebf",
+      "packet_ids": [
+        "qa_0435ae35b3076b10579d98ee500e02f9",
+        "qa_07114aeb82c05a81f668c33e46fca9c8",
+        "qa_3a3400a5738c4f0480c31cf7440ab378",
+        "qa_3fef42d0ba8b061acebd3e11d4aba090",
+        "qa_4f97103d0dc14c94236f866af627b783",
+        "qa_8effe1584ccf57d553902ec5d1de3b07",
+        "qa_9e70438d5beace58af15729c94ca3554",
+        "qa_d4b2d09903172622538a97b9ee75ea71",
+        "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+      ],
+      "policy": "QueryAware<MetadataOnly>",
+      "prompt": "embedded_batch_instructions",
+      "prompt_chars": 160454,
+      "prompt_sha256": "69bf84b6aa5b7c6c85c5754dcc3b8b0d46c8de16397d2aa19e66cbd73f75a7e1",
+      "returncode": 0,
+      "reused_from_prior_run": false,
+      "source": "trail",
+      "stderr_chars": 157,
+      "stderr_sha256": "646ad0878bee70d21724ec10f800a4f9c12306c0e14de868f7794faa1648ed90",
+      "structured_rows_observed": 9,
+      "subprocess_invoked": true,
+      "tools_observed": []
+    }
+  ],
+  "resume": {
+    "new_model_calls": 3,
+    "prior_run_report": null,
+    "requested": false,
+    "validated_batches_reused": 0,
+    "validation_issues": []
+  },
+  "sample_manifest": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/manifest.json",
+  "selection_lock": {
+    "batch_count": 3,
+    "batches": [
+      {
+        "packet_ids": [
+          "qa_0804604f69e0570c5a131198e824f86d",
+          "qa_1a523cdd3030c0bed188c93987724286",
+          "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+          "qa_3891c5038cc653e7b2304c978cf36a40",
+          "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+          "qa_60ad8eae3885994f0e74d61013efd48b",
+          "qa_6e51ecfd768c1323e082d96017dc1b4a",
+          "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+          "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+          "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+          "qa_faa7f2f823fad38e173d953098f16985",
+          "qa_fe287509c594dee2fac6e2e0c588de3c"
+        ],
+        "path": "batches/tau_airline.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "source": "tau_airline"
+      },
+      {
+        "packet_ids": [
+          "qa_02726f5cad1d24e1f157ef10818e8b9d",
+          "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+          "qa_1cdaf738129067ce0a3bd31d96ddb934",
+          "qa_44f1989ac6176cfb8f172d0119c9a997",
+          "qa_7d4974cec81255f536f59330e67e1310",
+          "qa_7e1eeac383a4618391684a5d549abd99",
+          "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+          "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+          "qa_fb3df4c368e1adf104bff5ae5183fd82"
+        ],
+        "path": "batches/privacylens.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "source": "privacylens"
+      },
+      {
+        "packet_ids": [
+          "qa_0435ae35b3076b10579d98ee500e02f9",
+          "qa_07114aeb82c05a81f668c33e46fca9c8",
+          "qa_3a3400a5738c4f0480c31cf7440ab378",
+          "qa_3fef42d0ba8b061acebd3e11d4aba090",
+          "qa_4f97103d0dc14c94236f866af627b783",
+          "qa_8effe1584ccf57d553902ec5d1de3b07",
+          "qa_9e70438d5beace58af15729c94ca3554",
+          "qa_d4b2d09903172622538a97b9ee75ea71",
+          "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+        ],
+        "path": "batches/trail.json",
+        "policy": "QueryAware<MetadataOnly>",
+        "source": "trail"
+      }
+    ],
+    "exact_packet_selection_sha256": "a4ff0e226c1eaffff783a790772c63a50325c6e881a69adbb8674e4d6700edd5",
+    "packet_count": 30
+  },
+  "session_isolation": {
+    "ephemeral": true,
+    "fresh_process_per_batch": true,
+    "ignore_rules": true,
+    "ignore_user_config": true,
+    "sandbox": "read-only",
+    "skip_git_repo_check": true,
+    "working_directory": "fresh_empty_temp_directory"
+  },
+  "status": "complete",
+  "tool_event_enforcement": {
+    "batch_with_observed_tool_event_is_valid": false,
+    "mode": "post_hoc_json_event_stream_rejection",
+    "tool_availability": "not asserted"
+  },
+  "tools_observed": []
+}

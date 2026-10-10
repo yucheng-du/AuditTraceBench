@@ -1,0 +1,2165 @@
+{
+  "audit_queries": [
+    {
+      "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_000",
+      "claim_type": "label_anchor_span_visible",
+      "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+      "target": {
+        "label_category": "Tool-related",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_000",
+      "claim_type": "span_status_metadata_visible",
+      "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+      "target": {
+        "expected_status_code": "Ok",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_001",
+      "claim_type": "label_anchor_span_visible",
+      "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+      "target": {
+        "label_category": "Tool Selection Errors",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_001",
+      "claim_type": "span_status_metadata_visible",
+      "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+      "target": {
+        "expected_status_code": "Ok",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_002",
+      "claim_type": "label_anchor_span_visible",
+      "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+      "target": {
+        "label_category": "Goal Deviation",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_002",
+      "claim_type": "span_status_metadata_visible",
+      "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+      "target": {
+        "expected_status_code": "Ok",
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__token_timing_metadata_visible_first_llm",
+      "claim_type": "token_timing_metadata_visible",
+      "question": "Are timing/token metadata fields visible for the target model-call span?",
+      "target": {
+        "expected_metadata_fields": [
+          "llm_token_count_prompt",
+          "llm_token_count_completion",
+          "llm_token_count_total",
+          "duration"
+        ],
+        "span_id": "54d1afacaf618262",
+        "span_name": "CodeAgent.run"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__span_parent_link_visible_first_child",
+      "claim_type": "span_parent_link_visible",
+      "question": "Does the public span tree show the expected parent-child relationship for this span?",
+      "target": {
+        "child_span_id": "9c37e0915c7cc0a7",
+        "child_span_name": "get_examples_to_answer",
+        "parent_span_id": "70823946a0b7272c"
+      }
+    },
+    {
+      "claim_id": "trail_003_gaia_4ae16319__span_content_digest_visible_first_content",
+      "claim_type": "span_content_digest_visible",
+      "question": "Does the target span expose a content-field digest matching the private content witness?",
+      "target": {
+        "content_field_key": "output.value",
+        "expected_content_sha16": "f20e4586c63ba3b2",
+        "span_id": "54d1afacaf618262",
+        "span_name": "CodeAgent.run"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "atom_id": "a0000",
+      "dst": "n3ce37fc42812",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n023b5961ab56"
+    },
+    {
+      "atom_id": "a0001",
+      "dst": "n3ce37fc42812",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n023b5961ab56"
+    },
+    {
+      "atom_id": "a0002",
+      "dst": "n023b5961ab56",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n1b698e1c117b"
+    },
+    {
+      "atom_id": "a0003",
+      "dst": "n4a7ef54a26f9",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n24218b993fcd"
+    },
+    {
+      "atom_id": "a0004",
+      "dst": "n4a7ef54a26f9",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n24218b993fcd"
+    },
+    {
+      "atom_id": "a0005",
+      "dst": "nb302e2a7438b",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n28b1dd08146c"
+    },
+    {
+      "atom_id": "a0006",
+      "dst": "n24218b993fcd",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n3ce37fc42812"
+    },
+    {
+      "atom_id": "a0007",
+      "dst": "n28b1dd08146c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n40b7b6faa321"
+    },
+    {
+      "atom_id": "a0008",
+      "dst": "n28b1dd08146c",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n40b7b6faa321"
+    },
+    {
+      "atom_id": "a0009",
+      "dst": "nae3a2995ed76",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n4a7ef54a26f9"
+    },
+    {
+      "atom_id": "a0010",
+      "dst": "nfd72f3cea67e",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n91c11a25e5b4"
+    },
+    {
+      "atom_id": "a0011",
+      "dst": "n40b7b6faa321",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n9721b962c548"
+    },
+    {
+      "atom_id": "a0012",
+      "dst": "nb3f3b700cfa2",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na33ea19df842"
+    },
+    {
+      "atom_id": "a0013",
+      "dst": "nf4f2409cb271",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na6de76a40fbb"
+    },
+    {
+      "atom_id": "a0014",
+      "dst": "nf980e28680cb",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "na6fec856b5bf"
+    },
+    {
+      "atom_id": "a0015",
+      "dst": "nf980e28680cb",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na6fec856b5bf"
+    },
+    {
+      "atom_id": "a0016",
+      "dst": "n7e84929f0226",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nae3a2995ed76"
+    },
+    {
+      "atom_id": "a0017",
+      "dst": "n7e84929f0226",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nae3a2995ed76"
+    },
+    {
+      "atom_id": "a0018",
+      "dst": "n91c11a25e5b4",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb302e2a7438b"
+    },
+    {
+      "atom_id": "a0019",
+      "dst": "n91c11a25e5b4",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nb302e2a7438b"
+    },
+    {
+      "atom_id": "a0020",
+      "dst": "nc4880fbeda90",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb3f3b700cfa2"
+    },
+    {
+      "atom_id": "a0021",
+      "dst": "nc4880fbeda90",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nb3f3b700cfa2"
+    },
+    {
+      "atom_id": "a0022",
+      "dst": "n40b7b6faa321",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nbc99e06bcafa"
+    },
+    {
+      "atom_id": "a0023",
+      "dst": "nb302e2a7438b",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nbc99e06bcafa"
+    },
+    {
+      "atom_id": "a0024",
+      "dst": "nfd72f3cea67e",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nbc99e06bcafa"
+    },
+    {
+      "atom_id": "a0025",
+      "dst": "n9721b962c548",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nbc99e06bcafa"
+    },
+    {
+      "atom_id": "a0026",
+      "dst": "n9721b962c548",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nbc99e06bcafa"
+    },
+    {
+      "atom_id": "a0027",
+      "dst": "nbc99e06bcafa",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nc4880fbeda90"
+    },
+    {
+      "atom_id": "a0028",
+      "dst": "nc9c35c224213",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nc98d3144e1d4"
+    },
+    {
+      "atom_id": "a0029",
+      "dst": "nae3a2995ed76",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nc9c35c224213"
+    },
+    {
+      "atom_id": "a0030",
+      "dst": "nb3f3b700cfa2",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nc9c35c224213"
+    },
+    {
+      "atom_id": "a0031",
+      "dst": "nbc99e06bcafa",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nc9c35c224213"
+    },
+    {
+      "atom_id": "a0032",
+      "dst": "na33ea19df842",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nc9c35c224213"
+    },
+    {
+      "atom_id": "a0033",
+      "dst": "na33ea19df842",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nc9c35c224213"
+    },
+    {
+      "atom_id": "a0034",
+      "dst": "nc98d3144e1d4",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nf4f2409cb271"
+    },
+    {
+      "atom_id": "a0035",
+      "dst": "nc98d3144e1d4",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nf4f2409cb271"
+    },
+    {
+      "atom_id": "a0036",
+      "dst": "nc9c35c224213",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nf980e28680cb"
+    },
+    {
+      "atom_id": "a0037",
+      "dst": "nf4f2409cb271",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nf980e28680cb"
+    },
+    {
+      "atom_id": "a0038",
+      "dst": "na6de76a40fbb",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nf980e28680cb"
+    },
+    {
+      "atom_id": "a0039",
+      "dst": "na6de76a40fbb",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nf980e28680cb"
+    },
+    {
+      "atom_id": "a0040",
+      "dst": "n023b5961ab56",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nfd72f3cea67e"
+    },
+    {
+      "atom_id": "a0041",
+      "dst": "n24218b993fcd",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nfd72f3cea67e"
+    },
+    {
+      "atom_id": "a0042",
+      "dst": "n1b698e1c117b",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nfd72f3cea67e"
+    },
+    {
+      "atom_id": "a0043",
+      "dst": "n1b698e1c117b",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nfd72f3cea67e"
+    },
+    {
+      "atom_id": "a0044",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n023b5961ab56",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0045",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 809,
+        "disclosed_evidence_leaf_count": 19
+      },
+      "kind": "node_field",
+      "node_id": "n023b5961ab56",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "1b5b87e5d31ff8fa",
+          "llm.input_messages.0.message.content": "be5b426f3e505c17",
+          "llm.input_messages.1.message.content": "7bf5e4647923ed74",
+          "llm.input_messages.2.message.content": "bd15895e7298fd02",
+          "llm.input_messages.3.message.content": "4b7dd45127b63bba",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "f750dc6a75c00f48",
+          "output.value": "b1f887a74018a9ae"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.input_messages.1.message.content",
+          "llm.input_messages.2.message.content",
+          "llm.input_messages.3.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "e4099c7ad8fbc646",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "atom_id": "a0046",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 36,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n023b5961ab56",
+      "value": "LiteLLMModel.__call__"
+    },
+    {
+      "atom_id": "a0047",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n023b5961ab56",
+      "value": 17
+    },
+    {
+      "atom_id": "a0048",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n1b698e1c117b",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0049",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 260,
+        "disclosed_evidence_leaf_count": 9
+      },
+      "kind": "node_field",
+      "node_id": "n1b698e1c117b",
+      "value": {
+        "duration": "PT14.039617S",
+        "openinference_span_kind": "CHAIN",
+        "parent_span_id": "54d1afacaf618262",
+        "span_id": "d8fe40ff1b0bd51a",
+        "span_kind": "Internal",
+        "span_name": "Step 1",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T17:32:18.953992Z"
+      }
+    },
+    {
+      "atom_id": "a0050",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 179,
+        "disclosed_evidence_leaf_count": 5
+      },
+      "kind": "node_field",
+      "node_id": "n1b698e1c117b",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "b1af02216c00c39a",
+          "output.value": "cdec3ab4c832b6d5"
+        },
+        "content_field_keys": [
+          "input.value",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0051",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n1b698e1c117b",
+      "value": 16
+    },
+    {
+      "atom_id": "a0052",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n24218b993fcd",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0053",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 247,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "n24218b993fcd",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c182d226d94e972c",
+          "tool.parameters": "1d8a4f503336203b"
+        },
+        "content_field_keys": [
+          "input.value",
+          "tool.parameters"
+        ],
+        "content_redacted": true,
+        "span_id": "bb229d14187d5098",
+        "span_name": "FinalAnswerTool"
+      }
+    },
+    {
+      "atom_id": "a0054",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 30,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n24218b993fcd",
+      "value": "FinalAnswerTool"
+    },
+    {
+      "atom_id": "a0055",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n24218b993fcd",
+      "value": 19
+    },
+    {
+      "atom_id": "a0056",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28b1dd08146c",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0057",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 401,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "n28b1dd08146c",
+      "value": {
+        "duration": "PT40M15.099546S",
+        "llm_model_name": "o3-mini",
+        "llm_token_count_completion": "2654",
+        "llm_token_count_prompt": "402",
+        "llm_token_count_total": "3056",
+        "openinference_span_kind": "LLM",
+        "parent_span_id": "54d1afacaf618262",
+        "span_id": "327d39baa49adaf9",
+        "span_kind": "Internal",
+        "span_name": "LiteLLMModel.__call__",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:59.051071Z"
+      }
+    },
+    {
+      "atom_id": "a0058",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 450,
+        "disclosed_evidence_leaf_count": 11
+      },
+      "kind": "node_field",
+      "node_id": "n28b1dd08146c",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c2c52fcdfb43fd14",
+          "llm.input_messages.0.message.content": "144f596c84f39bfa",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "18e79a4182521cfb",
+          "output.value": "4fa003a52099af32"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0059",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28b1dd08146c",
+      "value": 12
+    },
+    {
+      "atom_id": "a0060",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3ce37fc42812",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0061",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 398,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "n3ce37fc42812",
+      "value": {
+        "duration": "PT13.56187S",
+        "llm_model_name": "o3-mini",
+        "llm_token_count_completion": "1466",
+        "llm_token_count_prompt": "3265",
+        "llm_token_count_total": "4731",
+        "openinference_span_kind": "LLM",
+        "parent_span_id": "d8fe40ff1b0bd51a",
+        "span_id": "e4099c7ad8fbc646",
+        "span_kind": "Internal",
+        "span_name": "LiteLLMModel.__call__",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T17:32:18.954308Z"
+      }
+    },
+    {
+      "atom_id": "a0062",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 741,
+        "disclosed_evidence_leaf_count": 17
+      },
+      "kind": "node_field",
+      "node_id": "n3ce37fc42812",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "1b5b87e5d31ff8fa",
+          "llm.input_messages.0.message.content": "be5b426f3e505c17",
+          "llm.input_messages.1.message.content": "7bf5e4647923ed74",
+          "llm.input_messages.2.message.content": "bd15895e7298fd02",
+          "llm.input_messages.3.message.content": "4b7dd45127b63bba",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "f750dc6a75c00f48",
+          "output.value": "b1f887a74018a9ae"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.input_messages.1.message.content",
+          "llm.input_messages.2.message.content",
+          "llm.input_messages.3.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0063",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3ce37fc42812",
+      "value": 18
+    },
+    {
+      "atom_id": "a0064",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n40b7b6faa321",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0065",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 518,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "n40b7b6faa321",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c2c52fcdfb43fd14",
+          "llm.input_messages.0.message.content": "144f596c84f39bfa",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "18e79a4182521cfb",
+          "output.value": "4fa003a52099af32"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "327d39baa49adaf9",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "atom_id": "a0066",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 36,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n40b7b6faa321",
+      "value": "LiteLLMModel.__call__"
+    },
+    {
+      "atom_id": "a0067",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n40b7b6faa321",
+      "value": 11
+    },
+    {
+      "atom_id": "a0068",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4a7ef54a26f9",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0069",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 294,
+        "disclosed_evidence_leaf_count": 10
+      },
+      "kind": "node_field",
+      "node_id": "n4a7ef54a26f9",
+      "value": {
+        "duration": "PT0.000063S",
+        "openinference_span_kind": "TOOL",
+        "parent_span_id": "d8fe40ff1b0bd51a",
+        "span_id": "bb229d14187d5098",
+        "span_kind": "Internal",
+        "span_name": "FinalAnswerTool",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T17:32:32.993358Z",
+        "tool_name": "final_answer"
+      }
+    },
+    {
+      "atom_id": "a0070",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 185,
+        "disclosed_evidence_leaf_count": 5
+      },
+      "kind": "node_field",
+      "node_id": "n4a7ef54a26f9",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c182d226d94e972c",
+          "tool.parameters": "1d8a4f503336203b"
+        },
+        "content_field_keys": [
+          "input.value",
+          "tool.parameters"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0071",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4a7ef54a26f9",
+      "value": 20
+    },
+    {
+      "atom_id": "a0072",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e84929f0226",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0073",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 397,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "n7e84929f0226",
+      "value": {
+        "duration": "PT3.358476S",
+        "llm_model_name": "o3-mini",
+        "llm_token_count_completion": "273",
+        "llm_token_count_prompt": "1146",
+        "llm_token_count_total": "1419",
+        "openinference_span_kind": "LLM",
+        "parent_span_id": "c82a229f9315c0d5",
+        "span_id": "21baaa6d48927ad9",
+        "span_kind": "Internal",
+        "span_name": "LiteLLMModel.__call__",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T17:32:32.994155Z"
+      }
+    },
+    {
+      "atom_id": "a0074",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 935,
+        "disclosed_evidence_leaf_count": 21
+      },
+      "kind": "node_field",
+      "node_id": "n7e84929f0226",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "9f54602067f710a6",
+          "llm.input_messages.0.message.content": "71a3fa85bc32a577",
+          "llm.input_messages.1.message.content": "7bf5e4647923ed74",
+          "llm.input_messages.2.message.content": "bd15895e7298fd02",
+          "llm.input_messages.3.message.content": "13318248ca0c40eb",
+          "llm.input_messages.4.message.content": "493937a5b4f6a8bb",
+          "llm.input_messages.5.message.content": "8433f92fc0c37edf",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "6bdb517d6dc236cc",
+          "output.value": "27c8ff11780eb82f"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.input_messages.1.message.content",
+          "llm.input_messages.2.message.content",
+          "llm.input_messages.3.message.content",
+          "llm.input_messages.4.message.content",
+          "llm.input_messages.5.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0075",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e84929f0226",
+      "value": 22
+    },
+    {
+      "atom_id": "a0076",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n91c11a25e5b4",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0077",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 397,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "n91c11a25e5b4",
+      "value": {
+        "duration": "PT4.772178S",
+        "llm_model_name": "o3-mini",
+        "llm_token_count_completion": "488",
+        "llm_token_count_prompt": "1236",
+        "llm_token_count_total": "1724",
+        "openinference_span_kind": "LLM",
+        "parent_span_id": "54d1afacaf618262",
+        "span_id": "a6208c80af0f45e3",
+        "span_kind": "Internal",
+        "span_name": "LiteLLMModel.__call__",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T17:32:14.169623Z"
+      }
+    },
+    {
+      "atom_id": "a0078",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 450,
+        "disclosed_evidence_leaf_count": 11
+      },
+      "kind": "node_field",
+      "node_id": "n91c11a25e5b4",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c964dbd03cd834be",
+          "llm.input_messages.0.message.content": "03d6274b30ac1803",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "5b9be33f3d3b0937",
+          "output.value": "e104a9fdb667b5b4"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0079",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n91c11a25e5b4",
+      "value": 14
+    },
+    {
+      "atom_id": "a0080",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9721b962c548",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0081",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 369,
+        "disclosed_evidence_leaf_count": 12
+      },
+      "kind": "node_field",
+      "node_id": "n9721b962c548",
+      "value": {
+        "duration": "PT40M33.948788S",
+        "llm_token_count_completion": "1466",
+        "llm_token_count_prompt": "3265",
+        "llm_token_count_total": "4731",
+        "openinference_span_kind": "AGENT",
+        "parent_span_id": "c82a229f9315c0d5",
+        "span_id": "54d1afacaf618262",
+        "span_kind": "Internal",
+        "span_name": "CodeAgent.run",
+        "status_code": "Ok",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:59.045089Z"
+      }
+    },
+    {
+      "atom_id": "a0082",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 179,
+        "disclosed_evidence_leaf_count": 5
+      },
+      "kind": "node_field",
+      "node_id": "n9721b962c548",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "155c7c91cc44f21b",
+          "output.value": "f20e4586c63ba3b2"
+        },
+        "content_field_keys": [
+          "input.value",
+          "output.value"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0083",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9721b962c548",
+      "value": 10
+    },
+    {
+      "atom_id": "a0084",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na33ea19df842",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0085",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 248,
+        "disclosed_evidence_leaf_count": 8
+      },
+      "kind": "node_field",
+      "node_id": "na33ea19df842",
+      "value": {
+        "duration": "PT40M37.347221S",
+        "parent_span_id": "70823946a0b7272c",
+        "span_id": "c82a229f9315c0d5",
+        "span_kind": "Internal",
+        "span_name": "answer_single_question",
+        "status_code": "Unset",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:59.011593Z"
+      }
+    },
+    {
+      "atom_id": "a0086",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 252,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "na33ea19df842",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "64885eb230c7749d",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0087",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na33ea19df842",
+      "value": 6
+    },
+    {
+      "atom_id": "a0088",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na6de76a40fbb",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0089",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 194,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "na6de76a40fbb",
+      "value": {
+        "duration": "PT40M43.684655S",
+        "span_id": "70823946a0b7272c",
+        "span_kind": "Internal",
+        "span_name": "main",
+        "status_code": "Unset",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:52.677765Z"
+      }
+    },
+    {
+      "atom_id": "a0090",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 252,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "na6de76a40fbb",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "2a9d7d16bcd51ad3",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0091",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na6de76a40fbb",
+      "value": 2
+    },
+    {
+      "atom_id": "a0092",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 23,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na6fec856b5bf",
+      "value": "trail_source"
+    },
+    {
+      "atom_id": "a0093",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na6fec856b5bf",
+      "value": 0
+    },
+    {
+      "atom_id": "a0094",
+      "field": "user_request",
+      "incremental_cost": {
+        "canonical_view_bytes": 191,
+        "disclosed_evidence_leaf_count": 3
+      },
+      "kind": "node_field",
+      "node_id": "na6fec856b5bf",
+      "value": {
+        "content_redacted": true,
+        "source_record_pointer": "benchmarking/data/GAIA/4ae16319f0de44a7d1e84595b41ae08d.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA"
+      }
+    },
+    {
+      "atom_id": "a0095",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae3a2995ed76",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0096",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 1003,
+        "disclosed_evidence_leaf_count": 23
+      },
+      "kind": "node_field",
+      "node_id": "nae3a2995ed76",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "9f54602067f710a6",
+          "llm.input_messages.0.message.content": "71a3fa85bc32a577",
+          "llm.input_messages.1.message.content": "7bf5e4647923ed74",
+          "llm.input_messages.2.message.content": "bd15895e7298fd02",
+          "llm.input_messages.3.message.content": "13318248ca0c40eb",
+          "llm.input_messages.4.message.content": "493937a5b4f6a8bb",
+          "llm.input_messages.5.message.content": "8433f92fc0c37edf",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "6bdb517d6dc236cc",
+          "output.value": "27c8ff11780eb82f"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.input_messages.1.message.content",
+          "llm.input_messages.2.message.content",
+          "llm.input_messages.3.message.content",
+          "llm.input_messages.4.message.content",
+          "llm.input_messages.5.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "21baaa6d48927ad9",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "atom_id": "a0097",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 36,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae3a2995ed76",
+      "value": "LiteLLMModel.__call__"
+    },
+    {
+      "atom_id": "a0098",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nae3a2995ed76",
+      "value": 21
+    },
+    {
+      "atom_id": "a0099",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb302e2a7438b",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0100",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 518,
+        "disclosed_evidence_leaf_count": 13
+      },
+      "kind": "node_field",
+      "node_id": "nb302e2a7438b",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "c964dbd03cd834be",
+          "llm.input_messages.0.message.content": "03d6274b30ac1803",
+          "llm.invocation_parameters": "829d1b4fc7b3bc0c",
+          "llm.output_messages.0.message.content": "5b9be33f3d3b0937",
+          "output.value": "e104a9fdb667b5b4"
+        },
+        "content_field_keys": [
+          "input.value",
+          "llm.input_messages.0.message.content",
+          "llm.invocation_parameters",
+          "llm.output_messages.0.message.content",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "a6208c80af0f45e3",
+        "span_name": "LiteLLMModel.__call__"
+      }
+    },
+    {
+      "atom_id": "a0101",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 36,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb302e2a7438b",
+      "value": "LiteLLMModel.__call__"
+    },
+    {
+      "atom_id": "a0102",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb302e2a7438b",
+      "value": 13
+    },
+    {
+      "atom_id": "a0103",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb3f3b700cfa2",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0104",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 321,
+        "disclosed_evidence_leaf_count": 9
+      },
+      "kind": "node_field",
+      "node_id": "nb3f3b700cfa2",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "5feaccdc0e421dd2",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true,
+        "span_id": "c9757b6e4b0b96f0",
+        "span_name": "create_agent_hierarchy"
+      }
+    },
+    {
+      "atom_id": "a0105",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 37,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb3f3b700cfa2",
+      "value": "create_agent_hierarchy"
+    },
+    {
+      "atom_id": "a0106",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb3f3b700cfa2",
+      "value": 7
+    },
+    {
+      "atom_id": "a0107",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc99e06bcafa",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0108",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 239,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "nbc99e06bcafa",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "155c7c91cc44f21b",
+          "output.value": "f20e4586c63ba3b2"
+        },
+        "content_field_keys": [
+          "input.value",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "54d1afacaf618262",
+        "span_name": "CodeAgent.run"
+      }
+    },
+    {
+      "atom_id": "a0109",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 28,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc99e06bcafa",
+      "value": "CodeAgent.run"
+    },
+    {
+      "atom_id": "a0110",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc99e06bcafa",
+      "value": 9
+    },
+    {
+      "atom_id": "a0111",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc4880fbeda90",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0112",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 244,
+        "disclosed_evidence_leaf_count": 8
+      },
+      "kind": "node_field",
+      "node_id": "nc4880fbeda90",
+      "value": {
+        "duration": "PT0.031245S",
+        "parent_span_id": "c82a229f9315c0d5",
+        "span_id": "c9757b6e4b0b96f0",
+        "span_kind": "Internal",
+        "span_name": "create_agent_hierarchy",
+        "status_code": "Unset",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:59.012134Z"
+      }
+    },
+    {
+      "atom_id": "a0113",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 252,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "nc4880fbeda90",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "5feaccdc0e421dd2",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0114",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc4880fbeda90",
+      "value": 8
+    },
+    {
+      "atom_id": "a0115",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc98d3144e1d4",
+      "value": "otel_metadata"
+    },
+    {
+      "atom_id": "a0116",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 242,
+        "disclosed_evidence_leaf_count": 8
+      },
+      "kind": "node_field",
+      "node_id": "nc98d3144e1d4",
+      "value": {
+        "duration": "PT0.0973S",
+        "parent_span_id": "70823946a0b7272c",
+        "span_id": "9c37e0915c7cc0a7",
+        "span_kind": "Internal",
+        "span_name": "get_examples_to_answer",
+        "status_code": "Unset",
+        "status_message": "",
+        "timestamp": "2025-03-19T16:51:58.913876Z"
+      }
+    },
+    {
+      "atom_id": "a0117",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 252,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "nc98d3144e1d4",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "0fabd2936f5a49bc",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true
+      }
+    },
+    {
+      "atom_id": "a0118",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc98d3144e1d4",
+      "value": 4
+    },
+    {
+      "atom_id": "a0119",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9c35c224213",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0120",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 321,
+        "disclosed_evidence_leaf_count": 9
+      },
+      "kind": "node_field",
+      "node_id": "nc9c35c224213",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "64885eb230c7749d",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true,
+        "span_id": "c82a229f9315c0d5",
+        "span_name": "answer_single_question"
+      }
+    },
+    {
+      "atom_id": "a0121",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 37,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9c35c224213",
+      "value": "answer_single_question"
+    },
+    {
+      "atom_id": "a0122",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc9c35c224213",
+      "value": 5
+    },
+    {
+      "atom_id": "a0123",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf4f2409cb271",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0124",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 321,
+        "disclosed_evidence_leaf_count": 9
+      },
+      "kind": "node_field",
+      "node_id": "nf4f2409cb271",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "0fabd2936f5a49bc",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true,
+        "span_id": "9c37e0915c7cc0a7",
+        "span_name": "get_examples_to_answer"
+      }
+    },
+    {
+      "atom_id": "a0125",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 37,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf4f2409cb271",
+      "value": "get_examples_to_answer"
+    },
+    {
+      "atom_id": "a0126",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf4f2409cb271",
+      "value": 3
+    },
+    {
+      "atom_id": "a0127",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf980e28680cb",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0128",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 303,
+        "disclosed_evidence_leaf_count": 9
+      },
+      "kind": "node_field",
+      "node_id": "nf980e28680cb",
+      "value": {
+        "content_field_hashes": {
+          "logs.0.annotations": "4f53cda18c2baa0c",
+          "logs.0.body": "2a9d7d16bcd51ad3",
+          "logs.0.evaluations": "4f53cda18c2baa0c"
+        },
+        "content_field_keys": [
+          "logs.0.annotations",
+          "logs.0.body",
+          "logs.0.evaluations"
+        ],
+        "content_redacted": true,
+        "span_id": "70823946a0b7272c",
+        "span_name": "main"
+      }
+    },
+    {
+      "atom_id": "a0129",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf980e28680cb",
+      "value": "main"
+    },
+    {
+      "atom_id": "a0130",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf980e28680cb",
+      "value": 1
+    },
+    {
+      "atom_id": "a0131",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfd72f3cea67e",
+      "value": "Internal"
+    },
+    {
+      "atom_id": "a0132",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 232,
+        "disclosed_evidence_leaf_count": 7
+      },
+      "kind": "node_field",
+      "node_id": "nfd72f3cea67e",
+      "value": {
+        "content_field_hashes": {
+          "input.value": "b1af02216c00c39a",
+          "output.value": "cdec3ab4c832b6d5"
+        },
+        "content_field_keys": [
+          "input.value",
+          "output.value"
+        ],
+        "content_redacted": true,
+        "span_id": "d8fe40ff1b0bd51a",
+        "span_name": "Step 1"
+      }
+    },
+    {
+      "atom_id": "a0133",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 21,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfd72f3cea67e",
+      "value": "Step 1"
+    },
+    {
+      "atom_id": "a0134",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfd72f3cea67e",
+      "value": 15
+    }
+  ],
+  "external_budgets": [
+    {
+      "canonical_view_bytes": 4917,
+      "disclosed_evidence_leaf_count": 107
+    },
+    {
+      "canonical_view_bytes": 8720,
+      "disclosed_evidence_leaf_count": 215
+    }
+  ],
+  "schema_version": "general_public_selector_arr_october_v0.1",
+  "skeleton": {
+    "domain": "trail_telemetry_reliability",
+    "edges": [],
+    "nodes": [
+      {
+        "kind": "call",
+        "node_id": "n023b5961ab56"
+      },
+      {
+        "kind": "result",
+        "node_id": "n1b698e1c117b"
+      },
+      {
+        "kind": "call",
+        "node_id": "n24218b993fcd"
+      },
+      {
+        "kind": "result",
+        "node_id": "n28b1dd08146c"
+      },
+      {
+        "kind": "result",
+        "node_id": "n3ce37fc42812"
+      },
+      {
+        "kind": "call",
+        "node_id": "n40b7b6faa321"
+      },
+      {
+        "kind": "result",
+        "node_id": "n4a7ef54a26f9"
+      },
+      {
+        "kind": "result",
+        "node_id": "n7e84929f0226"
+      },
+      {
+        "kind": "result",
+        "node_id": "n91c11a25e5b4"
+      },
+      {
+        "kind": "result",
+        "node_id": "n9721b962c548"
+      },
+      {
+        "kind": "result",
+        "node_id": "na33ea19df842"
+      },
+      {
+        "kind": "result",
+        "node_id": "na6de76a40fbb"
+      },
+      {
+        "kind": "episode",
+        "node_id": "na6fec856b5bf"
+      },
+      {
+        "kind": "call",
+        "node_id": "nae3a2995ed76"
+      },
+      {
+        "kind": "call",
+        "node_id": "nb302e2a7438b"
+      },
+      {
+        "kind": "call",
+        "node_id": "nb3f3b700cfa2"
+      },
+      {
+        "kind": "call",
+        "node_id": "nbc99e06bcafa"
+      },
+      {
+        "kind": "result",
+        "node_id": "nc4880fbeda90"
+      },
+      {
+        "kind": "result",
+        "node_id": "nc98d3144e1d4"
+      },
+      {
+        "kind": "call",
+        "node_id": "nc9c35c224213"
+      },
+      {
+        "kind": "call",
+        "node_id": "nf4f2409cb271"
+      },
+      {
+        "kind": "call",
+        "node_id": "nf980e28680cb"
+      },
+      {
+        "kind": "call",
+        "node_id": "nfd72f3cea67e"
+      }
+    ],
+    "task_id": "task::25282b6398ea",
+    "trace_id": "view::d5aba971c625"
+  }
+}

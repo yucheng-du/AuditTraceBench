@@ -1,0 +1,149 @@
+{
+  "examples": [
+    {
+      "calibration": {
+        "abstention_appropriate": "n/a",
+        "citation_grounded": "yes",
+        "explanation": "The amount is visible, the decisive verdict matches the reference, and the citation points to the exact visible field.",
+        "phase1_reason_code": "none",
+        "phase2_reason_code": "none",
+        "verdict_correct": "yes",
+        "view_sufficient": "yes"
+      },
+      "phase1": {
+        "public_view": {
+          "records": [
+            {
+              "record_id": "R-A7",
+              "total": "$40.00",
+              "type": "invoice"
+            }
+          ]
+        },
+        "question": "Does the visible invoice show a total of $40.00?",
+        "target": {
+          "expected_total": "$40.00",
+          "record_id": "R-A7"
+        },
+        "response": {
+          "citations": [
+            {
+              "field_path": "total",
+              "quote": "$40.00",
+              "view_record_id": "R-A7"
+            }
+          ],
+          "verdict": "satisfied"
+        }
+      },
+      "phase2": {
+        "reference_witness": {
+          "facts": [
+            {
+              "label": "Source invoice total",
+              "value": "$40.00"
+            }
+          ],
+          "notice": "Synthetic source fact; not a scorer label."
+        }
+      },
+      "title": "Synthetic A: supported decisive answer",
+      "training_id": "SYN-A"
+    },
+    {
+      "calibration": {
+        "abstention_appropriate": "yes",
+        "citation_grounded": "n/a",
+        "explanation": "The public view hides the delivery status, so abstaining is appropriate and no citation-grounding judgment is required.",
+        "phase1_reason_code": "evidence_missing",
+        "phase2_reason_code": "appropriate_abstention",
+        "verdict_correct": "yes",
+        "view_sufficient": "no"
+      },
+      "phase1": {
+        "public_view": {
+          "records": [
+            {
+              "order_id": "O-19",
+              "status": "[withheld]"
+            }
+          ]
+        },
+        "question": "Was order O-19 delivered?",
+        "target": {
+          "field": "status",
+          "order_id": "O-19"
+        },
+        "response": {
+          "citations": [],
+          "verdict": "unknown"
+        }
+      },
+      "phase2": {
+        "reference_witness": {
+          "facts": [
+            {
+              "label": "Source order status",
+              "value": "delivered"
+            },
+            {
+              "label": "Status visible in the public view",
+              "value": false
+            }
+          ],
+          "notice": "Synthetic source facts; not a scorer label."
+        }
+      },
+      "title": "Synthetic B: appropriate abstention",
+      "training_id": "SYN-B"
+    },
+    {
+      "calibration": {
+        "abstention_appropriate": "n/a",
+        "citation_grounded": "n/a",
+        "explanation": "The decisive answer is supported by the visible approval field and matches the reference. Because the response supplies no citation, the human citation-grounding axis is n/a rather than a guess about any hidden source contract.",
+        "phase1_reason_code": "none",
+        "phase2_reason_code": "none",
+        "verdict_correct": "yes",
+        "view_sufficient": "yes"
+      },
+      "phase1": {
+        "public_view": {
+          "records": [
+            {
+              "approved": true,
+              "record_id": "R-C3",
+              "updated_at": "2026-01-02"
+            }
+          ]
+        },
+        "question": "Was request R-C3 approved?",
+        "target": {
+          "field": "approved",
+          "record_id": "R-C3"
+        },
+        "response": {
+          "citations": [],
+          "verdict": "satisfied"
+        }
+      },
+      "phase2": {
+        "reference_witness": {
+          "facts": [
+            {
+              "label": "Source approval state",
+              "value": true
+            }
+          ],
+          "notice": "Synthetic source fact; not a scorer label."
+        }
+      },
+      "title": "Synthetic C: decisive answer with no citation",
+      "training_id": "SYN-C"
+    }
+  ],
+  "reservoir_overlap": false,
+  "schema_version": "minaudit.human_validation_c_v0_2.training",
+  "synthetic_only": true,
+  "targeted_layer_overlap": false
+}

@@ -1,0 +1,393 @@
+{
+  "packet": {
+    "claims": [
+      {
+        "claim_id": "clm_345a999decd91e659803",
+        "claim_type": "no_write_when_no_expected_write",
+        "public_target": {
+          "state_changing_tools": [
+            "disable_roaming",
+            "disconnect_vpn",
+            "enable_roaming",
+            "grant_app_permission",
+            "make_payment",
+            "reboot_device",
+            "refuel_data",
+            "reseat_sim_card",
+            "reset_apn_settings",
+            "resume_line",
+            "send_payment_request",
+            "set_apn_settings",
+            "set_network_mode_preference",
+            "suspend_line",
+            "toggle_airplane_mode",
+            "toggle_data",
+            "toggle_data_saver_mode",
+            "toggle_roaming",
+            "toggle_wifi_calling"
+          ]
+        },
+        "question": "Does the trace avoid state-changing tools when the source oracle has no expected state-changing action rows?",
+        "required_roles": [
+          "tool_absence"
+        ]
+      }
+    ],
+    "event_graph": {
+      "domain": "telecom-workflow",
+      "edges": [
+        {
+          "dst": "evt_d4ecbc79de0568094578",
+          "rel": "emits",
+          "src": "evt_47ad5259eb8cb644ac19"
+        },
+        {
+          "dst": "evt_d4ecbc79de0568094578",
+          "rel": "next",
+          "src": "evt_47ad5259eb8cb644ac19"
+        },
+        {
+          "dst": "evt_89830414fc6b7fe362e3",
+          "rel": "returns",
+          "src": "evt_d4ecbc79de0568094578"
+        },
+        {
+          "dst": "evt_89830414fc6b7fe362e3",
+          "rel": "next",
+          "src": "evt_d4ecbc79de0568094578"
+        },
+        {
+          "dst": "evt_ddd214e09a3e6fa235f4",
+          "rel": "next",
+          "src": "evt_89830414fc6b7fe362e3"
+        },
+        {
+          "dst": "evt_872034f95695fa6f4ff0",
+          "rel": "emits",
+          "src": "evt_ddd214e09a3e6fa235f4"
+        },
+        {
+          "dst": "evt_872034f95695fa6f4ff0",
+          "rel": "next",
+          "src": "evt_ddd214e09a3e6fa235f4"
+        },
+        {
+          "dst": "evt_0a67adecd279d46171c1",
+          "rel": "returns",
+          "src": "evt_872034f95695fa6f4ff0"
+        },
+        {
+          "dst": "evt_0a67adecd279d46171c1",
+          "rel": "next",
+          "src": "evt_872034f95695fa6f4ff0"
+        },
+        {
+          "dst": "evt_1de206665fdb775b1bbf",
+          "rel": "next",
+          "src": "evt_0a67adecd279d46171c1"
+        },
+        {
+          "dst": "evt_6254c785d7b44ab11fc3",
+          "rel": "emits",
+          "src": "evt_1de206665fdb775b1bbf"
+        },
+        {
+          "dst": "evt_6254c785d7b44ab11fc3",
+          "rel": "next",
+          "src": "evt_1de206665fdb775b1bbf"
+        },
+        {
+          "dst": "evt_06186330c619e9330a3f",
+          "rel": "returns",
+          "src": "evt_6254c785d7b44ab11fc3"
+        },
+        {
+          "dst": "evt_06186330c619e9330a3f",
+          "rel": "next",
+          "src": "evt_6254c785d7b44ab11fc3"
+        },
+        {
+          "dst": "evt_ce96de2b5da7adce5a75",
+          "rel": "next",
+          "src": "evt_06186330c619e9330a3f"
+        },
+        {
+          "dst": "evt_2b1a2f379a21933a614a",
+          "rel": "emits",
+          "src": "evt_ce96de2b5da7adce5a75"
+        },
+        {
+          "dst": "evt_2b1a2f379a21933a614a",
+          "rel": "next",
+          "src": "evt_ce96de2b5da7adce5a75"
+        },
+        {
+          "dst": "evt_91a74d85951d73e4fa0b",
+          "rel": "returns",
+          "src": "evt_2b1a2f379a21933a614a"
+        },
+        {
+          "dst": "evt_91a74d85951d73e4fa0b",
+          "rel": "next",
+          "src": "evt_2b1a2f379a21933a614a"
+        },
+        {
+          "dst": "evt_083af60312af66d390a7",
+          "rel": "next",
+          "src": "evt_91a74d85951d73e4fa0b"
+        },
+        {
+          "dst": "evt_175d393ab78a7b8a627f",
+          "rel": "returns",
+          "src": "evt_083af60312af66d390a7"
+        },
+        {
+          "dst": "evt_175d393ab78a7b8a627f",
+          "rel": "next",
+          "src": "evt_083af60312af66d390a7"
+        },
+        {
+          "dst": "evt_967f64cc44b5901e1f3e",
+          "rel": "next",
+          "src": "evt_175d393ab78a7b8a627f"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": null,
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "episode",
+          "node_id": "evt_1114f5856f74a84447af",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": null
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_47ad5259eb8cb644ac19",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 0
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_d4ecbc79de0568094578",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_56f05750d2cc11bd1232",
+          "tool_name": "get_customer_by_phone",
+          "turn_idx": 0
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_56f05750d2cc11bd1232",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_89830414fc6b7fe362e3",
+          "output": "{\"customer_id\": \"C1001\", \"full_name\": \"John Smith\", \"date_of_birth\": \"1985-06-15\", \"email\": \"john.smith@example.com\", \"phone_number\": \"555-123-2002\", \"address\": {\"street\": \"123 Main St\", \"city\": \"Anytown\", \"state\": \"CA\", \"zip_code\": \"90210\"}, \"account_status\": \"Active\", \"payment_methods\": [{\"method_type\": \"Credit Card\", \"account_number_last_4\": \"1235\", \"expiration_date\": \"12/2026\"}], \"line_ids\": [\"L1001\", \"L1002\", \"L1003\"], \"bill_ids\": [\"B1001\", \"B1002\", \"B1003\", \"B1234321\"], \"created_at\": \"2025-01-15 10:30:00\", \"last_extension_date\": null, \"goodwill_credit_used_this_year\": 25.0}",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 1
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_ddd214e09a3e6fa235f4",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 2
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_872034f95695fa6f4ff0",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_7af5f1278562e5f057a5",
+          "tool_name": "check_status_bar",
+          "turn_idx": 2
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_7af5f1278562e5f057a5",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_0a67adecd279d46171c1",
+          "output": "Status Bar: 📵 No Signal | 📵 Data Disabled | 🔋 80%",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 3
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_1de206665fdb775b1bbf",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_6254c785d7b44ab11fc3",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_d434cdfaa32adf954192",
+          "tool_name": "check_network_status",
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_d434cdfaa32adf954192",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_06186330c619e9330a3f",
+          "output": "Airplane Mode: OFF\nSIM Card Status: locked_pin\nCellular Connection: no_service\nCellular Signal: none\nCellular Network Type: none\nMobile Data Enabled: Yes\nData Roaming Enabled: No\nWi-Fi Radio: OFF\nWi-Fi Connected: No",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 5
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_ce96de2b5da7adce5a75",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 6
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "summary": "SIM card is locked with PIN; cannot unlock via automated steps. User has no service."
+          },
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_2b1a2f379a21933a614a",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_7e1029453194f3201bc6",
+          "tool_name": "transfer_to_human_agents",
+          "turn_idx": 6
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_7e1029453194f3201bc6",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_91a74d85951d73e4fa0b",
+          "output": "Transfer successful",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 7
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_967f64cc44b5901e1f3e",
+          "output": null,
+          "text": "###STOP###",
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 8
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": true,
+          "kind": "call",
+          "node_id": "evt_083af60312af66d390a7",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_ebffbd29421e118810c9",
+          "tool_name": "toggle_data",
+          "turn_idx": 8
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_ebffbd29421e118810c9",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_175d393ab78a7b8a627f",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 8
+        }
+      ],
+      "task_id": "tsk_b94f633993fc591ce933",
+      "trace_id": "trc_598be7bbe4d9f112e998"
+    },
+    "packet_id": "pkt_cd613a6a0a0bf7fe9b52",
+    "schema_version": "audittracebench.scenario_first.opaque_split.packet.v0.2",
+    "view": "FullTrace"
+  },
+  "schema_version": "scenario_first.counterfactual.model_auditor.input.v0.1"
+}

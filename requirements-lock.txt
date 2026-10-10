@@ -1,0 +1,11 @@
+# Exact direct dependency versions for the committed benchmark/report artifacts
+# (Python 3.12). Install with:  pip install -r requirements-lock.txt
+# This lock intentionally preserves the Matplotlib version used by the
+# scenario-first disclosure-curve artifacts. It is not the figure lock;
+# use paper/requirements-lock.txt for paper/generate_all_figures.py.
+# The load-bearing benchmark artifacts are CSV/JSON, which do not depend on
+# Matplotlib; its pin preserves the committed benchmark PNG bytes.
+PyYAML==6.0.3
+matplotlib==3.11.0
+numpy==2.4.6
+pytest==9.0.3

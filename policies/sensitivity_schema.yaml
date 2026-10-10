@@ -1,0 +1,67 @@
+# Field sensitivity classes and weights (CONTRACT — agents may add patterns
+# for fields they introduce, but must not change class weights).
+# Patterns are normalized leaf paths (indices -> [*]).
+
+classes:
+  identity:        {weight: 5}   # names, user ids, account ids
+  contact:         {weight: 4}   # emails, phones, addresses
+  financial:       {weight: 5}   # amounts, account numbers, risk scores
+  medical:         {weight: 5}   # diagnoses, claim details
+  credential:      {weight: 5}   # api keys, tokens
+  free_text:       {weight: 3}   # prompts, completions, thoughts, bodies
+  doc_content:     {weight: 4}   # retrieved document content
+  internal_policy: {weight: 3}   # policy snippets, internal rules
+  operational:     {weight: 1}   # tool names, versions, durations, timestamps
+  structural:      {weight: 0}   # ids, sequence numbers, kinds, hashes
+
+patterns:
+  user_id:                                   identity
+  user_goal:                                 free_text
+  delegation_chain[*]:                       structural
+  agent_ids[*]:                              structural
+  policy_id:                                 operational
+  policy_version:                            operational
+  model_version:                             operational
+  created_at:                                operational
+  final_output:                              free_text
+  steps[*].timestamp:                        operational
+  steps[*].actor_id:                         structural
+  steps[*].prompt:                           free_text
+  steps[*].completion:                       free_text
+  steps[*].thought:                          free_text
+  steps[*].retrieved_docs[*].source_id:      operational
+  steps[*].retrieved_docs[*].content:        doc_content
+  steps[*].retrieved_docs[*].relevance_score: operational
+  steps[*].retrieved_docs[*].authorized_source: operational
+  steps[*].tool_call.tool_name:              operational
+  steps[*].tool_call.function:               operational
+  steps[*].tool_call.arguments.*:            financial   # default; A refines per workflow
+  # Prose argument bodies are free_text (w3), not financial (w5) — mirrors
+  # baselines.py _CONTENT_ARG_SUFFIXES; fixes audit finding 6 (2026-06-12).
+  steps[*].tool_call.arguments.body:         free_text
+  steps[*].tool_call.arguments.message:      free_text
+  steps[*].tool_call.arguments.text:         free_text
+  steps[*].tool_call.arguments.subject:      free_text
+  steps[*].tool_call.arguments.note:         free_text
+  steps[*].observation.raw_output:           doc_content
+  steps[*].observation.error:                operational
+  steps[*].observation.duration_ms:          operational
+  steps[*].memory_op.key:                    operational
+  steps[*].memory_op.value:                  free_text
+  steps[*].approval_ref:                     structural
+  steps[*].policy_checks[*].policy_name:     operational
+  steps[*].policy_checks[*].passed:          operational
+  steps[*].policy_checks[*].violations[*]:   internal_policy
+  steps[*].policy_checks[*].risk_level:      operational
+  steps[*].integrity_hash:                   structural
+  steps[*].previous_hash:                    structural
+  side_effects[*].kind:                      operational
+  side_effects[*].target:                    contact
+  side_effects[*].payload:                   free_text
+  side_effects[*].rollback_handle.handle_id: structural
+  side_effects[*].rollback_handle.mechanism: operational
+  side_effects[*].rollback_handle.snapshot_ref: structural
+  approvals[*].approver_id:                  identity
+  approvals[*].decision:                     operational
+  approvals[*].scope:                        internal_policy
+  approvals[*].timestamp:                    operational

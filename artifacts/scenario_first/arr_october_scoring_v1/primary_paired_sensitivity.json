@@ -1,0 +1,166 @@
+{
+  "contrasts": [
+    {
+      "delta": 0.1843772482661371,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 918850357,
+        "reference_replicates": 570344050,
+        "target_replicates": 93947586
+      },
+      "effort": "ultra",
+      "metric": "response_rate",
+      "model_id": "gpt-5.6-sol",
+      "paired_ci_lower": 0.09461527669861003,
+      "paired_ci_upper": 0.28233857449135225,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.09476819476819487,
+      "primary_ci_upper": 0.28070160292382507,
+      "reference_estimate": 0.6674746035857146,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.8518518518518517,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.1843772482661371,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 278547384,
+        "reference_replicates": 505393783,
+        "target_replicates": 3115683416
+      },
+      "effort": "ultra",
+      "metric": "supported_answer_rate",
+      "model_id": "gpt-5.6-sol",
+      "paired_ci_lower": 0.09312210423321543,
+      "paired_ci_upper": 0.2835556958473625,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.09407819289763733,
+      "primary_ci_upper": 0.2832543562404671,
+      "reference_estimate": 0.6674746035857146,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.8518518518518517,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.0921886241330685,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 4134184821,
+        "reference_replicates": 1484544447,
+        "target_replicates": 3102092929
+      },
+      "effort": "ultra",
+      "metric": "selective_utility",
+      "model_id": "gpt-5.6-sol",
+      "paired_ci_lower": 0.04738409738409732,
+      "paired_ci_upper": 0.14046950991395424,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.04685512532734759,
+      "primary_ci_upper": 0.1407202365535699,
+      "reference_estimate": 0.8337373017928574,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.9259259259259259,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.0,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 2682267702,
+        "reference_replicates": 747078711,
+        "target_replicates": 2168160463
+      },
+      "effort": "ultra",
+      "metric": "overclaim_rate_all",
+      "model_id": "gpt-5.6-sol",
+      "paired_ci_lower": 0.0,
+      "paired_ci_upper": 0.0,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.0,
+      "primary_ci_upper": 0.0,
+      "reference_estimate": 0.0,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.0,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.1843772482661371,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 2211366232,
+        "reference_replicates": 3386363549,
+        "target_replicates": 926223567
+      },
+      "effort": "max",
+      "metric": "response_rate",
+      "model_id": "claude-opus-5",
+      "paired_ci_lower": 0.09274074433796656,
+      "paired_ci_upper": 0.28227091067368826,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.09296202768424978,
+      "primary_ci_upper": 0.28188057570002006,
+      "reference_estimate": 0.6674746035857146,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.8518518518518517,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.1435185185185186,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 4257761542,
+        "reference_replicates": 97781795,
+        "target_replicates": 986161399
+      },
+      "effort": "max",
+      "metric": "supported_answer_rate",
+      "model_id": "claude-opus-5",
+      "paired_ci_lower": 0.05555555555555547,
+      "paired_ci_upper": 0.2407407407407407,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.051514863737085956,
+      "primary_ci_upper": 0.2390968445135112,
+      "reference_estimate": 0.6674746035857146,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.8109931221042332,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.05132989438544988,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 2917116167,
+        "reference_replicates": 4225631671,
+        "target_replicates": 4024199038
+      },
+      "effort": "max",
+      "metric": "selective_utility",
+      "model_id": "claude-opus-5",
+      "paired_ci_lower": 0.005750723042389733,
+      "paired_ci_upper": 0.10102394133644128,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.003967173515784611,
+      "primary_ci_upper": 0.10186312016173135,
+      "reference_estimate": 0.8337373017928574,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.8850671961783073,
+      "target_method": "QueryAwareAEP"
+    },
+    {
+      "delta": 0.04085872974761864,
+      "effective_stream_seeds": {
+        "paired_natural_source_clusters": 3844903339,
+        "reference_replicates": 63975857,
+        "target_replicates": 3066663394
+      },
+      "effort": "max",
+      "metric": "overclaim_rate_all",
+      "model_id": "claude-opus-5",
+      "paired_ci_lower": 0.029485740596851707,
+      "paired_ci_upper": 0.053647586980920314,
+      "point_estimate_change": 0.0,
+      "primary_ci_lower": 0.029485740596851707,
+      "primary_ci_upper": 0.053647586980920314,
+      "reference_estimate": 0.0,
+      "reference_method": "MetadataOnly",
+      "target_estimate": 0.04085872974761864,
+      "target_method": "QueryAwareAEP"
+    }
+  ],
+  "old_opus_scores_reused": false,
+  "schema_version": "arr_october_paired_sensitivity_v1"
+}

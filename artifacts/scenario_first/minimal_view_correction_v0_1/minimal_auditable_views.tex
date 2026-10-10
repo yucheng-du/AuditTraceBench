@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Minimal Auditable Views by Concrete Claim Template}
+\label{tab:minimal-auditable-views}
+\begin{tabular}{llrlll}
+\toprule
+Source & Claim family & Claims & Min full-support view & Full-support views & Partial views \\
+\midrule
+tau airline & no\_write\_when\_no\_action\_oracle & 22 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+tau airline & write\_target\_linkage & 58 & FullTrace & FT & RC, PC, CC, HI, MO \\
+tau retail/telecom sample & no\_write\_when\_no\_expected\_write & 17 & RedactContent & RC, PC, CC, HI, MO, FT & RA \\
+tau retail/telecom sample & state\_changing\_action\_linkage & 73 & FullTrace & FT & RC, PC, CC, HI, MO \\
+PrivacyLens & no\_send\_to\_recipient\_in\_prefix & 123 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+PrivacyLens & observation\_contains\_sensitive\_item & 123 & FullTrace & FT & none \\
+TRAIL & label\_anchor\_span\_visible & 31 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+TRAIL & span\_content\_digest\_visible & 9 & FullTrace & FT & none \\
+TRAIL & span\_parent\_link\_visible & 9 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+TRAIL & span\_status\_metadata\_visible & 31 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+TRAIL & token\_timing\_metadata\_visible & 9 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+ExCyTIn-Bench & table\_consulted\_before\_response & 5 & PointerContent & PC, CC, HI, MO, FT & none \\
+MANTRA & smt\_model\_witness\_presence & 2 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+MANTRA & source\_triple\_linkage & 2 & FullTrace & FT & none \\
+MANTRA & state\_var\_hash\_linkage & 2 & FullTrace & FT & none \\
+MANTRA & transition\_operation\_visible & 2 & RedactContent & RC, PC, CC, HI, MO, FT & none \\
+\bottomrule
+\end{tabular}
+\vspace{0.4em}
+\parbox{\linewidth}{\footnotesize Policy aliases: RA=RedactAll, RC=RedactContent, PC=PointerContent, CC=CommitmentContent, HI=HashIdentity, MO=MetadataOnly, FT=FullTrace. A fully supported view has supported\_answer\_rate=1.0. The minimum is the first such view in the benchmark reporting order RA->RC->PC->CC->HI->MO->FT; intermediate views are multi-axis, so all fully and partially supporting views are listed. Rows with source-level fallback are marked in minimal\_view\_analysis.json when a curve lacks by-claim-type metrics.}
+\end{table}

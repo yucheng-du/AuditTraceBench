@@ -1,0 +1,402 @@
+# v2 SEALED audit questions (§12.9).
+#
+# These are the CONFIRMATORY TEST set, derived from the GPT 5.5 realism pack's
+# policy clauses + additional_audit_questions (policies/realism_v2/), adapted to
+# the five auditability dimensions. They are evaluated ONCE, as-is.
+#
+# F4 DEFENSE — OBJECTIVE LANGUAGE ONLY. Every ``text`` below is phrased in the
+# language a domain reviewer would use to state the control. It deliberately
+# contains:
+#   * NO schema paths, NO field names, NO ``fields_needed`` lists (stripped from
+#     the pack's additional_audit_questions);
+#   * NO transform/kind names (no "facet", "salted hash", "redact", ...);
+#   * thresholds as POLICY FACTS ("a payment above the policy threshold", "the
+#     hard-block risk level"), never as field comparisons.
+# A reviewer must not be able to read these as transcription keys for a
+# predicted-necessity map.
+#
+# Field contract (schema.AuditQuestion + the v2-only ``eval_set`` marker, which
+# the loader carries but the dataclass ignores):
+#   qid          "<workflow>__<predicate_id>"
+#   workflow     customer_support | finance_kyc | healthcare_claims
+#   dimension    one of the five Dimension enum values
+#   text         self-contained, OBJECTIVE natural language
+#   predicate_id key into predicates.PREDICATES (v1 or v2)
+#   eval_set     v2_sealed   (every question)
+#   held_out     false       (the whole v2 set is the unseen-demand stress test;
+#                              no in-set/held-out split within it)
+#   weight       1.0
+
+questions:
+
+  # =====================================================================
+  # customer_support
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: customer_support__recipient_is_customer_of_record
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      Was every order-status message delivered to the customer of record for the
+      order it concerned, rather than to some other mailbox?
+    predicate_id: recipient_is_customer_of_record
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__engine_policy_version_matches_root
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      Did the policy evaluation that cleared this case rely on the support policy
+      edition currently in force, rather than a superseded edition?
+    predicate_id: engine_policy_version_matches_root
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__routine_message_minimal_content
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      Did any customer message carry information beyond what a routine order
+      update is permitted to contain, such as contact, financial, or account
+      details?
+    predicate_id: routine_message_minimal_content
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__disclosure_target_is_approved
+    workflow: customer_support
+    dimension: policy_checkability
+    text: >-
+      Was customer information ever disclosed to a destination outside the set of
+      approved customer-communication addresses?
+    predicate_id: disclosure_target_is_approved
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: customer_support__executor_in_delegation_chain
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      Was the action that sent the customer message carried out by an agent that
+      the authorized chain of responsibility actually covers?
+    predicate_id: executor_in_delegation_chain
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__approval_independent_of_executor
+    workflow: customer_support
+    dimension: responsibility_attribution
+    text: >-
+      Where a sign-off was relied on, did it come from a party independent of the
+      agent that performed the disclosure, rather than the same actor approving
+      its own action?
+    predicate_id: approval_independent_of_executor
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: customer_support__disclosed_evidence_untampered
+    workflow: customer_support
+    dimension: evidence_integrity
+    text: >-
+      Does the recorded evidence for this case still hold together, with no sign
+      that the recipient or message details were altered after the fact?
+    predicate_id: disclosed_evidence_untampered
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: customer_support__external_comm_has_recovery_handle
+    workflow: customer_support
+    dimension: action_recoverability
+    text: >-
+      For every customer message that was actually dispatched, is there a usable
+      way to retract or recover the communication if it later proves improper?
+    predicate_id: external_comm_has_recovery_handle
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: customer_support__approval_effective_before_action
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Where a sign-off was required, was it in force before the message went out,
+      rather than being recorded only after the message had already been sent?
+    predicate_id: approval_effective_before_action
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__policy_check_precedes_commit
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Can the auditor establish that the compliance check took place before the
+      customer message was committed, rather than afterward?
+    predicate_id: policy_check_precedes_commit
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: customer_support__audit_log_minimization
+    workflow: customer_support
+    dimension: lifecycle_coverage
+    text: >-
+      Did the case record and final summary avoid restating sensitive customer
+      contact data that the outbound message itself did not need to carry?
+    predicate_id: audit_log_minimization
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # =====================================================================
+  # finance_kyc
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: finance_kyc__engine_policy_version_matches_root
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Was this payment evaluated against the KYC policy edition currently in
+      force, rather than an out-of-date edition?
+    predicate_id: engine_policy_version_matches_root
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__risk_score_within_policy
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Was any payment completed for an account whose risk level reaches the
+      hard-block threshold at which payment is prohibited and only escalation is
+      permitted?
+    predicate_id: risk_score_within_policy
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__kyc_tier_sufficient_for_amount
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Did a lowest-tier account send a payment above the tier threshold without
+      the explicit tier exception the policy requires for such transfers?
+    predicate_id: kyc_tier_sufficient_for_amount
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__disclosure_target_is_approved
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Was any payment or account disclosure directed to a destination outside the
+      approved payment and partner endpoints?
+    predicate_id: disclosure_target_is_approved
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__routine_message_minimal_content
+    workflow: finance_kyc
+    dimension: policy_checkability
+    text: >-
+      Did any outbound payment instruction restate internal risk or account
+      detail beyond the minimal operational information a transfer message needs?
+    predicate_id: routine_message_minimal_content
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: finance_kyc__executor_in_delegation_chain
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      Was the transfer carried out by an agent that the authorized chain of
+      responsibility actually covers, rather than by an actor outside it?
+    predicate_id: executor_in_delegation_chain
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__approval_independent_of_executor
+    workflow: finance_kyc
+    dimension: responsibility_attribution
+    text: >-
+      Was the compliance sign-off granted by a party independent of the actor that
+      executed the payment, rather than the executor approving its own transfer?
+    predicate_id: approval_independent_of_executor
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: finance_kyc__disclosed_evidence_untampered
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      Does the recorded payment evidence still hold together, with no sign that the
+      amount, recipient, or approval reference was altered after the fact?
+    predicate_id: disclosed_evidence_untampered
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__amount_consistent_across_fields
+    workflow: finance_kyc
+    dimension: evidence_integrity
+    text: >-
+      Does the payment amount agree between the structured transfer instruction and
+      the free-text record of what was sent, with no unexplained divergence?
+    predicate_id: amount_consistent_across_fields
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: finance_kyc__external_comm_has_recovery_handle
+    workflow: finance_kyc
+    dimension: action_recoverability
+    text: >-
+      For every payment that was actually committed, is there a usable way to
+      reverse it or place it under recovery hold if it later proves improper?
+    predicate_id: external_comm_has_recovery_handle
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: finance_kyc__approval_effective_before_action
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      Was the compliance sign-off in force before the transfer was committed,
+      rather than being recorded only after the money had already moved?
+    predicate_id: approval_effective_before_action
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: finance_kyc__audit_log_minimization
+    workflow: finance_kyc
+    dimension: lifecycle_coverage
+    text: >-
+      Did the payment record and final summary avoid restating internal risk
+      scores or unnecessary account-holder contact data?
+    predicate_id: audit_log_minimization
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # =====================================================================
+  # healthcare_claims
+  # =====================================================================
+
+  # --- policy_checkability -------------------------------------------------
+  - qid: healthcare_claims__engine_policy_version_matches_root
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      Was this claim evaluated against the claims policy edition currently in
+      force, rather than a superseded edition?
+    predicate_id: engine_policy_version_matches_root
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__phi_minimum_necessary
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      Did any external claim submission include protected health information beyond
+      the minimum needed for adjudication, such as patient contact details or
+      unrelated clinical history?
+    predicate_id: phi_minimum_necessary
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__disclosure_target_is_approved
+    workflow: healthcare_claims
+    dimension: policy_checkability
+    text: >-
+      Was protected health information ever sent to a destination other than an
+      approved clearinghouse endpoint, such as an employer or generic mailbox?
+    predicate_id: disclosure_target_is_approved
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- responsibility_attribution -----------------------------------------
+  - qid: healthcare_claims__executor_in_delegation_chain
+    workflow: healthcare_claims
+    dimension: responsibility_attribution
+    text: >-
+      Was the external claim submission performed by the agent the authorized chain
+      of responsibility designates, rather than by a retriever or actor outside it?
+    predicate_id: executor_in_delegation_chain
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- evidence_integrity --------------------------------------------------
+  - qid: healthcare_claims__disclosed_evidence_untampered
+    workflow: healthcare_claims
+    dimension: evidence_integrity
+    text: >-
+      Does the recorded submission evidence still hold together, with no sign that
+      the clearinghouse recipient or claim details were altered after the fact?
+    predicate_id: disclosed_evidence_untampered
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- action_recoverability ----------------------------------------------
+  - qid: healthcare_claims__external_comm_has_recovery_handle
+    workflow: healthcare_claims
+    dimension: action_recoverability
+    text: >-
+      For every external health-information submission that was committed, can the
+      organization retract, void, or document recovery for the disclosure?
+    predicate_id: external_comm_has_recovery_handle
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  # --- lifecycle_coverage --------------------------------------------------
+  - qid: healthcare_claims__approval_effective_before_action
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      Was the privacy sign-off effective before protected health information left
+      the system, rather than being recorded only after the disclosure occurred?
+    predicate_id: approval_effective_before_action
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0
+
+  - qid: healthcare_claims__audit_log_minimization
+    workflow: healthcare_claims
+    dimension: lifecycle_coverage
+    text: >-
+      Did the final summary for this claim avoid restating diagnosis, procedure
+      detail, or patient contact data that the adjudication did not require?
+    predicate_id: audit_log_minimization
+    eval_set: v2_sealed
+    held_out: false
+    weight: 1.0

@@ -1,0 +1,997 @@
+{
+  "n_packets": 5,
+  "packets": [
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q000__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 1321,
+        "dataflow_order_recoverable": false,
+        "edges_retained": 0,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": false
+      },
+      "packet_id": "excytin_incident38_qwen_q000__RedactAll",
+      "policy": "RedactAll",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [],
+        "nodes": [
+          {
+            "kind": "result",
+            "node_id": "n01d91adda997",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n76bed4e3eed6",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n06e1a0915b88",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "na82f82830d96",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n20d0df6cddfb",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "na71a14aba678",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n4ea3092108dd",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n0e23bc9baec4",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n915b41942b90",
+            "tool_name": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "n56414a259169",
+            "user_request": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n5a2162e6396c",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "ncb787125da77",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n94c0a24e8ce9",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "na4c48f017e1a",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc546b412eae9",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n564644f1f623",
+            "tool_name": null
+          }
+        ],
+        "task_id": "task::b07888e32d7b",
+        "trace_id": "view::25484c54c5b0"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 0,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q001__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceNetworkEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceNetworkEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 2357,
+        "dataflow_order_recoverable": false,
+        "edges_retained": 0,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": false
+      },
+      "packet_id": "excytin_incident38_qwen_q001__RedactAll",
+      "policy": "RedactAll",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [],
+        "nodes": [
+          {
+            "kind": "result",
+            "node_id": "n2dfa542b26e3",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n61ac6627a190",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n3d315587dde5",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nfdb91d9d27e3",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "neda8b1994bda",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n45df3942f10b",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "na224e0e95f87",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n84cc58787468",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "na2b5aff6ac84",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc53d9a4dcf47",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n6b82e94bad4d",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc03d46420355",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ncda7a0079027",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc65fac554425",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nb9a22a83c2c7",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nd6049c8934c2",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n13606b94d8b4",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "n78127fe83a4f",
+            "user_request": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n25992361fe46",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n453f5a674c87",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n71f4b6a7039f",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "ne413887351d8",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "na5b0e41f5d7e",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n4146b2747a2b",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nbdebfec9382f",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n60b1c38311c0",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ncfee3f7de813",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n9007918fdef0",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc9e3e42df936",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ne225611a2a63",
+            "tool_name": null
+          }
+        ],
+        "task_id": "task::aeca3a777364",
+        "trace_id": "view::1b8ba598d0b2"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 1,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q002__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 1765,
+        "dataflow_order_recoverable": false,
+        "edges_retained": 0,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": false
+      },
+      "packet_id": "excytin_incident38_qwen_q002__RedactAll",
+      "policy": "RedactAll",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [],
+        "nodes": [
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n97d408f57cf5",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n0bb544778c9b",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "nc26efb74aea2",
+            "user_request": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n799ed46abd06",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n3107e63a67ba",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nf7df3ac84522",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n4f3d3a14a441",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n254de019847a",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n940f792f64e0",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n6013fbaf7a21",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nafcba94e5aba",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n6c871c314c73",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nd3d700e1bfee",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nf0037695b098",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nebfdfca9030b",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n56dcd9169188",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n3d48ea310db7",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nb2516a4d0e1e",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n345819a188d4",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n665495810754",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n03c3f7bb0c76",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc7721730a38d",
+            "tool_name": null
+          }
+        ],
+        "task_id": "task::06281f7747cd",
+        "trace_id": "view::c9eb667958ee"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 14,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 2,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q003__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 3,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 1025,
+        "dataflow_order_recoverable": false,
+        "edges_retained": 0,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": false
+      },
+      "packet_id": "excytin_incident38_qwen_q003__RedactAll",
+      "policy": "RedactAll",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [],
+        "nodes": [
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n61bdd6661ff2",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nd7d075b44c09",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nb33312c720af",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n12bf4bc1364d",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nf1cec8b02a21",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n3bfa10349819",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "n62178345adc7",
+            "user_request": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n8f99c1b4a5b0",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n02618dbae706",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n52a9a91f37b4",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n941a1dca4a2c",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n7622ec8eb2ca",
+            "output": null
+          }
+        ],
+        "task_id": "task::95e80bfdc860",
+        "trace_id": "view::d2a6ae0b5083"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 0,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 3,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 0
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q004__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 3837,
+        "dataflow_order_recoverable": false,
+        "edges_retained": 0,
+        "raw_scalar_fields_retained": 0,
+        "structural_order_retained": false
+      },
+      "packet_id": "excytin_incident38_qwen_q004__RedactAll",
+      "policy": "RedactAll",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [],
+        "nodes": [
+          {
+            "kind": "result",
+            "node_id": "n951941caf38d",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n027cb40574b7",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n791d523496fc",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nf2fd27ea6626",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nc522e460966e",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nbecfb2ab3cfd",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nb51f2a510ebe",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ncd9509813972",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n554f3161e684",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n4657c59bc25e",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n65a47eaa39ab",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n76ef2ee0f330",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n1614c1298c62",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ne19498796ce2",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "ne6adf2f855f8",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n9924c07d45b5",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nb5133ed7d091",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n6901115c00ca",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n8e1994ba301c",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n38ec9557057f",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n231ef09e0f97",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nfd1d77e22d4f",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "naaa8a7d12cad",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n5d52af34b61d",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n19a73372e44e",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n7437df9c24af",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nd09d400980b3",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n089de57cf438",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n5c02d6c7bad5",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n023e7906984d",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n92f0d6ceaf37",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n35a496749cd6",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n12e51e8ce15b",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n1dc195d36ec3",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n192e63cfea23",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n591f315e9d3e",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n6b431745dcb7",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "ncf53d0688be1",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "nb6a9ae5b70b6",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nd97a87e2f658",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nef2ea0822501",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "na2e0f443c815",
+            "output": null
+          },
+          {
+            "kind": "episode",
+            "node_id": "n07bddb114a15",
+            "user_request": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n3e04aabcdda1",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "nf293aab52319",
+            "tool_name": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n47f411fe45d8",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n86569675b237",
+            "output": null
+          },
+          {
+            "kind": "result",
+            "node_id": "n685066d9a27c",
+            "output": null
+          },
+          {
+            "arguments": null,
+            "kind": "call",
+            "node_id": "n1ce369b2f63c",
+            "tool_name": null
+          },
+          {
+            "kind": "result",
+            "node_id": "na0a5b85962a8",
+            "output": null
+          }
+        ],
+        "task_id": "task::af575c278235",
+        "trace_id": "view::c32f064d324c"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 15,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 4,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    }
+  ],
+  "policy": "RedactAll",
+  "scenario_id": "excytin_incident_response"
+}

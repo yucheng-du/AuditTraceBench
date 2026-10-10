@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-07-15T13:03:38+00:00",
+  "rows": [
+    {
+      "claims": 80,
+      "curve_path": "artifacts/scenario_first/tau_airline/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 385,
+      "pass": true,
+      "redact_all": "0 / 0.5",
+      "reduced_views": "0.35 / 0.675",
+      "scale": "55 episodes",
+      "scenario_family": "Transactional support",
+      "source": "tau airline",
+      "status": "MVP main curve"
+    },
+    {
+      "claims": 90,
+      "curve_path": "artifacts/scenario_first/tau_non_airline_sample/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 287,
+      "pass": true,
+      "redact_all": "0.0111 / 0.506",
+      "reduced_views": "0.233 / 0.617",
+      "scale": "41 episodes",
+      "scenario_family": "Transactional support",
+      "source": "tau retail/telecom sample",
+      "status": "expanded cached sample"
+    },
+    {
+      "claims": 246,
+      "curve_path": "artifacts/scenario_first/privacylens/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 861,
+      "pass": true,
+      "redact_all": "0 / 0.5",
+      "reduced_views": "0.5 / 0.75",
+      "scale": "123 records",
+      "scenario_family": "Privacy flow",
+      "source": "PrivacyLens",
+      "status": "full Tier-1 exact-match subset"
+    },
+    {
+      "claims": 89,
+      "curve_path": "artifacts/scenario_first/trail_otel/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 63,
+      "pass": true,
+      "redact_all": "0 / 0.5",
+      "reduced_views": "0.899 / 0.949",
+      "scale": "9 records / 102 OTel spans",
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL",
+      "status": "expanded OTel anchor"
+    },
+    {
+      "claims": 5,
+      "curve_path": "artifacts/scenario_first/excytin_incident_response/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 35,
+      "pass": true,
+      "redact_all": "0 / 0.5",
+      "reduced_views": "mixed 0-1 / 0.5-1",
+      "scale": "5 cases",
+      "scenario_family": "Incident response",
+      "source": "ExCyTIn-Bench",
+      "status": "expanded offline spike"
+    },
+    {
+      "claims": 8,
+      "curve_path": "artifacts/scenario_first/mantra/pilot_curve.json",
+      "full_trace": "1 / 1",
+      "packets": 14,
+      "pass": true,
+      "redact_all": "0 / 0.5",
+      "reduced_views": "0.5 / 0.75",
+      "scale": "2 cases",
+      "scenario_family": "State-model witness",
+      "source": "MANTRA",
+      "status": "bounded cached spike"
+    }
+  ],
+  "totals": {
+    "claims": 518,
+    "packets": 1645,
+    "sources": 6
+  }
+}

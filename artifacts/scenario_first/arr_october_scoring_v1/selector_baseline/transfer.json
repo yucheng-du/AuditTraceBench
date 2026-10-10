@@ -1,0 +1,367 @@
+{
+  "by_budget": [
+    {
+      "budget_fraction": 1.0,
+      "budget_label": "metadata_cap",
+      "design_source_score": {
+        "all_configs_on_design_source": [
+          {
+            "config": {
+              "label": "ngram_cosine.n3.tw1",
+              "ngram_size": 3,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n3.tw3",
+              "ngram_size": 3,
+              "target_weight": 3,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n4.tw1",
+              "ngram_size": 4,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.3958333333333333
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n5.tw1",
+              "ngram_size": 5,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.3958333333333333
+          },
+          {
+            "config": {
+              "label": "bm25.tw1",
+              "ngram_size": null,
+              "target_weight": 1,
+              "variant": "bm25"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "bm25.tw3",
+              "ngram_size": null,
+              "target_weight": 3,
+              "variant": "bm25"
+            },
+            "lexical_supported": 0.2916666666666667
+          }
+        ],
+        "config": {
+          "label": "ngram_cosine.n4.tw1",
+          "ngram_size": 4,
+          "target_weight": 1,
+          "variant": "ngram_cosine"
+        },
+        "design_advantage_vs_query_agnostic": -0.22916666666666669,
+        "design_advantage_vs_seeded_random": 0.3680555555555555,
+        "lexical_supported": 0.3958333333333333
+      },
+      "held_out": [
+        {
+          "fraction_recovered_vs_query_agnostic": -6.999999999999997,
+          "fraction_recovered_vs_seeded_random": 0.19999999999999998,
+          "lexical": 0.1111111111111111,
+          "lexical_minus_query_agnostic": -0.3888888888888889,
+          "lexical_minus_seeded_random": 0.1111111111111111,
+          "query_agnostic": 0.5,
+          "query_aware": 0.5555555555555556,
+          "seeded_random": 0.0,
+          "source": "privacylens"
+        },
+        {
+          "fraction_recovered_vs_query_agnostic": 0.3828023828023828,
+          "fraction_recovered_vs_seeded_random": 0.3647366176156963,
+          "lexical": 0.3828023828023828,
+          "lexical_minus_query_agnostic": 0.3828023828023828,
+          "lexical_minus_seeded_random": 0.35436415436415436,
+          "query_agnostic": 0.0,
+          "query_aware": 1.0,
+          "seeded_random": 0.02843822843822844,
+          "source": "trail"
+        }
+      ],
+      "held_out_pooled": {
+        "fraction_recovered_vs_query_agnostic": -0.005766163660900488,
+        "fraction_recovered_vs_seeded_random": 0.30480648553305517,
+        "lexical": 0.24695674695674696,
+        "query_agnostic": 0.25,
+        "query_aware": 0.7777777777777778,
+        "seeded_random": 0.01421911421911422
+      },
+      "transfer_gap": [
+        {
+          "source": "privacylens",
+          "source_local_best_lexical": 0.1111111111111111,
+          "transfer_gap": 0.0,
+          "transferred_config_lexical": 0.1111111111111111
+        },
+        {
+          "source": "trail",
+          "source_local_best_lexical": 0.4153500820167487,
+          "transfer_gap": 0.0325476992143659,
+          "transferred_config_lexical": 0.3828023828023828
+        }
+      ]
+    },
+    {
+      "budget_fraction": 0.5,
+      "budget_label": "optional_capacity_050pct",
+      "design_source_score": {
+        "all_configs_on_design_source": [
+          {
+            "config": {
+              "label": "ngram_cosine.n3.tw1",
+              "ngram_size": 3,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n3.tw3",
+              "ngram_size": 3,
+              "target_weight": 3,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n4.tw1",
+              "ngram_size": 4,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.3958333333333333
+          },
+          {
+            "config": {
+              "label": "ngram_cosine.n5.tw1",
+              "ngram_size": 5,
+              "target_weight": 1,
+              "variant": "ngram_cosine"
+            },
+            "lexical_supported": 0.3958333333333333
+          },
+          {
+            "config": {
+              "label": "bm25.tw1",
+              "ngram_size": null,
+              "target_weight": 1,
+              "variant": "bm25"
+            },
+            "lexical_supported": 0.2916666666666667
+          },
+          {
+            "config": {
+              "label": "bm25.tw3",
+              "ngram_size": null,
+              "target_weight": 3,
+              "variant": "bm25"
+            },
+            "lexical_supported": 0.2916666666666667
+          }
+        ],
+        "config": {
+          "label": "ngram_cosine.n4.tw1",
+          "ngram_size": 4,
+          "target_weight": 1,
+          "variant": "ngram_cosine"
+        },
+        "design_advantage_vs_query_agnostic": -0.22916666666666669,
+        "design_advantage_vs_seeded_random": 0.3680555555555555,
+        "lexical_supported": 0.3958333333333333
+      },
+      "held_out": [
+        {
+          "fraction_recovered_vs_query_agnostic": null,
+          "fraction_recovered_vs_seeded_random": 0.1111111111111111,
+          "lexical": 0.05555555555555555,
+          "lexical_minus_query_agnostic": -0.4444444444444444,
+          "lexical_minus_seeded_random": 0.05555555555555555,
+          "query_agnostic": 0.5,
+          "query_aware": 0.5,
+          "seeded_random": 0.0,
+          "source": "privacylens"
+        },
+        {
+          "fraction_recovered_vs_query_agnostic": 0.3828023828023828,
+          "fraction_recovered_vs_seeded_random": 0.3647366176156963,
+          "lexical": 0.3828023828023828,
+          "lexical_minus_query_agnostic": 0.3828023828023828,
+          "lexical_minus_seeded_random": 0.35436415436415436,
+          "query_agnostic": 0.0,
+          "query_aware": 1.0,
+          "seeded_random": 0.02843822843822844,
+          "source": "trail"
+        }
+      ],
+      "held_out_pooled": {
+        "fraction_recovered_vs_query_agnostic": -0.06164206164206165,
+        "fraction_recovered_vs_seeded_random": 0.2785609940686766,
+        "lexical": 0.21917896917896917,
+        "query_agnostic": 0.25,
+        "query_aware": 0.75,
+        "seeded_random": 0.01421911421911422
+      },
+      "transfer_gap": [
+        {
+          "source": "privacylens",
+          "source_local_best_lexical": 0.05555555555555555,
+          "transfer_gap": 0.0,
+          "transferred_config_lexical": 0.05555555555555555
+        },
+        {
+          "source": "trail",
+          "source_local_best_lexical": 0.4153500820167487,
+          "transfer_gap": 0.0325476992143659,
+          "transferred_config_lexical": 0.3828023828023828
+        }
+      ]
+    }
+  ],
+  "code_sha256": {
+    "audittracebench/scenario_first/aep_bridge_reference.py": "4be627194eb65a7d93a8a591953aa5a73d5590015ff720e3e1cd75a93ec92499",
+    "audittracebench/scenario_first/aep_frontier.py": "e96daa5597df8643dcbab50c9505e588b317030f1484a9f65203bbe6a063dc03",
+    "audittracebench/scenario_first/aep_packet_exposure.py": "3cad0a22ecc27b247f3361901d30feb504cc2d10b0c66056b5a4624f928753de",
+    "audittracebench/scenario_first/metrics.py": "818195bc59c4c0cd06c5952e0fe3f2d7f5a7dbf70c3bc241774b9f0732e135ed",
+    "audittracebench/scenario_first/privacylens.py": "6633bf1a229c3e7016e20a7eb740618ff29c4b2aba45c1787a1fc1ef61644469",
+    "audittracebench/scenario_first/query_signal_control.py": "e0f5a9f28c1fd644bb0026cdfea4cc9a00a13807c5b30f75f9f758105f71aea2",
+    "audittracebench/scenario_first/selector_baselines.py": "f863cf8b64e914bd5bbfcc752a0bb27a054b1c7265d858a17f6e62684d9cfa8c",
+    "audittracebench/scenario_first/statistics.py": "d30a44af64c3a6ddeb38b5354156bc2e3c4e0cec2aed9b0b0586eaae50a5bb59",
+    "audittracebench/scenario_first/support_contract_v0_2.py": "4b1e11bc6aa59390d1e3f4c2602315dddfc89d5860b956ab5bc672ab8cf1b091",
+    "audittracebench/scenario_first/tau_airline.py": "1b77db77f64882c9a92cc3046a5aa4c8459403c959141df560e544dcb83ec826",
+    "audittracebench/scenario_first/trail.py": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51",
+    "experiments/analyze_core_baseline_real_auditor.py": "f2bed0c94b148d123b9bacb66448d6087793f9c2b435d5934770bd38084cd6de",
+    "experiments/analyze_primary_paired_sensitivity_v0_1.py": "7ef375e2bfde5f832d74e4e52cda221581a2f1123e95b84c15a04528e3aeaf79",
+    "experiments/analyze_real_auditor_replicates_v0_2.py": "ae37c7c0cbe1b67d1983057f5ddfd02372c074cf70174b611cd67308032174b9",
+    "experiments/build_core_results_table.py": "727cf75c591834ae901cc0a56278a2b71ed13baeb3202c84bba847221511344d",
+    "experiments/recompute_arr_october_scoring.py": "4bebdb4ff0a1b84c3229baa0907aa24671acfc620ced83bfab116fbeda5da78d",
+    "experiments/run_query_signal_sensitivity.py": "9b5df81651d83b8e0d22eca5fdfeebc1ca9a63a447aa14c9173a196ee8737872",
+    "experiments/run_scenario_first_aep_frontier.py": "14896181e9d15232c04b31f7acfb4081bcc4932d4c0c305e473a653092547f7b",
+    "experiments/run_scenario_first_selector_baseline.py": "6e62147aee07ae4d3a2acb81da9d9480d18b8fc81659fdcf4d3b9a03b1987650",
+    "experiments/score_counterfactual_model_auditor_sample.py": "19bc9b488c35e06f6f0effdd12802cb6bc578385a96a50a160a9022912d5412d"
+  },
+  "design": {
+    "budgets": [
+      1.0,
+      0.5
+    ],
+    "design_objective": "maximize lexical supported_answer_rate macro on the design source, then freeze the config and evaluate the held-out sources",
+    "design_source": "tau_airline",
+    "external_model_called_by_this_script": false,
+    "grid": [
+      {
+        "label": "ngram_cosine.n3.tw1",
+        "ngram_size": 3,
+        "target_weight": 1,
+        "variant": "ngram_cosine"
+      },
+      {
+        "label": "ngram_cosine.n3.tw3",
+        "ngram_size": 3,
+        "target_weight": 3,
+        "variant": "ngram_cosine"
+      },
+      {
+        "label": "ngram_cosine.n4.tw1",
+        "ngram_size": 4,
+        "target_weight": 1,
+        "variant": "ngram_cosine"
+      },
+      {
+        "label": "ngram_cosine.n5.tw1",
+        "ngram_size": 5,
+        "target_weight": 1,
+        "variant": "ngram_cosine"
+      },
+      {
+        "label": "bm25.tw1",
+        "ngram_size": null,
+        "target_weight": 1,
+        "variant": "bm25"
+      },
+      {
+        "label": "bm25.tw3",
+        "ngram_size": null,
+        "target_weight": 3,
+        "variant": "bm25"
+      }
+    ],
+    "held_out_sources": [
+      "privacylens",
+      "trail"
+    ],
+    "metric": "supported_answer_rate"
+  },
+  "input_lock": {
+    "aep_handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "aep_manifest_sha256": "ff680c9716ccd26ec26beffd40b42a06ae64f1d9c054f767970234c9c9022ac2",
+    "aep_root": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap",
+    "aep_source_sample_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "counts": {
+      "by_source": {
+        "privacylens": 9,
+        "tau_airline": 12,
+        "trail": 9
+      },
+      "claims": 125,
+      "clusters": 30,
+      "units": 30
+    },
+    "sample_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "sample_manifest_sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83",
+    "sample_public_validation": {
+      "batches_checked": 21,
+      "files_checked": 43,
+      "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+      "issues": [],
+      "packets_checked": 210,
+      "pass": true,
+      "recorded_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef"
+    },
+    "sample_root": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30",
+    "scorer_private_context_commitment": {
+      "private_values_serialized": false,
+      "selected_context_rows_sha256": "155653dc10f1790d63d8d5a2d34d40cdbbda1fb526f24d8b3887a72646697122",
+      "selected_rows": 30,
+      "sources": [
+        {
+          "selected_rows": 12,
+          "source": "tau_airline"
+        },
+        {
+          "selected_rows": 9,
+          "source": "privacylens"
+        },
+        {
+          "selected_rows": 9,
+          "source": "trail"
+        }
+      ]
+    }
+  },
+  "mode": "transfer",
+  "new_model_calls": 0,
+  "original_design_date": "2026-07-20",
+  "private_rows_serialized": false,
+  "run_date": "2026-10-08",
+  "schema_version": "scenario_first_selector_baseline_v0.1",
+  "scoring_revision": "arr_october_2026_10_08_v1",
+  "status": "complete"
+}

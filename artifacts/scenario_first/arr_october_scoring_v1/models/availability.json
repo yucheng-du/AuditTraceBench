@@ -1,0 +1,18 @@
+{
+  "missing_raw": [
+    {
+      "block": "primary",
+      "model_id": "claude-opus-5",
+      "note": "Latest-harness Opus 5 private responses unavailable; historical Opus 4.8 below is a separate model and cannot substitute.",
+      "status": "unavailable_raw"
+    },
+    {
+      "block": "core",
+      "model_id": "claude-opus-5",
+      "note": "Latest-harness Opus 5 private responses unavailable; new execution must have an independent run identity.",
+      "status": "unavailable_raw"
+    }
+  ],
+  "new_model_calls": 0,
+  "raw_preserved": true
+}

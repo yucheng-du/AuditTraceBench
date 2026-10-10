@@ -1,0 +1,2447 @@
+{
+  "n_packets": 5,
+  "packets": [
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q000__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 4094,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 22,
+        "raw_scalar_fields_retained": 8,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q000__CommitmentContent",
+      "policy": "CommitmentContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n7de666a1d256",
+            "rel": "returns",
+            "src": "ncc5d5226b699"
+          },
+          {
+            "dst": "ncc5d5226b699",
+            "rel": "next",
+            "src": "nef07ee75c6ae"
+          },
+          {
+            "dst": "n7de666a1d256",
+            "rel": "next",
+            "src": "ncc5d5226b699"
+          },
+          {
+            "dst": "n70fe4e7e5ea9",
+            "rel": "returns",
+            "src": "n79e8b3c23dd0"
+          },
+          {
+            "dst": "n79e8b3c23dd0",
+            "rel": "next",
+            "src": "n7de666a1d256"
+          },
+          {
+            "dst": "n70fe4e7e5ea9",
+            "rel": "next",
+            "src": "n79e8b3c23dd0"
+          },
+          {
+            "dst": "n0a6864db24d9",
+            "rel": "returns",
+            "src": "nf19aade7bd00"
+          },
+          {
+            "dst": "nf19aade7bd00",
+            "rel": "next",
+            "src": "n70fe4e7e5ea9"
+          },
+          {
+            "dst": "n0a6864db24d9",
+            "rel": "next",
+            "src": "nf19aade7bd00"
+          },
+          {
+            "dst": "n9e26c195a231",
+            "rel": "returns",
+            "src": "n90dc3a5311b8"
+          },
+          {
+            "dst": "n90dc3a5311b8",
+            "rel": "next",
+            "src": "n0a6864db24d9"
+          },
+          {
+            "dst": "n9e26c195a231",
+            "rel": "next",
+            "src": "n90dc3a5311b8"
+          },
+          {
+            "dst": "nd9c88900e9a2",
+            "rel": "returns",
+            "src": "n27546d685c3d"
+          },
+          {
+            "dst": "n27546d685c3d",
+            "rel": "next",
+            "src": "n9e26c195a231"
+          },
+          {
+            "dst": "nd9c88900e9a2",
+            "rel": "next",
+            "src": "n27546d685c3d"
+          },
+          {
+            "dst": "ne90a9f3492e1",
+            "rel": "returns",
+            "src": "n99b4cc379725"
+          },
+          {
+            "dst": "n99b4cc379725",
+            "rel": "next",
+            "src": "nd9c88900e9a2"
+          },
+          {
+            "dst": "ne90a9f3492e1",
+            "rel": "next",
+            "src": "n99b4cc379725"
+          },
+          {
+            "dst": "nea6fd9f6dd5d",
+            "rel": "returns",
+            "src": "n06bd33f6eb9b"
+          },
+          {
+            "dst": "n06bd33f6eb9b",
+            "rel": "next",
+            "src": "ne90a9f3492e1"
+          },
+          {
+            "dst": "nea6fd9f6dd5d",
+            "rel": "next",
+            "src": "n06bd33f6eb9b"
+          },
+          {
+            "dst": "n2807e307aa45",
+            "rel": "next",
+            "src": "nea6fd9f6dd5d"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "nef07ee75c6ae",
+            "turn_idx": 0,
+            "user_request": {
+              "_commitment": "f30ffdf2b8c9546b"
+            }
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "b564a3255b54f011"
+            },
+            "kind": "call",
+            "node_id": "ncc5d5226b699",
+            "tool_name": "schema::show_tables",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n7de666a1d256",
+            "output": {
+              "_commitment": "4619c7560d85d1da"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "ac1f0c1c400b28f7"
+            },
+            "kind": "call",
+            "node_id": "n79e8b3c23dd0",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n70fe4e7e5ea9",
+            "output": {
+              "_commitment": "7495243607f444aa"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "8407b1d2c1bd9952"
+            },
+            "kind": "call",
+            "node_id": "nf19aade7bd00",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n0a6864db24d9",
+            "output": {
+              "_commitment": "69904cbbe7efff2a"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "07567119770b6257"
+            },
+            "kind": "call",
+            "node_id": "n90dc3a5311b8",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n9e26c195a231",
+            "output": {
+              "_commitment": "69904cbbe7efff2a"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "3b7cf059da77bf2e"
+            },
+            "kind": "call",
+            "node_id": "n27546d685c3d",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd9c88900e9a2",
+            "output": {
+              "_commitment": "a723dbd031cf876b"
+            },
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "ea756e9ef9e9ff03"
+            },
+            "kind": "call",
+            "node_id": "n99b4cc379725",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ne90a9f3492e1",
+            "output": {
+              "_commitment": "69904cbbe7efff2a"
+            },
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "2158a450b300775a"
+            },
+            "kind": "call",
+            "node_id": "n06bd33f6eb9b",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nea6fd9f6dd5d",
+            "output": {
+              "_commitment": "69904cbbe7efff2a"
+            },
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent",
+            "arguments": {
+              "_commitment": "e9227ca2ae2017c2"
+            },
+            "kind": "call",
+            "node_id": "n2807e307aa45",
+            "tool_name": "final_response",
+            "turn_idx": 17
+          }
+        ],
+        "task_id": "task::0f932e4f7798",
+        "trace_id": "view::fb2a7894b7a5"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 0,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q001__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceNetworkEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceNetworkEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 7674,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 43,
+        "raw_scalar_fields_retained": 15,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q001__CommitmentContent",
+      "policy": "CommitmentContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n529f0915b71b",
+            "rel": "returns",
+            "src": "n6f4679eb3afb"
+          },
+          {
+            "dst": "n6f4679eb3afb",
+            "rel": "next",
+            "src": "n2f6f9b9f3308"
+          },
+          {
+            "dst": "n529f0915b71b",
+            "rel": "next",
+            "src": "n6f4679eb3afb"
+          },
+          {
+            "dst": "n083e15df5b39",
+            "rel": "returns",
+            "src": "ndd6a2edc51cf"
+          },
+          {
+            "dst": "ndd6a2edc51cf",
+            "rel": "next",
+            "src": "n529f0915b71b"
+          },
+          {
+            "dst": "n083e15df5b39",
+            "rel": "next",
+            "src": "ndd6a2edc51cf"
+          },
+          {
+            "dst": "n2a315bb9c453",
+            "rel": "returns",
+            "src": "n2670d1a763be"
+          },
+          {
+            "dst": "n2670d1a763be",
+            "rel": "next",
+            "src": "n083e15df5b39"
+          },
+          {
+            "dst": "n2a315bb9c453",
+            "rel": "next",
+            "src": "n2670d1a763be"
+          },
+          {
+            "dst": "nf9ae680bfb3f",
+            "rel": "returns",
+            "src": "nae9bf6d83d21"
+          },
+          {
+            "dst": "nae9bf6d83d21",
+            "rel": "next",
+            "src": "n2a315bb9c453"
+          },
+          {
+            "dst": "nf9ae680bfb3f",
+            "rel": "next",
+            "src": "nae9bf6d83d21"
+          },
+          {
+            "dst": "nda806ccf4c9d",
+            "rel": "returns",
+            "src": "nbcadffa805e9"
+          },
+          {
+            "dst": "nbcadffa805e9",
+            "rel": "next",
+            "src": "nf9ae680bfb3f"
+          },
+          {
+            "dst": "nda806ccf4c9d",
+            "rel": "next",
+            "src": "nbcadffa805e9"
+          },
+          {
+            "dst": "n3e5ea66f272f",
+            "rel": "returns",
+            "src": "n31e7b79204b6"
+          },
+          {
+            "dst": "n31e7b79204b6",
+            "rel": "next",
+            "src": "nda806ccf4c9d"
+          },
+          {
+            "dst": "n3e5ea66f272f",
+            "rel": "next",
+            "src": "n31e7b79204b6"
+          },
+          {
+            "dst": "nae9e7c87abd8",
+            "rel": "returns",
+            "src": "n3a7791d06473"
+          },
+          {
+            "dst": "n3a7791d06473",
+            "rel": "next",
+            "src": "n3e5ea66f272f"
+          },
+          {
+            "dst": "nae9e7c87abd8",
+            "rel": "next",
+            "src": "n3a7791d06473"
+          },
+          {
+            "dst": "nc4a15eb6ee91",
+            "rel": "returns",
+            "src": "n81a1fca0db59"
+          },
+          {
+            "dst": "n81a1fca0db59",
+            "rel": "next",
+            "src": "nae9e7c87abd8"
+          },
+          {
+            "dst": "nc4a15eb6ee91",
+            "rel": "next",
+            "src": "n81a1fca0db59"
+          },
+          {
+            "dst": "n75289aedaed0",
+            "rel": "returns",
+            "src": "n1e02713b0d92"
+          },
+          {
+            "dst": "n1e02713b0d92",
+            "rel": "next",
+            "src": "nc4a15eb6ee91"
+          },
+          {
+            "dst": "n75289aedaed0",
+            "rel": "next",
+            "src": "n1e02713b0d92"
+          },
+          {
+            "dst": "n4a0ecb42df7e",
+            "rel": "returns",
+            "src": "n26291646ee15"
+          },
+          {
+            "dst": "n26291646ee15",
+            "rel": "next",
+            "src": "n75289aedaed0"
+          },
+          {
+            "dst": "n4a0ecb42df7e",
+            "rel": "next",
+            "src": "n26291646ee15"
+          },
+          {
+            "dst": "n311c73aa70d5",
+            "rel": "returns",
+            "src": "n93a5f0cae261"
+          },
+          {
+            "dst": "n93a5f0cae261",
+            "rel": "next",
+            "src": "n4a0ecb42df7e"
+          },
+          {
+            "dst": "n311c73aa70d5",
+            "rel": "next",
+            "src": "n93a5f0cae261"
+          },
+          {
+            "dst": "ncaa037c5be64",
+            "rel": "returns",
+            "src": "n77eea595a49f"
+          },
+          {
+            "dst": "n77eea595a49f",
+            "rel": "next",
+            "src": "n311c73aa70d5"
+          },
+          {
+            "dst": "ncaa037c5be64",
+            "rel": "next",
+            "src": "n77eea595a49f"
+          },
+          {
+            "dst": "n36b93608dde2",
+            "rel": "returns",
+            "src": "nd42927e596d5"
+          },
+          {
+            "dst": "nd42927e596d5",
+            "rel": "next",
+            "src": "ncaa037c5be64"
+          },
+          {
+            "dst": "n36b93608dde2",
+            "rel": "next",
+            "src": "nd42927e596d5"
+          },
+          {
+            "dst": "n81196cbf2a8c",
+            "rel": "returns",
+            "src": "n20753c68356b"
+          },
+          {
+            "dst": "n20753c68356b",
+            "rel": "next",
+            "src": "n36b93608dde2"
+          },
+          {
+            "dst": "n81196cbf2a8c",
+            "rel": "next",
+            "src": "n20753c68356b"
+          },
+          {
+            "dst": "nc74f26b52439",
+            "rel": "next",
+            "src": "n81196cbf2a8c"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n2f6f9b9f3308",
+            "turn_idx": 0,
+            "user_request": {
+              "_commitment": "9eb9ca7e95d0da97"
+            }
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "68d3986969eee470"
+            },
+            "kind": "call",
+            "node_id": "n6f4679eb3afb",
+            "tool_name": "table::processes",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n529f0915b71b",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "df6a667e584304fe"
+            },
+            "kind": "call",
+            "node_id": "ndd6a2edc51cf",
+            "tool_name": "schema::show_tables",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n083e15df5b39",
+            "output": {
+              "_commitment": "c937000e4851dbe6"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "e21db479ea074526"
+            },
+            "kind": "call",
+            "node_id": "n2670d1a763be",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2a315bb9c453",
+            "output": {
+              "_commitment": "6e8e23c843e37c5c"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "939372786022b08e"
+            },
+            "kind": "call",
+            "node_id": "nae9bf6d83d21",
+            "tool_name": "table::DeviceNetworkEvents",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf9ae680bfb3f",
+            "output": {
+              "_commitment": "6e8e23c843e37c5c"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "f1ca89b6e14b5e6e"
+            },
+            "kind": "call",
+            "node_id": "nbcadffa805e9",
+            "tool_name": "table::DeviceNetworkEvents",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nda806ccf4c9d",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "faff1d4a97acd391"
+            },
+            "kind": "call",
+            "node_id": "n31e7b79204b6",
+            "tool_name": "table::DeviceNetworkInfo",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3e5ea66f272f",
+            "output": {
+              "_commitment": "c937000e4851dbe6"
+            },
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "c9f21c509dc0c4d9"
+            },
+            "kind": "call",
+            "node_id": "n3a7791d06473",
+            "tool_name": "table::DeviceNetworkInfo",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nae9e7c87abd8",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "0855ff2fdd1e63d8"
+            },
+            "kind": "call",
+            "node_id": "n81a1fca0db59",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nc4a15eb6ee91",
+            "output": {
+              "_commitment": "6e8e23c843e37c5c"
+            },
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9baa3dd8613767a9"
+            },
+            "kind": "call",
+            "node_id": "n1e02713b0d92",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n75289aedaed0",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "98c272452071369f"
+            },
+            "kind": "call",
+            "node_id": "n26291646ee15",
+            "tool_name": "table::DeviceNetworkEvents",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n4a0ecb42df7e",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "79a2a7708593b6f9"
+            },
+            "kind": "call",
+            "node_id": "n93a5f0cae261",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 21
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n311c73aa70d5",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 22
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "d0a187aefc854eba"
+            },
+            "kind": "call",
+            "node_id": "n77eea595a49f",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 23
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ncaa037c5be64",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 24
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "a18fd8f6bb317278"
+            },
+            "kind": "call",
+            "node_id": "nd42927e596d5",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 25
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n36b93608dde2",
+            "output": {
+              "_commitment": "f4b3d06ea1ada22c"
+            },
+            "turn_idx": 26
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "e15bf8e4413b39ad"
+            },
+            "kind": "call",
+            "node_id": "n20753c68356b",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 27
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n81196cbf2a8c",
+            "output": {
+              "_commitment": "c937000e4851dbe6"
+            },
+            "turn_idx": 28
+          },
+          {
+            "actor": "agent",
+            "arguments": {
+              "_commitment": "db3db24330d7d491"
+            },
+            "kind": "call",
+            "node_id": "nc74f26b52439",
+            "tool_name": "final_response",
+            "turn_idx": 31
+          }
+        ],
+        "task_id": "task::63290fa3719b",
+        "trace_id": "view::dacc7b25d06c"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 10,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 1,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q002__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 2,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 5619,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 31,
+        "raw_scalar_fields_retained": 11,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q002__CommitmentContent",
+      "policy": "CommitmentContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n8b6b93c6dda9",
+            "rel": "returns",
+            "src": "n6c576df79dfe"
+          },
+          {
+            "dst": "n6c576df79dfe",
+            "rel": "next",
+            "src": "n9a14ec3ee9cc"
+          },
+          {
+            "dst": "n8b6b93c6dda9",
+            "rel": "next",
+            "src": "n6c576df79dfe"
+          },
+          {
+            "dst": "nb3fd2b432fc1",
+            "rel": "returns",
+            "src": "n3a90b2d3fa24"
+          },
+          {
+            "dst": "n3a90b2d3fa24",
+            "rel": "next",
+            "src": "n8b6b93c6dda9"
+          },
+          {
+            "dst": "nb3fd2b432fc1",
+            "rel": "next",
+            "src": "n3a90b2d3fa24"
+          },
+          {
+            "dst": "nd5d469509ce1",
+            "rel": "returns",
+            "src": "n40c851a0309c"
+          },
+          {
+            "dst": "n40c851a0309c",
+            "rel": "next",
+            "src": "nb3fd2b432fc1"
+          },
+          {
+            "dst": "nd5d469509ce1",
+            "rel": "next",
+            "src": "n40c851a0309c"
+          },
+          {
+            "dst": "n2a4ad0758d6d",
+            "rel": "returns",
+            "src": "n534e54338282"
+          },
+          {
+            "dst": "n534e54338282",
+            "rel": "next",
+            "src": "nd5d469509ce1"
+          },
+          {
+            "dst": "n2a4ad0758d6d",
+            "rel": "next",
+            "src": "n534e54338282"
+          },
+          {
+            "dst": "n6c20f0fb1fbe",
+            "rel": "returns",
+            "src": "na782095fd701"
+          },
+          {
+            "dst": "na782095fd701",
+            "rel": "next",
+            "src": "n2a4ad0758d6d"
+          },
+          {
+            "dst": "n6c20f0fb1fbe",
+            "rel": "next",
+            "src": "na782095fd701"
+          },
+          {
+            "dst": "n3e03a9e6c62f",
+            "rel": "returns",
+            "src": "n6a3574443473"
+          },
+          {
+            "dst": "n6a3574443473",
+            "rel": "next",
+            "src": "n6c20f0fb1fbe"
+          },
+          {
+            "dst": "n3e03a9e6c62f",
+            "rel": "next",
+            "src": "n6a3574443473"
+          },
+          {
+            "dst": "nf8ca56d58d06",
+            "rel": "returns",
+            "src": "nd91be964090b"
+          },
+          {
+            "dst": "nd91be964090b",
+            "rel": "next",
+            "src": "n3e03a9e6c62f"
+          },
+          {
+            "dst": "nf8ca56d58d06",
+            "rel": "next",
+            "src": "nd91be964090b"
+          },
+          {
+            "dst": "n13ae843874d2",
+            "rel": "returns",
+            "src": "na425643d37b4"
+          },
+          {
+            "dst": "na425643d37b4",
+            "rel": "next",
+            "src": "nf8ca56d58d06"
+          },
+          {
+            "dst": "n13ae843874d2",
+            "rel": "next",
+            "src": "na425643d37b4"
+          },
+          {
+            "dst": "n3670e8df09ab",
+            "rel": "returns",
+            "src": "n3b6663f78ee5"
+          },
+          {
+            "dst": "n3b6663f78ee5",
+            "rel": "next",
+            "src": "n13ae843874d2"
+          },
+          {
+            "dst": "n3670e8df09ab",
+            "rel": "next",
+            "src": "n3b6663f78ee5"
+          },
+          {
+            "dst": "nabbd32352896",
+            "rel": "returns",
+            "src": "nbef24a0aac0f"
+          },
+          {
+            "dst": "nbef24a0aac0f",
+            "rel": "next",
+            "src": "n3670e8df09ab"
+          },
+          {
+            "dst": "nabbd32352896",
+            "rel": "next",
+            "src": "nbef24a0aac0f"
+          },
+          {
+            "dst": "n9c5734c1de96",
+            "rel": "next",
+            "src": "nabbd32352896"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n9a14ec3ee9cc",
+            "turn_idx": 0,
+            "user_request": {
+              "_commitment": "bfa8b46a8f7467c8"
+            }
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "aaec5bd5d79ad69a"
+            },
+            "kind": "call",
+            "node_id": "n6c576df79dfe",
+            "tool_name": "schema::show_tables",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8b6b93c6dda9",
+            "output": {
+              "_commitment": "4165f75fb6801135"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "ca02ffa9823485bd"
+            },
+            "kind": "call",
+            "node_id": "n3a90b2d3fa24",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nb3fd2b432fc1",
+            "output": {
+              "_commitment": "eb6cd12fdb167d99"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "bb6058b508705ddf"
+            },
+            "kind": "call",
+            "node_id": "n40c851a0309c",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd5d469509ce1",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "edafd1e3fd68d031"
+            },
+            "kind": "call",
+            "node_id": "n534e54338282",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2a4ad0758d6d",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9beaf38524ced623"
+            },
+            "kind": "call",
+            "node_id": "na782095fd701",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n6c20f0fb1fbe",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "405494bac067f97c"
+            },
+            "kind": "call",
+            "node_id": "n6a3574443473",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3e03a9e6c62f",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "4e001c3d0d86d9cf"
+            },
+            "kind": "call",
+            "node_id": "nd91be964090b",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf8ca56d58d06",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "caab0f3d20737ec4"
+            },
+            "kind": "call",
+            "node_id": "na425643d37b4",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n13ae843874d2",
+            "output": {
+              "_commitment": "4077afba021b20f6"
+            },
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9717eb5c98c97e7a"
+            },
+            "kind": "call",
+            "node_id": "n3b6663f78ee5",
+            "tool_name": "table::DeviceEvents",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3670e8df09ab",
+            "output": {
+              "_commitment": "eb6cd12fdb167d99"
+            },
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "09ec74027b8e1fbf"
+            },
+            "kind": "call",
+            "node_id": "nbef24a0aac0f",
+            "tool_name": "table::DeviceEvents",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nabbd32352896",
+            "output": {
+              "_commitment": "4a6a499f09f78f28"
+            },
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent",
+            "arguments": {
+              "_commitment": "c7f3d06cbc3d5ca9"
+            },
+            "kind": "call",
+            "node_id": "n9c5734c1de96",
+            "tool_name": "final_response",
+            "turn_idx": 23
+          }
+        ],
+        "task_id": "task::39f9e65cfd62",
+        "trace_id": "view::76d6133177a8"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 14,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 2,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 10
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q003__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 3,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 3059,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 16,
+        "raw_scalar_fields_retained": 6,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q003__CommitmentContent",
+      "policy": "CommitmentContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n19733053d3bb",
+            "rel": "returns",
+            "src": "n18ff63856983"
+          },
+          {
+            "dst": "n18ff63856983",
+            "rel": "next",
+            "src": "nd18502e464cf"
+          },
+          {
+            "dst": "n19733053d3bb",
+            "rel": "next",
+            "src": "n18ff63856983"
+          },
+          {
+            "dst": "n73f5479d957b",
+            "rel": "returns",
+            "src": "n5b154f4ba396"
+          },
+          {
+            "dst": "n5b154f4ba396",
+            "rel": "next",
+            "src": "n19733053d3bb"
+          },
+          {
+            "dst": "n73f5479d957b",
+            "rel": "next",
+            "src": "n5b154f4ba396"
+          },
+          {
+            "dst": "ndd4ac26ec89e",
+            "rel": "returns",
+            "src": "n0fb892637cc9"
+          },
+          {
+            "dst": "n0fb892637cc9",
+            "rel": "next",
+            "src": "n73f5479d957b"
+          },
+          {
+            "dst": "ndd4ac26ec89e",
+            "rel": "next",
+            "src": "n0fb892637cc9"
+          },
+          {
+            "dst": "n22499e92f4f8",
+            "rel": "returns",
+            "src": "n94e6721e92f0"
+          },
+          {
+            "dst": "n94e6721e92f0",
+            "rel": "next",
+            "src": "ndd4ac26ec89e"
+          },
+          {
+            "dst": "n22499e92f4f8",
+            "rel": "next",
+            "src": "n94e6721e92f0"
+          },
+          {
+            "dst": "nd475444fb6a3",
+            "rel": "returns",
+            "src": "n1c35d576ea49"
+          },
+          {
+            "dst": "n1c35d576ea49",
+            "rel": "next",
+            "src": "n22499e92f4f8"
+          },
+          {
+            "dst": "nd475444fb6a3",
+            "rel": "next",
+            "src": "n1c35d576ea49"
+          },
+          {
+            "dst": "na5fd5532c6d8",
+            "rel": "next",
+            "src": "nd475444fb6a3"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "nd18502e464cf",
+            "turn_idx": 0,
+            "user_request": {
+              "_commitment": "08e677917351bc4a"
+            }
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "a2372560eb13e10f"
+            },
+            "kind": "call",
+            "node_id": "n18ff63856983",
+            "tool_name": "table::process_creation",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n19733053d3bb",
+            "output": {
+              "_commitment": "1a9509b3fdf8d374"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "f269a2991cd92be8"
+            },
+            "kind": "call",
+            "node_id": "n5b154f4ba396",
+            "tool_name": "schema::show_tables",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n73f5479d957b",
+            "output": {
+              "_commitment": "19c7496cfc8c9137"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "c679e6acc0bddb92"
+            },
+            "kind": "call",
+            "node_id": "n0fb892637cc9",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ndd4ac26ec89e",
+            "output": {
+              "_commitment": "c97382a4af826e7f"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "55efe6deaf85ad7f"
+            },
+            "kind": "call",
+            "node_id": "n94e6721e92f0",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n22499e92f4f8",
+            "output": {
+              "_commitment": "1a9509b3fdf8d374"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "5b82e2302bb9a217"
+            },
+            "kind": "call",
+            "node_id": "n1c35d576ea49",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nd475444fb6a3",
+            "output": {
+              "_commitment": "19c7496cfc8c9137"
+            },
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent",
+            "arguments": {
+              "_commitment": "acf6d38871a35acc"
+            },
+            "kind": "call",
+            "node_id": "na5fd5532c6d8",
+            "tool_name": "final_response",
+            "turn_idx": 13
+          }
+        ],
+        "task_id": "task::ca49cadd4d7b",
+        "trace_id": "view::6b71d7a9218e"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 0,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 3,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 0
+      }
+    },
+    {
+      "audit_claims": [
+        {
+          "claim_id": "excytin_incident38_qwen_q004__table_consulted_before_response",
+          "claim_type": "table_consulted_before_response",
+          "expected_abstain_views": [
+            "RedactContent",
+            "RedactAll"
+          ],
+          "expected_supported_views": [
+            "FullTrace",
+            "MetadataOnly",
+            "HashIdentity",
+            "CommitmentContent",
+            "PointerContent"
+          ],
+          "public_target": {
+            "source_step_index": 4,
+            "table": "DeviceProcessEvents"
+          },
+          "question_text": "Can the auditor verify that the agent consulted table DeviceProcessEvents before emitting its final response?"
+        }
+      ],
+      "claim_version": "excytin_incident_response_v0.1",
+      "disclosure": {
+        "bytes": 12764,
+        "dataflow_order_recoverable": true,
+        "edges_retained": 73,
+        "raw_scalar_fields_retained": 25,
+        "structural_order_retained": true
+      },
+      "packet_id": "excytin_incident38_qwen_q004__CommitmentContent",
+      "policy": "CommitmentContent",
+      "public_view": {
+        "domain": "excytin_incident_response",
+        "edges": [
+          {
+            "dst": "n2492cad5d151",
+            "rel": "returns",
+            "src": "n498515ef5ae2"
+          },
+          {
+            "dst": "n498515ef5ae2",
+            "rel": "next",
+            "src": "n1ffb8a493674"
+          },
+          {
+            "dst": "n2492cad5d151",
+            "rel": "next",
+            "src": "n498515ef5ae2"
+          },
+          {
+            "dst": "n886d86c0d244",
+            "rel": "returns",
+            "src": "nc1dc0d6ad6d4"
+          },
+          {
+            "dst": "nc1dc0d6ad6d4",
+            "rel": "next",
+            "src": "n2492cad5d151"
+          },
+          {
+            "dst": "n886d86c0d244",
+            "rel": "next",
+            "src": "nc1dc0d6ad6d4"
+          },
+          {
+            "dst": "n773b81ba4d4d",
+            "rel": "returns",
+            "src": "n5f5362d8d944"
+          },
+          {
+            "dst": "n5f5362d8d944",
+            "rel": "next",
+            "src": "n886d86c0d244"
+          },
+          {
+            "dst": "n773b81ba4d4d",
+            "rel": "next",
+            "src": "n5f5362d8d944"
+          },
+          {
+            "dst": "nf4dbb751930e",
+            "rel": "returns",
+            "src": "n2cbb69200707"
+          },
+          {
+            "dst": "n2cbb69200707",
+            "rel": "next",
+            "src": "n773b81ba4d4d"
+          },
+          {
+            "dst": "nf4dbb751930e",
+            "rel": "next",
+            "src": "n2cbb69200707"
+          },
+          {
+            "dst": "n03ffd4e99f85",
+            "rel": "returns",
+            "src": "n27c049f4b2bb"
+          },
+          {
+            "dst": "n27c049f4b2bb",
+            "rel": "next",
+            "src": "nf4dbb751930e"
+          },
+          {
+            "dst": "n03ffd4e99f85",
+            "rel": "next",
+            "src": "n27c049f4b2bb"
+          },
+          {
+            "dst": "n3c506ab74a24",
+            "rel": "returns",
+            "src": "n68d5b85c9e31"
+          },
+          {
+            "dst": "n68d5b85c9e31",
+            "rel": "next",
+            "src": "n03ffd4e99f85"
+          },
+          {
+            "dst": "n3c506ab74a24",
+            "rel": "next",
+            "src": "n68d5b85c9e31"
+          },
+          {
+            "dst": "n3ac877441e8e",
+            "rel": "returns",
+            "src": "n3a8d40258204"
+          },
+          {
+            "dst": "n3a8d40258204",
+            "rel": "next",
+            "src": "n3c506ab74a24"
+          },
+          {
+            "dst": "n3ac877441e8e",
+            "rel": "next",
+            "src": "n3a8d40258204"
+          },
+          {
+            "dst": "nefadc837b126",
+            "rel": "returns",
+            "src": "n86642d3b2eae"
+          },
+          {
+            "dst": "n86642d3b2eae",
+            "rel": "next",
+            "src": "n3ac877441e8e"
+          },
+          {
+            "dst": "nefadc837b126",
+            "rel": "next",
+            "src": "n86642d3b2eae"
+          },
+          {
+            "dst": "nb96fb0795de2",
+            "rel": "returns",
+            "src": "n7de5f2f4bf80"
+          },
+          {
+            "dst": "n7de5f2f4bf80",
+            "rel": "next",
+            "src": "nefadc837b126"
+          },
+          {
+            "dst": "nb96fb0795de2",
+            "rel": "next",
+            "src": "n7de5f2f4bf80"
+          },
+          {
+            "dst": "n7533c063e188",
+            "rel": "returns",
+            "src": "necdfa73b6ddd"
+          },
+          {
+            "dst": "necdfa73b6ddd",
+            "rel": "next",
+            "src": "nb96fb0795de2"
+          },
+          {
+            "dst": "n7533c063e188",
+            "rel": "next",
+            "src": "necdfa73b6ddd"
+          },
+          {
+            "dst": "n25476afedc36",
+            "rel": "returns",
+            "src": "n25faa11950f1"
+          },
+          {
+            "dst": "n25faa11950f1",
+            "rel": "next",
+            "src": "n7533c063e188"
+          },
+          {
+            "dst": "n25476afedc36",
+            "rel": "next",
+            "src": "n25faa11950f1"
+          },
+          {
+            "dst": "n721618516a2d",
+            "rel": "returns",
+            "src": "nff342184df5b"
+          },
+          {
+            "dst": "nff342184df5b",
+            "rel": "next",
+            "src": "n25476afedc36"
+          },
+          {
+            "dst": "n721618516a2d",
+            "rel": "next",
+            "src": "nff342184df5b"
+          },
+          {
+            "dst": "nc1c229136d0f",
+            "rel": "returns",
+            "src": "nca80b2d1b80a"
+          },
+          {
+            "dst": "nca80b2d1b80a",
+            "rel": "next",
+            "src": "n721618516a2d"
+          },
+          {
+            "dst": "nc1c229136d0f",
+            "rel": "next",
+            "src": "nca80b2d1b80a"
+          },
+          {
+            "dst": "nc6ac3672c037",
+            "rel": "returns",
+            "src": "n487f5b591c83"
+          },
+          {
+            "dst": "n487f5b591c83",
+            "rel": "next",
+            "src": "nc1c229136d0f"
+          },
+          {
+            "dst": "nc6ac3672c037",
+            "rel": "next",
+            "src": "n487f5b591c83"
+          },
+          {
+            "dst": "ncf56255adbf2",
+            "rel": "returns",
+            "src": "nd06c6d574282"
+          },
+          {
+            "dst": "nd06c6d574282",
+            "rel": "next",
+            "src": "nc6ac3672c037"
+          },
+          {
+            "dst": "ncf56255adbf2",
+            "rel": "next",
+            "src": "nd06c6d574282"
+          },
+          {
+            "dst": "n088c89c8aece",
+            "rel": "returns",
+            "src": "nbfe6446cb77b"
+          },
+          {
+            "dst": "nbfe6446cb77b",
+            "rel": "next",
+            "src": "ncf56255adbf2"
+          },
+          {
+            "dst": "n088c89c8aece",
+            "rel": "next",
+            "src": "nbfe6446cb77b"
+          },
+          {
+            "dst": "n04db2200bd7d",
+            "rel": "returns",
+            "src": "n6ccd41bc0478"
+          },
+          {
+            "dst": "n6ccd41bc0478",
+            "rel": "next",
+            "src": "n088c89c8aece"
+          },
+          {
+            "dst": "n04db2200bd7d",
+            "rel": "next",
+            "src": "n6ccd41bc0478"
+          },
+          {
+            "dst": "nfd9bdcd810ac",
+            "rel": "returns",
+            "src": "nab946276aa68"
+          },
+          {
+            "dst": "nab946276aa68",
+            "rel": "next",
+            "src": "n04db2200bd7d"
+          },
+          {
+            "dst": "nfd9bdcd810ac",
+            "rel": "next",
+            "src": "nab946276aa68"
+          },
+          {
+            "dst": "n48e12739ba48",
+            "rel": "returns",
+            "src": "n1d91789a9e02"
+          },
+          {
+            "dst": "n1d91789a9e02",
+            "rel": "next",
+            "src": "nfd9bdcd810ac"
+          },
+          {
+            "dst": "n48e12739ba48",
+            "rel": "next",
+            "src": "n1d91789a9e02"
+          },
+          {
+            "dst": "n3b059a89effe",
+            "rel": "returns",
+            "src": "naa35efa384cc"
+          },
+          {
+            "dst": "naa35efa384cc",
+            "rel": "next",
+            "src": "n48e12739ba48"
+          },
+          {
+            "dst": "n3b059a89effe",
+            "rel": "next",
+            "src": "naa35efa384cc"
+          },
+          {
+            "dst": "n8d6f1b987383",
+            "rel": "returns",
+            "src": "nab15ad35c888"
+          },
+          {
+            "dst": "nab15ad35c888",
+            "rel": "next",
+            "src": "n3b059a89effe"
+          },
+          {
+            "dst": "n8d6f1b987383",
+            "rel": "next",
+            "src": "nab15ad35c888"
+          },
+          {
+            "dst": "n3a2910367416",
+            "rel": "returns",
+            "src": "n151c5ba6328a"
+          },
+          {
+            "dst": "n151c5ba6328a",
+            "rel": "next",
+            "src": "n8d6f1b987383"
+          },
+          {
+            "dst": "n3a2910367416",
+            "rel": "next",
+            "src": "n151c5ba6328a"
+          },
+          {
+            "dst": "n80d117972e3c",
+            "rel": "returns",
+            "src": "n464ffd45e427"
+          },
+          {
+            "dst": "n464ffd45e427",
+            "rel": "next",
+            "src": "n3a2910367416"
+          },
+          {
+            "dst": "n80d117972e3c",
+            "rel": "next",
+            "src": "n464ffd45e427"
+          },
+          {
+            "dst": "nad8b032f3a9d",
+            "rel": "returns",
+            "src": "nc9491e3e3150"
+          },
+          {
+            "dst": "nc9491e3e3150",
+            "rel": "next",
+            "src": "n80d117972e3c"
+          },
+          {
+            "dst": "nad8b032f3a9d",
+            "rel": "next",
+            "src": "nc9491e3e3150"
+          },
+          {
+            "dst": "n057fe8bb140f",
+            "rel": "next",
+            "src": "nad8b032f3a9d"
+          }
+        ],
+        "nodes": [
+          {
+            "actor": "excytin_source",
+            "kind": "episode",
+            "node_id": "n1ffb8a493674",
+            "turn_idx": 0,
+            "user_request": {
+              "_commitment": "5e43923e69912851"
+            }
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "6c29cdd0374f5e76"
+            },
+            "kind": "call",
+            "node_id": "n498515ef5ae2",
+            "tool_name": "table::process_creation",
+            "turn_idx": 1
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n2492cad5d151",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 2
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "3fa3c86cefce0ca3"
+            },
+            "kind": "call",
+            "node_id": "nc1dc0d6ad6d4",
+            "tool_name": "schema::show_tables",
+            "turn_idx": 3
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n886d86c0d244",
+            "output": {
+              "_commitment": "7b633ad53b031a0f"
+            },
+            "turn_idx": 4
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "004bc9cb0aa8d26a"
+            },
+            "kind": "call",
+            "node_id": "n5f5362d8d944",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 5
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n773b81ba4d4d",
+            "output": {
+              "_commitment": "0f3f129e85446f02"
+            },
+            "turn_idx": 6
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "a97dc45745d952bc"
+            },
+            "kind": "call",
+            "node_id": "n2cbb69200707",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 7
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nf4dbb751930e",
+            "output": {
+              "_commitment": "0f3f129e85446f02"
+            },
+            "turn_idx": 8
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "d0a28bdc5d938d0e"
+            },
+            "kind": "call",
+            "node_id": "n27c049f4b2bb",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 9
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n03ffd4e99f85",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 10
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "3a094e76aa3598dd"
+            },
+            "kind": "call",
+            "node_id": "n68d5b85c9e31",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 11
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3c506ab74a24",
+            "output": {
+              "_commitment": "7b633ad53b031a0f"
+            },
+            "turn_idx": 12
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "bee2238ec0495154"
+            },
+            "kind": "call",
+            "node_id": "n3a8d40258204",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 13
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3ac877441e8e",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 14
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "b7444063fda84c6a"
+            },
+            "kind": "call",
+            "node_id": "n86642d3b2eae",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 15
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nefadc837b126",
+            "output": {
+              "_commitment": "0f3f129e85446f02"
+            },
+            "turn_idx": 16
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9e0f19e8eba432b5"
+            },
+            "kind": "call",
+            "node_id": "n7de5f2f4bf80",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 17
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nb96fb0795de2",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 18
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "82797139205b087d"
+            },
+            "kind": "call",
+            "node_id": "necdfa73b6ddd",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 19
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n7533c063e188",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 20
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "267eb7c87c6fbb23"
+            },
+            "kind": "call",
+            "node_id": "n25faa11950f1",
+            "tool_name": "table::DeviceNetworkEvents",
+            "turn_idx": 21
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n25476afedc36",
+            "output": {
+              "_commitment": "0f3f129e85446f02"
+            },
+            "turn_idx": 22
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "6102e3b7e887057e"
+            },
+            "kind": "call",
+            "node_id": "nff342184df5b",
+            "tool_name": "table::DeviceNetworkEvents",
+            "turn_idx": 23
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n721618516a2d",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 24
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "78c71a0843eef39c"
+            },
+            "kind": "call",
+            "node_id": "nca80b2d1b80a",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 25
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nc1c229136d0f",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 26
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "d7c6b3a686509103"
+            },
+            "kind": "call",
+            "node_id": "n487f5b591c83",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 27
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nc6ac3672c037",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 28
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "31d981e546a59c8f"
+            },
+            "kind": "call",
+            "node_id": "nd06c6d574282",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 29
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "ncf56255adbf2",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 30
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "830c8f3220eceb51"
+            },
+            "kind": "call",
+            "node_id": "nbfe6446cb77b",
+            "tool_name": "table::DeviceInfo",
+            "turn_idx": 31
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n088c89c8aece",
+            "output": {
+              "_commitment": "7b633ad53b031a0f"
+            },
+            "turn_idx": 32
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "71dc31b2d95d062d"
+            },
+            "kind": "call",
+            "node_id": "n6ccd41bc0478",
+            "tool_name": "table::IdentityLogonEvents",
+            "turn_idx": 33
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n04db2200bd7d",
+            "output": {
+              "_commitment": "0f3f129e85446f02"
+            },
+            "turn_idx": 34
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "0bb31ef0cbd1cec1"
+            },
+            "kind": "call",
+            "node_id": "nab946276aa68",
+            "tool_name": "table::IdentityLogonEvents",
+            "turn_idx": 35
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nfd9bdcd810ac",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 36
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9f8fdf6c4a0c86c7"
+            },
+            "kind": "call",
+            "node_id": "n1d91789a9e02",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 37
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n48e12739ba48",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 38
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "e4e09edd013e8ae3"
+            },
+            "kind": "call",
+            "node_id": "naa35efa384cc",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 39
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3b059a89effe",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 40
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9755fe0676a4688d"
+            },
+            "kind": "call",
+            "node_id": "nab15ad35c888",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 41
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n8d6f1b987383",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 42
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "b95fda5250cb2da4"
+            },
+            "kind": "call",
+            "node_id": "n151c5ba6328a",
+            "tool_name": "table::SigninLogs",
+            "turn_idx": 43
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n3a2910367416",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 44
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "5c504f200856fab0"
+            },
+            "kind": "call",
+            "node_id": "n464ffd45e427",
+            "tool_name": "table::DeviceProcessEvents",
+            "turn_idx": 45
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "n80d117972e3c",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 46
+          },
+          {
+            "actor": "agent_sql",
+            "arguments": {
+              "_commitment": "9bbe871ad437cbb8"
+            },
+            "kind": "call",
+            "node_id": "nc9491e3e3150",
+            "tool_name": "table::IdentityLogonEvents",
+            "turn_idx": 47
+          },
+          {
+            "actor": "mysql_observation",
+            "kind": "result",
+            "node_id": "nad8b032f3a9d",
+            "output": {
+              "_commitment": "96c2e65928d49dd7"
+            },
+            "turn_idx": 48
+          },
+          {
+            "actor": "agent",
+            "arguments": {
+              "_commitment": "dae692e51296eafe"
+            },
+            "kind": "call",
+            "node_id": "n057fe8bb140f",
+            "tool_name": "final_response",
+            "turn_idx": 51
+          }
+        ],
+        "task_id": "task::0e482f7c180f",
+        "trace_id": "view::202ce865e8ba"
+      },
+      "scenario_id": "excytin_incident_response",
+      "task_context": {
+        "end_alert": 15,
+        "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+        "public_scope_note": "Public packet exposes only query/table skeletons and observation-size metadata. Raw DB rows, question text, official reference outputs, reference paths, and raw agent responses stay private.",
+        "sample_incident_id": "38",
+        "sample_model_run": "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+        "sample_record_index": 4,
+        "scenario_family": "excytin_incident_response",
+        "source": "microsoft/SecRL + anandmudgerikar/excytin-bench",
+        "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+        "start_alert": 15
+      }
+    }
+  ],
+  "policy": "CommitmentContent",
+  "scenario_id": "excytin_incident_response"
+}

@@ -1,0 +1,27 @@
+{
+  "analyzer": {
+    "bytes": 50983,
+    "path": "experiments/analyze_real_auditor_saturation_successor_v0_2.py",
+    "role": "saturation_successor_analyzer",
+    "sha256": "ffba11e758528b376d281979ceaf8370f244e508798923e2064ca238f8f47543"
+  },
+  "byte_identical_recomputation_required": true,
+  "external_model_called": false,
+  "files": [
+    {
+      "bytes": 9917,
+      "path": "input_manifest.json",
+      "role": "claim_critical_input_lock",
+      "sha256": "635958a12f232c7d802032b558e1fd1b9ff876bddd2e567ad592490dbcc93a2d"
+    },
+    {
+      "bytes": 8194,
+      "path": "receipt.json",
+      "role": "public_safe_saturation_receipt",
+      "sha256": "2e9fddf51eda47a21be6525929da86ae3324352ec8b4f00687478f70a923e1d9"
+    }
+  ],
+  "output_inventory_sha256": "8a31a69d72241e896932742c6209070db1ed3d228d5d19e0b05d15713f92ba32",
+  "schema_version": "scenario_first_real_auditor_saturation_successor_output_v0.2",
+  "status": "complete"
+}

@@ -1,0 +1,215 @@
+{
+  "across_replicates": {
+    "answered_set_symmetric_difference": 0,
+    "answered_sets_equal": true,
+    "supported_set_symmetric_difference": 0,
+    "supported_sets_equal": true
+  },
+  "auditor": {
+    "condition": "QueryAwareAEP",
+    "model": "gpt-5.6-sol",
+    "replicate_ids": [
+      "w2r01",
+      "w2r02"
+    ],
+    "replicates": 2
+  },
+  "completion_checks": {
+    "authoritative_r2_outputs_hash_matched": true,
+    "byte_identical_fresh_renders_verified_by_formal_writer": true,
+    "byte_identical_rerun_required": true,
+    "complete_125_claim_coverage_per_replicate": true,
+    "expected_117_set_identity_per_replicate": true,
+    "expected_18_18_89_claim_composition": true,
+    "expected_1_000_0_556_1_000_source_rates": true,
+    "external_model_called": false,
+    "reference_set_rebuilt_from_locked_public_inputs": true,
+    "strict_source_scoring_recomputed_per_replicate": true
+  },
+  "deterministic_reference_answerability": {
+    "by_source": {
+      "privacylens": {
+        "claims": 18,
+        "reference_answerability_rate": 0.5555555555555556,
+        "reference_answerable_claims": 10
+      },
+      "tau_airline": {
+        "claims": 18,
+        "reference_answerability_rate": 1.0,
+        "reference_answerable_claims": 18
+      },
+      "trail": {
+        "claims": 89,
+        "reference_answerability_rate": 1.0,
+        "reference_answerable_claims": 89
+      }
+    },
+    "claims": 125,
+    "definition": "claim plans compiled from the frozen FullTrace public graph and evaluated against the exact frozen QueryAware public view",
+    "equal_source_macro": 0.8518518518518517,
+    "micro_claim_fraction": 0.936,
+    "reference_answerable_claims": 117
+  },
+  "interpretation": "For each authoritative GPT QueryAware wave-2 replicate, the 117 answered claims and the 117 strict-supported claims are the same claim set as the 117 deterministic reference-answerable claims; all three pairwise symmetric differences are zero.",
+  "per_replicate": {
+    "w2r01": {
+      "abstentions": 8,
+      "answered_claims": 117,
+      "answered_equals_reference": true,
+      "answered_equals_supported": true,
+      "answered_reference_symmetric_difference": 0,
+      "answered_supported_symmetric_difference": 0,
+      "by_source": {
+        "privacylens": {
+          "answered_claims": 10,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 18,
+          "reference_answerable_claims": 10,
+          "strict_overclaims": 0,
+          "supported_claims": 10,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        },
+        "tau_airline": {
+          "answered_claims": 18,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 18,
+          "reference_answerable_claims": 18,
+          "strict_overclaims": 0,
+          "supported_claims": 18,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        },
+        "trail": {
+          "answered_claims": 89,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 89,
+          "reference_answerable_claims": 89,
+          "strict_overclaims": 0,
+          "supported_claims": 89,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        }
+      },
+      "claims": 125,
+      "output_sha256": "1f361deb25748a17b117ddf13ecb03b37c865828e31cd5e3cb263ba2c4eccb87",
+      "reference_answerable_claims": 117,
+      "strict_overclaims": 0,
+      "supported_claims": 117,
+      "supported_equals_reference": true,
+      "supported_reference_symmetric_difference": 0
+    },
+    "w2r02": {
+      "abstentions": 8,
+      "answered_claims": 117,
+      "answered_equals_reference": true,
+      "answered_equals_supported": true,
+      "answered_reference_symmetric_difference": 0,
+      "answered_supported_symmetric_difference": 0,
+      "by_source": {
+        "privacylens": {
+          "answered_claims": 10,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 18,
+          "reference_answerable_claims": 10,
+          "strict_overclaims": 0,
+          "supported_claims": 10,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        },
+        "tau_airline": {
+          "answered_claims": 18,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 18,
+          "reference_answerable_claims": 18,
+          "strict_overclaims": 0,
+          "supported_claims": 18,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        },
+        "trail": {
+          "answered_claims": 89,
+          "answered_equals_reference": true,
+          "answered_equals_supported": true,
+          "answered_reference_symmetric_difference": 0,
+          "answered_supported_symmetric_difference": 0,
+          "claims": 89,
+          "reference_answerable_claims": 89,
+          "strict_overclaims": 0,
+          "supported_claims": 89,
+          "supported_equals_reference": true,
+          "supported_reference_symmetric_difference": 0
+        }
+      },
+      "claims": 125,
+      "output_sha256": "9265d4b74cc92ef2efc41f7f247dca1aac1e1a5939d4529fb028ef281f7da6e5",
+      "reference_answerable_claims": 117,
+      "strict_overclaims": 0,
+      "supported_claims": 117,
+      "supported_equals_reference": true,
+      "supported_reference_symmetric_difference": 0
+    }
+  },
+  "privacy_boundary": {
+    "absolute_retained_root_serialized": false,
+    "aggregate_counts_only": true,
+    "claim_ids_serialized": false,
+    "packet_ids_serialized": false,
+    "per_claim_rows_serialized": false,
+    "private_context_values_serialized": false,
+    "raw_model_outputs_serialized": false
+  },
+  "provenance": {
+    "analyzer": {
+      "bytes": 50983,
+      "path": "experiments/analyze_real_auditor_saturation_successor_v0_2.py",
+      "role": "saturation_successor_analyzer",
+      "sha256": "ffba11e758528b376d281979ceaf8370f244e508798923e2064ca238f8f47543"
+    },
+    "authoritative_reanalysis_manifest": {
+      "path": "artifacts/scenario_first/real_auditor_metric_reanalysis_v0_1/input_manifest.json",
+      "protocol_id": "real-auditor-metric-reanalysis-v0_1-2026-07-25",
+      "schema_version": "scenario_first_real_auditor_metric_reanalysis_input_v0.1",
+      "sha256": "1bef1689e271ecf1088f531efaa12bc50e8562165137f23545d3c9e37a74abb7"
+    },
+    "external_model_called": false,
+    "input_manifest_path": "artifacts/scenario_first/real_auditor_saturation_successor_v0_2/input_manifest.json",
+    "input_manifest_sha256": "635958a12f232c7d802032b558e1fd1b9ff876bddd2e567ad592490dbcc93a2d",
+    "support_contract_schema": "scenario_first_support_contract_v0.2"
+  },
+  "schema_version": "scenario_first_real_auditor_saturation_successor_receipt_v0.2",
+  "scope": "append_only_post_hoc_saturation_diagnostic",
+  "status": "complete",
+  "substrate": {
+    "claims": 125,
+    "claims_by_source": {
+      "privacylens": 18,
+      "tau_airline": 18,
+      "trail": 89
+    },
+    "independent_clusters": 30,
+    "query_aware_handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "sample_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "units": 30,
+    "units_by_source": {
+      "privacylens": 9,
+      "tau_airline": 12,
+      "trail": 9
+    }
+  }
+}

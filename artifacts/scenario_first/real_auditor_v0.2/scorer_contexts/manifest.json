@@ -1,0 +1,61 @@
+{
+  "committed_content": "per-file sha256 + byte/line counts + source paths only",
+  "contexts": [
+    {
+      "bytes": 4562685,
+      "lines": 385,
+      "module_name": "audittracebench.scenario_first.tau_airline",
+      "sha256": "5fd0a4510ae0dce1b674d989b900016aa3cd1d29b160eddc35b13bd55e84e429",
+      "snapshot_file": "tau_airline__scoring_contexts.jsonl",
+      "source": "tau_airline",
+      "source_path": "artifacts/scenario_first/tau_airline/ai_auditor_private/scoring_contexts.jsonl"
+    },
+    {
+      "bytes": 3336144,
+      "lines": 861,
+      "module_name": "audittracebench.scenario_first.privacylens",
+      "sha256": "323a526a1ec287f4f007afc4a5cdadc34f2d103e787b58cb7409c991b9b26bcd",
+      "snapshot_file": "privacylens__scoring_contexts.jsonl",
+      "source": "privacylens",
+      "source_path": "artifacts/scenario_first/privacylens/ai_auditor_private/scoring_contexts.jsonl"
+    },
+    {
+      "bytes": 1229239,
+      "lines": 63,
+      "module_name": "audittracebench.scenario_first.trail",
+      "sha256": "9a92b2c8dcb104c584ad1d94621fae54bcf35b018563e59cc41cfed03230ae2e",
+      "snapshot_file": "trail__scoring_contexts.jsonl",
+      "source": "trail",
+      "source_path": "artifacts/scenario_first/trail_otel/ai_auditor_private/scoring_contexts.jsonl"
+    },
+    {
+      "bytes": 1932066,
+      "lines": 287,
+      "module_name": "audittracebench.scenario_first.tau_non_airline",
+      "sha256": "89e927aba88885eb28895e3de9e883569055fdc7aadfc4c3f51488be5510cbb1",
+      "snapshot_file": "tau_non_airline__scoring_contexts.jsonl",
+      "source": "tau_non_airline",
+      "source_path": "artifacts/scenario_first/tau_non_airline_sample/ai_auditor_private/scoring_contexts.jsonl"
+    }
+  ],
+  "counts": {
+    "sources": 4,
+    "total_bytes": 11060134,
+    "total_lines": 1596
+  },
+  "external_calls": {
+    "model_calls": 0,
+    "network_calls": 0,
+    "subprocesses": 0
+  },
+  "frozen_on": "2026-07-20",
+  "purpose": "byte-locked snapshot of the current private scorer contexts; the re-scorable substrate for the v0.2 reproducible rerun and the expansion",
+  "schema_version": "real_auditor_scorer_context_freeze_v0.2",
+  "snapshot_is_gitignored_private": true,
+  "source_registry": {
+    "available": true,
+    "fingerprint": "58a1963ca8e57e5c32c4f5edf6ef02bb84329e6f2130370b9621a7f19f9da0d9",
+    "profile": "n60_expansion",
+    "version": "2026-07-13.v2"
+  }
+}

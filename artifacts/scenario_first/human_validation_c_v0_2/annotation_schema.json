@@ -1,0 +1,69 @@
+{
+  "schema_version": "minaudit.human_validation_c_v0_2.annotation_schema",
+  "annotation_role": "author",
+  "blinding": "scorer-label-masked",
+  "fields": {
+    "abstention_appropriate": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "n/a",
+        "unclear"
+      ],
+      "visible_applicability": "For an unknown response choose yes, no, or unclear; for a decisive response choose n/a.",
+      "phase": 2,
+      "required": true
+    },
+    "citation_grounded": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "n/a",
+        "unclear"
+      ],
+      "visible_applicability": "For a decisive response with one or more actual citations choose yes, no, or unclear; for an unknown response or a response with no citations choose n/a.",
+      "phase": 1,
+      "required": true
+    },
+    "optional_note": {
+      "max_characters": 4000,
+      "phase": 2,
+      "required": false
+    },
+    "phase1_reason_code": {
+      "phase": 1,
+      "required": true,
+      "vocabulary_pointer": "reason_codes.json"
+    },
+    "phase2_reason_code": {
+      "phase": 2,
+      "required": true,
+      "vocabulary_pointer": "reason_codes.json"
+    },
+    "verdict_correct": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "unclear"
+      ],
+      "phase": 2,
+      "required": true
+    },
+    "view_sufficient": {
+      "allowed_values": [
+        "yes",
+        "no",
+        "unclear"
+      ],
+      "phase": 1,
+      "required": true
+    }
+  },
+  "locking": {
+    "phase1_before_phase2_reveal": true,
+    "phase1_values_are_never_overwritten": true,
+    "pre_unblinding_records_are_append_only": true,
+    "scorer_unblinding_requires_all_40_phase2_records": true
+  },
+  "note_requirement": "A non-empty optional_note is required when any axis is unclear or either reason code is rubric_gap or other."
+}

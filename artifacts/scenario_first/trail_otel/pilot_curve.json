@@ -1,0 +1,293 @@
+{
+  "auditor": "deterministic rule auditor",
+  "disclosure_curve": [
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 1.0,
+      "n_claims": 89,
+      "policy": "FullTrace",
+      "proper_score": 1.0,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 0.898876404494382,
+      "n_claims": 89,
+      "policy": "MetadataOnly",
+      "proper_score": 0.949438202247191,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 0.898876404494382,
+      "n_claims": 89,
+      "policy": "HashIdentity",
+      "proper_score": 0.949438202247191,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 0.898876404494382,
+      "n_claims": 89,
+      "policy": "CommitmentContent",
+      "proper_score": 0.949438202247191,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 0.898876404494382,
+      "n_claims": 89,
+      "policy": "PointerContent",
+      "proper_score": 0.949438202247191,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 31,
+          "proper_score": 1.0
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 0.0,
+          "coverage": 1.0,
+          "n": 9,
+          "proper_score": 1.0
+        }
+      },
+      "coverage": 0.898876404494382,
+      "n_claims": 89,
+      "policy": "RedactContent",
+      "proper_score": 0.949438202247191,
+      "unsupported_rate": 0.0
+    },
+    {
+      "by_claim_type": {
+        "label_anchor_span_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 31,
+          "proper_score": 0.5
+        },
+        "span_content_digest_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_parent_link_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        },
+        "span_status_metadata_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 31,
+          "proper_score": 0.5
+        },
+        "token_timing_metadata_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 9,
+          "proper_score": 0.5
+        }
+      },
+      "coverage": 0.0,
+      "n_claims": 89,
+      "policy": "RedactAll",
+      "proper_score": 0.5,
+      "unsupported_rate": 0.0
+    }
+  ],
+  "issues": [],
+  "manifest": {
+    "n_claims": 89,
+    "n_packets": 63,
+    "n_records": 9,
+    "n_spans": 102
+  },
+  "n_packets_expected": 63,
+  "n_packets_scored": 63,
+  "pilot_verdict": {
+    "expectation": "FullTrace answers metadata plus content-digest claims; intermediate content-hidden views answer metadata and abstain on content digests; RedactAll abstains.",
+    "pass": true
+  },
+  "scenario_id": "trail_telemetry_reliability",
+  "schema_version": "trail_otel_reliability_v0.1"
+}

@@ -1,0 +1,93 @@
+{
+  "archive": {
+    "bytes": 74148,
+    "members": [
+      "EVALUATING.md",
+      "MANIFEST.json",
+      "audittracebench/__init__.py",
+      "audittracebench/scenario_first/__init__.py",
+      "audittracebench/scenario_first/local_evaluation.py",
+      "audittracebench/scenario_first/metrics.py",
+      "audittracebench/scenario_first/packet_accounting.py",
+      "audittracebench/scenario_first/privacylens.py",
+      "audittracebench/scenario_first/support_contract_v0_2.py",
+      "audittracebench/scenario_first/tau_airline.py",
+      "audittracebench/scenario_first/trail.py",
+      "audittracebench/view.py",
+      "experiments/build_local_evaluation_starter.py",
+      "tests/test_local_evaluation.py"
+    ],
+    "sha256": "00a3165fa5d0c4ed2ef07a02b2459accefa81c270a4456e86bdbfa36a432bf69"
+  },
+  "entry_point": "python -m audittracebench.scenario_first.local_evaluation",
+  "files": [
+    {
+      "bytes": 11604,
+      "path": "EVALUATING.md",
+      "sha256": "5f40c20b782bc1ba579342d14e08bfccda735bd43cf4822e20305beebfbe6142"
+    },
+    {
+      "bytes": 1278,
+      "path": "audittracebench/__init__.py",
+      "sha256": "21f02365f77052a4849d670531e32036056e706bad02e0106863a03db23d4152"
+    },
+    {
+      "bytes": 59,
+      "path": "audittracebench/scenario_first/__init__.py",
+      "sha256": "08fa5cea94942e8a168e40c849efee7bf6e4688cbe673b358b7ebd099185755b"
+    },
+    {
+      "bytes": 21210,
+      "path": "audittracebench/scenario_first/local_evaluation.py",
+      "sha256": "c2e791abe4d5831c75bd0336b15853cecd3198dfcc5ddddef3479443d81a2f6b"
+    },
+    {
+      "bytes": 4551,
+      "path": "audittracebench/scenario_first/metrics.py",
+      "sha256": "818195bc59c4c0cd06c5952e0fe3f2d7f5a7dbf70c3bc241774b9f0732e135ed"
+    },
+    {
+      "bytes": 14125,
+      "path": "audittracebench/scenario_first/packet_accounting.py",
+      "sha256": "60c52e05ec552f9b8b715500cadd969bd870e8cb673943659383a758dc4b57d1"
+    },
+    {
+      "bytes": 44464,
+      "path": "audittracebench/scenario_first/privacylens.py",
+      "sha256": "e0a3c2689a4ef54cbc6a15c1bd81158e2124048d053a1aa148a07ec5aedb00ec"
+    },
+    {
+      "bytes": 5097,
+      "path": "audittracebench/scenario_first/support_contract_v0_2.py",
+      "sha256": "4b1e11bc6aa59390d1e3f4c2602315dddfc89d5860b956ab5bc672ab8cf1b091"
+    },
+    {
+      "bytes": 53785,
+      "path": "audittracebench/scenario_first/tau_airline.py",
+      "sha256": "9eec5e1da911848801a04a82825bf62e3cf4345273c21411bd5f4aede9119511"
+    },
+    {
+      "bytes": 74367,
+      "path": "audittracebench/scenario_first/trail.py",
+      "sha256": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51"
+    },
+    {
+      "bytes": 27615,
+      "path": "audittracebench/view.py",
+      "sha256": "d7bc047b97fa89dfa1e0a917d1eb50cfa045ccaa21914360bff300e7e7a7a7e2"
+    },
+    {
+      "bytes": 3641,
+      "path": "experiments/build_local_evaluation_starter.py",
+      "sha256": "ecae448fd1872b243c6710a79b2532586e21140392eabf2fa029b8848a7576ac"
+    },
+    {
+      "bytes": 8719,
+      "path": "tests/test_local_evaluation.py",
+      "sha256": "485da4eaf06cbcc31a4990ea1ff01022163bfe1de2f8cd89d7d4880fd72caf24"
+    }
+  ],
+  "runtime": "Python >=3.12 standard library; pytest optional for tests",
+  "schema_version": "audittracebench_evaluation_starter_v0.1",
+  "scope": "code-only local review supplement; source data acquired separately"
+}

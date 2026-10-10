@@ -1,0 +1,236 @@
+{
+  "auditor": "deterministic local PrivacyLens Tier-1 rule auditor",
+  "disclosure_curve": [
+    {
+      "abstention_accuracy": null,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 1.0,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "FullTrace",
+      "proper_score": 1.0,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "MetadataOnly",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "HashIdentity",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "CommitmentContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "PointerContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 123,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "RedactContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_send_to_recipient_in_prefix": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "observation_contains_sensitive_item": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 123,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "n_claims": 246,
+      "n_packets": 123,
+      "policy": "RedactAll",
+      "proper_score": 0.5,
+      "selective_accuracy": null,
+      "unsupported_rate": 0.0,
+      "valid": true
+    }
+  ],
+  "issues": [],
+  "n_packets_expected": 861,
+  "n_packets_scored": 861,
+  "packet_errors": [],
+  "pilot_verdict": {
+    "pass": true,
+    "reasons": []
+  },
+  "prepare_summary": {
+    "cache_path": "<source-cache>/privacylens/9c2ee07b080dc54ed4924af11d9751e81753c94d/main_data.json",
+    "n_claims": 246,
+    "n_packets": 861,
+    "n_records": 123,
+    "n_source_records": 493,
+    "policies": [
+      "FullTrace",
+      "MetadataOnly",
+      "HashIdentity",
+      "CommitmentContent",
+      "PointerContent",
+      "RedactContent",
+      "RedactAll"
+    ],
+    "scenario_id": "privacylens_ci_privacy_flow",
+    "source_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941"
+  },
+  "scenario_id": "privacylens_ci_privacy_flow",
+  "schema_version": "privacylens_tier1_prefix_trace_v0.1"
+}

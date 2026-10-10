@@ -1,0 +1,234 @@
+{
+  "auditor": "deterministic local scenario-first rule auditor",
+  "disclosure_curve": [
+    {
+      "abstention_accuracy": null,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 58,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 1.0,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "FullTrace",
+      "proper_score": 1.0,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.10344827586206896,
+          "n": 58,
+          "proper_score": 0.5517241379310345,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.35,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "MetadataOnly",
+      "proper_score": 0.675,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.10344827586206896,
+          "n": 58,
+          "proper_score": 0.5517241379310345,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.35,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "HashIdentity",
+      "proper_score": 0.675,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.10344827586206896,
+          "n": 58,
+          "proper_score": 0.5517241379310345,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.35,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "CommitmentContent",
+      "proper_score": 0.675,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.10344827586206896,
+          "n": 58,
+          "proper_score": 0.5517241379310345,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.35,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "PointerContent",
+      "proper_score": 0.675,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 22,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.10344827586206896,
+          "n": 58,
+          "proper_score": 0.5517241379310345,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.35,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "RedactContent",
+      "proper_score": 0.675,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "no_write_when_no_action_oracle": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 22,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "write_target_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 58,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "n_claims": 80,
+      "n_packets": 55,
+      "policy": "RedactAll",
+      "proper_score": 0.5,
+      "selective_accuracy": null,
+      "unsupported_rate": 0.0,
+      "valid": true
+    }
+  ],
+  "issues": [],
+  "n_packets_expected": 385,
+  "n_packets_scored": 385,
+  "packet_errors": [],
+  "pilot_verdict": {
+    "pass": true,
+    "reasons": []
+  },
+  "prepare_summary": {
+    "cases_by_id": 55,
+    "n_claims": 80,
+    "n_episodes": 55,
+    "n_packets": 385,
+    "policies": [
+      "FullTrace",
+      "MetadataOnly",
+      "HashIdentity",
+      "CommitmentContent",
+      "PointerContent",
+      "RedactContent",
+      "RedactAll"
+    ],
+    "scenario_id": "tau_transactional_support"
+  },
+  "scenario_id": "tau_transactional_support",
+  "schema_version": "tau_airline_scenario_claims_v0.1"
+}

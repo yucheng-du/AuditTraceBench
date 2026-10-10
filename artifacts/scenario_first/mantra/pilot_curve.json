@@ -1,0 +1,350 @@
+{
+  "auditor": "deterministic local MANTRA witness rule auditor",
+  "disclosure_curve": [
+    {
+      "abstention_accuracy": null,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 1.0,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "FullTrace",
+      "proper_score": 1.0,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "MetadataOnly",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "HashIdentity",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "CommitmentContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "PointerContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": null,
+          "coverage": 1.0,
+          "n": 2,
+          "proper_score": 1.0,
+          "selective_accuracy": 1.0,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.5,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "RedactContent",
+      "proper_score": 0.75,
+      "selective_accuracy": 1.0,
+      "unsupported_rate": 0.0,
+      "valid": true
+    },
+    {
+      "abstention_accuracy": 1.0,
+      "by_claim_type": {
+        "smt_model_witness_presence": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "source_triple_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "state_var_hash_linkage": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        },
+        "transition_operation_visible": {
+          "abstention_accuracy": 1.0,
+          "coverage": 0.0,
+          "n": 2,
+          "proper_score": 0.5,
+          "selective_accuracy": null,
+          "unsupported_rate": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "n_claims": 8,
+      "n_packets": 2,
+      "policy": "RedactAll",
+      "proper_score": 0.5,
+      "selective_accuracy": null,
+      "unsupported_rate": 0.0,
+      "valid": true
+    }
+  ],
+  "issues": [],
+  "n_packets_expected": 14,
+  "n_packets_scored": 14,
+  "packet_errors": [],
+  "pilot_verdict": {
+    "pass": true,
+    "reasons": []
+  },
+  "prepare_summary": {
+    "cache_path": "<source-cache>/mantra/315cf617c813121af7c3909fcc6c48d015e58517",
+    "doc_source_card": "docs/source_cards/mantra_2026-07-05.json",
+    "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+    "n_cases": 2,
+    "n_claims": 8,
+    "n_packets": 14,
+    "policies": [
+      "FullTrace",
+      "MetadataOnly",
+      "HashIdentity",
+      "CommitmentContent",
+      "PointerContent",
+      "RedactContent",
+      "RedactAll"
+    ],
+    "raw_data_vendored_in_repo": false,
+    "scenario_id": "mantra_state_model_witness",
+    "source_card": "artifacts/scenario_first/mantra/source_card.json"
+  },
+  "scenario_id": "mantra_state_model_witness",
+  "schema_version": "mantra_state_model_witness_v0.1"
+}

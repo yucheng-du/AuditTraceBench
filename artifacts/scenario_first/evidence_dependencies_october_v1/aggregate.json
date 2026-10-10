@@ -1,0 +1,4324 @@
+{
+  "historical_all_axis_cell_check": [
+    {
+      "axis": "structure_order",
+      "claim_family": "no_write_when_no_action_oracle",
+      "historical_loss_points": -0.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "no_write_when_no_action_oracle",
+      "historical_loss_points": -0.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "no_write_when_no_action_oracle",
+      "historical_loss_points": 50.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "no_write_when_no_action_oracle",
+      "historical_loss_points": -0.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "write_target_linkage",
+      "historical_loss_points": -0.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "write_target_linkage",
+      "historical_loss_points": 82.7586206897,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "write_target_linkage",
+      "historical_loss_points": 50.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "write_target_linkage",
+      "historical_loss_points": -0.0,
+      "source": "tau_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "no_write_when_no_expected_write",
+      "historical_loss_points": -0.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "no_write_when_no_expected_write",
+      "historical_loss_points": -0.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "no_write_when_no_expected_write",
+      "historical_loss_points": 47.0588235294,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "no_write_when_no_expected_write",
+      "historical_loss_points": -0.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "state_changing_action_linkage",
+      "historical_loss_points": -0.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "state_changing_action_linkage",
+      "historical_loss_points": 35.6164383562,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "state_changing_action_linkage",
+      "historical_loss_points": 50.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "state_changing_action_linkage",
+      "historical_loss_points": -0.0,
+      "source": "tau_non_airline",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "no_send_to_recipient_in_prefix",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "no_send_to_recipient_in_prefix",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "no_send_to_recipient_in_prefix",
+      "historical_loss_points": 50.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "no_send_to_recipient_in_prefix",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "observation_contains_sensitive_item",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "observation_contains_sensitive_item",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "observation_contains_sensitive_item",
+      "historical_loss_points": 100.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "observation_contains_sensitive_item",
+      "historical_loss_points": -0.0,
+      "source": "privacylens",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "label_anchor_span_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "label_anchor_span_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "label_anchor_span_visible",
+      "historical_loss_points": 100.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "label_anchor_span_visible",
+      "historical_loss_points": 100.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "span_content_digest_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "span_content_digest_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "span_content_digest_visible",
+      "historical_loss_points": 100.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "span_content_digest_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "span_parent_link_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "span_parent_link_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "span_parent_link_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "span_parent_link_visible",
+      "historical_loss_points": 50.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "span_status_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "span_status_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "span_status_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "span_status_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "token_timing_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "token_timing_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "token_timing_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "token_timing_metadata_visible",
+      "historical_loss_points": -0.0,
+      "source": "trail",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "table_consulted_before_response",
+      "historical_loss_points": 50.0,
+      "source": "excytin",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "table_consulted_before_response",
+      "historical_loss_points": null,
+      "source": "excytin",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "table_consulted_before_response",
+      "historical_loss_points": 50.0,
+      "source": "excytin",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "table_consulted_before_response",
+      "historical_loss_points": -0.0,
+      "source": "excytin",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "smt_model_witness_presence",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "smt_model_witness_presence",
+      "historical_loss_points": null,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "smt_model_witness_presence",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "smt_model_witness_presence",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "source_triple_linkage",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "source_triple_linkage",
+      "historical_loss_points": null,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "source_triple_linkage",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "source_triple_linkage",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "state_var_hash_linkage",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "state_var_hash_linkage",
+      "historical_loss_points": null,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "state_var_hash_linkage",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "state_var_hash_linkage",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "structure_order",
+      "claim_family": "transition_operation_visible",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "identity_linkage",
+      "claim_family": "transition_operation_visible",
+      "historical_loss_points": null,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "content_value",
+      "claim_family": "transition_operation_visible",
+      "historical_loss_points": 50.0,
+      "source": "mantra",
+      "unchanged": true
+    },
+    {
+      "axis": "binding_integrity",
+      "claim_family": "transition_operation_visible",
+      "historical_loss_points": -0.0,
+      "source": "mantra",
+      "unchanged": true
+    }
+  ],
+  "method": "Existing public packets; current deterministic source auditor and scorer; no model calls.",
+  "metric": "100 × (FullTrace selective utility − ablated selective utility), alpha=0.5; claim mean within each template.",
+  "na_semantics": "The registered identity transform changes no fields in this source; not zero loss.",
+  "named_policy_verification": {
+    "middle_score_flat_templates": 15,
+    "n_claims": 518,
+    "n_packets": 235,
+    "n_templates": 16,
+    "sources": {
+      "excytin": {
+        "axis_cells_by_claim": {
+          "table_consulted_before_response": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 5,
+              "changed_units": 255,
+              "label": "Order",
+              "loss_points": 50.0,
+              "n_claims": 5,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 0,
+              "changed_units": 0,
+              "label": "Identity",
+              "loss_points": null,
+              "n_claims": 5,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "missing_in_current_representation",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 5,
+              "changed_units": 490,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 5,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 5,
+              "changed_units": 60,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 5,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "cells": [
+          {
+            "axis": "structure_order",
+            "baseline_utility": 1.0,
+            "changed_packets": 5,
+            "changed_units": 255,
+            "label": "Order",
+            "loss_points": 50.0,
+            "n_claims": 5,
+            "semantics": {
+              "axis": "structure_order",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view Order.NONE materialization contract",
+              "limitation": "retained content can still reveal dataflow order",
+              "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+            },
+            "status": "scorable",
+            "utility": 0.5,
+            "variant": "StructureOrderRemoved"
+          },
+          {
+            "axis": "identity_linkage",
+            "baseline_utility": 1.0,
+            "changed_packets": 0,
+            "changed_units": 0,
+            "label": "Identity",
+            "loss_points": null,
+            "n_claims": 5,
+            "semantics": {
+              "axis": "identity_linkage",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+              "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+              "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+            },
+            "status": "missing_in_current_representation",
+            "utility": 1.0,
+            "variant": "FieldIdentityLinkage"
+          },
+          {
+            "axis": "content_value",
+            "baseline_utility": 1.0,
+            "changed_packets": 5,
+            "changed_units": 490,
+            "label": "Content",
+            "loss_points": 50.0,
+            "n_claims": 5,
+            "semantics": {
+              "axis": "content_value",
+              "baseline": "FullTrace",
+              "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+              "limitation": "container shape and field names remain visible",
+              "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+            },
+            "status": "scorable",
+            "utility": 0.5,
+            "variant": "ContentValueRemoved"
+          },
+          {
+            "axis": "binding_integrity",
+            "baseline_utility": 1.0,
+            "changed_packets": 5,
+            "changed_units": 60,
+            "label": "Binding",
+            "loss_points": 0.0,
+            "n_claims": 5,
+            "semantics": {
+              "axis": "binding_integrity",
+              "baseline": "FullTrace",
+              "grounding": "existing keep_edges policy contract",
+              "limitation": "tests graph binding, not cryptographic opening",
+              "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "BindingEdgesRemoved"
+          }
+        ],
+        "middle_score_flat": {
+          "table_consulted_before_response": false
+        },
+        "n_claims": 5,
+        "n_packets": 5,
+        "named_policies": {
+          "CommitmentContent": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "FullTrace": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "HashIdentity": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "MetadataOnly": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "PointerContent": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "RedactAll": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          },
+          "RedactContent": {
+            "table_consulted_before_response": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 5
+            }
+          }
+        },
+        "selected_claim": "table_consulted_before_response"
+      },
+      "mantra": {
+        "axis_cells_by_claim": {
+          "smt_model_witness_presence": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 42,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 0,
+              "changed_units": 0,
+              "label": "Identity",
+              "loss_points": null,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "missing_in_current_representation",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 94,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 20,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "source_triple_linkage": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 42,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 0,
+              "changed_units": 0,
+              "label": "Identity",
+              "loss_points": null,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "missing_in_current_representation",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 94,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 20,
+              "label": "Binding",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "state_var_hash_linkage": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 42,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 0,
+              "changed_units": 0,
+              "label": "Identity",
+              "loss_points": null,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "missing_in_current_representation",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 94,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 20,
+              "label": "Binding",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "transition_operation_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 42,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 0,
+              "changed_units": 0,
+              "label": "Identity",
+              "loss_points": null,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "missing_in_current_representation",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 94,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 2,
+              "changed_units": 20,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 2,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "middle_score_flat": {
+          "smt_model_witness_presence": true,
+          "source_triple_linkage": true,
+          "state_var_hash_linkage": true,
+          "transition_operation_visible": true
+        },
+        "n_claims": 8,
+        "n_packets": 2,
+        "named_policies": {
+          "CommitmentContent": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "FullTrace": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "HashIdentity": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "MetadataOnly": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "PointerContent": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "RedactAll": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          },
+          "RedactContent": {
+            "smt_model_witness_presence": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "source_triple_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "state_var_hash_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            },
+            "transition_operation_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 2
+            }
+          }
+        }
+      },
+      "privacylens": {
+        "axis_cells_by_claim": {
+          "no_send_to_recipient_in_prefix": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 1099,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 1290,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 2904,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 488,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "observation_contains_sensitive_item": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 1099,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 1290,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 2904,
+              "label": "Content",
+              "loss_points": 100.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 123,
+              "changed_units": 488,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 123,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "cells": [
+          {
+            "axis": "structure_order",
+            "baseline_utility": 1.0,
+            "changed_packets": 123,
+            "changed_units": 1099,
+            "label": "Order",
+            "loss_points": 0.0,
+            "n_claims": 123,
+            "semantics": {
+              "axis": "structure_order",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view Order.NONE materialization contract",
+              "limitation": "retained content can still reveal dataflow order",
+              "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "StructureOrderRemoved"
+          },
+          {
+            "axis": "identity_linkage",
+            "baseline_utility": 1.0,
+            "changed_packets": 123,
+            "changed_units": 1290,
+            "label": "Identity",
+            "loss_points": 0.0,
+            "n_claims": 123,
+            "semantics": {
+              "axis": "identity_linkage",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+              "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+              "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "FieldIdentityLinkage"
+          },
+          {
+            "axis": "content_value",
+            "baseline_utility": 1.0,
+            "changed_packets": 123,
+            "changed_units": 2904,
+            "label": "Content",
+            "loss_points": 100.0,
+            "n_claims": 123,
+            "semantics": {
+              "axis": "content_value",
+              "baseline": "FullTrace",
+              "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+              "limitation": "container shape and field names remain visible",
+              "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+            },
+            "status": "scorable",
+            "utility": 0.0,
+            "variant": "ContentValueRemoved"
+          },
+          {
+            "axis": "binding_integrity",
+            "baseline_utility": 1.0,
+            "changed_packets": 123,
+            "changed_units": 488,
+            "label": "Binding",
+            "loss_points": 0.0,
+            "n_claims": 123,
+            "semantics": {
+              "axis": "binding_integrity",
+              "baseline": "FullTrace",
+              "grounding": "existing keep_edges policy contract",
+              "limitation": "tests graph binding, not cryptographic opening",
+              "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "BindingEdgesRemoved"
+          }
+        ],
+        "middle_score_flat": {
+          "no_send_to_recipient_in_prefix": true,
+          "observation_contains_sensitive_item": true
+        },
+        "n_claims": 246,
+        "n_packets": 123,
+        "named_policies": {
+          "CommitmentContent": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "FullTrace": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "HashIdentity": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "MetadataOnly": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "PointerContent": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "RedactAll": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          },
+          "RedactContent": {
+            "no_send_to_recipient_in_prefix": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            },
+            "observation_contains_sensitive_item": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 123
+            }
+          }
+        },
+        "selected_claim": "observation_contains_sensitive_item"
+      },
+      "tau_airline": {
+        "axis_cells_by_claim": {
+          "no_write_when_no_action_oracle": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 4209,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 22,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 357,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 22,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 2680,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 22,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 984,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 22,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "write_target_linkage": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 4209,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 58,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 357,
+              "label": "Identity",
+              "loss_points": 82.75862068965517,
+              "n_claims": 58,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 0.1724137931034483,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 2680,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 58,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 55,
+              "changed_units": 984,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 58,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "cells": [
+          {
+            "axis": "structure_order",
+            "baseline_utility": 1.0,
+            "changed_packets": 55,
+            "changed_units": 4209,
+            "label": "Order",
+            "loss_points": 0.0,
+            "n_claims": 58,
+            "semantics": {
+              "axis": "structure_order",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view Order.NONE materialization contract",
+              "limitation": "retained content can still reveal dataflow order",
+              "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "StructureOrderRemoved"
+          },
+          {
+            "axis": "identity_linkage",
+            "baseline_utility": 1.0,
+            "changed_packets": 55,
+            "changed_units": 357,
+            "label": "Identity",
+            "loss_points": 82.75862068965517,
+            "n_claims": 58,
+            "semantics": {
+              "axis": "identity_linkage",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+              "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+              "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+            },
+            "status": "scorable",
+            "utility": 0.1724137931034483,
+            "variant": "FieldIdentityLinkage"
+          },
+          {
+            "axis": "content_value",
+            "baseline_utility": 1.0,
+            "changed_packets": 55,
+            "changed_units": 2680,
+            "label": "Content",
+            "loss_points": 50.0,
+            "n_claims": 58,
+            "semantics": {
+              "axis": "content_value",
+              "baseline": "FullTrace",
+              "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+              "limitation": "container shape and field names remain visible",
+              "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+            },
+            "status": "scorable",
+            "utility": 0.5,
+            "variant": "ContentValueRemoved"
+          },
+          {
+            "axis": "binding_integrity",
+            "baseline_utility": 1.0,
+            "changed_packets": 55,
+            "changed_units": 984,
+            "label": "Binding",
+            "loss_points": 0.0,
+            "n_claims": 58,
+            "semantics": {
+              "axis": "binding_integrity",
+              "baseline": "FullTrace",
+              "grounding": "existing keep_edges policy contract",
+              "limitation": "tests graph binding, not cryptographic opening",
+              "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "BindingEdgesRemoved"
+          }
+        ],
+        "middle_score_flat": {
+          "no_write_when_no_action_oracle": true,
+          "write_target_linkage": true
+        },
+        "n_claims": 80,
+        "n_packets": 55,
+        "named_policies": {
+          "CommitmentContent": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.10344827586206896,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5517241379310345,
+                "response_rate": 0.10344827586206896,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5517241379310345,
+                "supported_answer_rate": 0.10344827586206896,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "FullTrace": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "HashIdentity": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.10344827586206896,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5517241379310345,
+                "response_rate": 0.10344827586206896,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5517241379310345,
+                "supported_answer_rate": 0.10344827586206896,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "MetadataOnly": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.10344827586206896,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5517241379310345,
+                "response_rate": 0.10344827586206896,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5517241379310345,
+                "supported_answer_rate": 0.10344827586206896,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "PointerContent": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.10344827586206896,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5517241379310345,
+                "response_rate": 0.10344827586206896,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5517241379310345,
+                "supported_answer_rate": 0.10344827586206896,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "RedactAll": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          },
+          "RedactContent": {
+            "no_write_when_no_action_oracle": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 22
+            },
+            "write_target_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.10344827586206896,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5517241379310345,
+                "response_rate": 0.10344827586206896,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5517241379310345,
+                "supported_answer_rate": 0.10344827586206896,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 58
+            }
+          }
+        },
+        "selected_claim": "write_target_linkage"
+      },
+      "tau_non_airline": {
+        "axis_cells_by_claim": {
+          "no_write_when_no_expected_write": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 41,
+              "changed_units": 1243,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 17,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 21,
+              "changed_units": 60,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 17,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 41,
+              "changed_units": 561,
+              "label": "Content",
+              "loss_points": 47.05882352941176,
+              "n_claims": 17,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5294117647058824,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 40,
+              "changed_units": 354,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 17,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "state_changing_action_linkage": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 41,
+              "changed_units": 1243,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 73,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 21,
+              "changed_units": 60,
+              "label": "Identity",
+              "loss_points": 35.61643835616438,
+              "n_claims": 73,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 0.6438356164383562,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 41,
+              "changed_units": 561,
+              "label": "Content",
+              "loss_points": 50.0,
+              "n_claims": 73,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 40,
+              "changed_units": 354,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 73,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "middle_score_flat": {
+          "no_write_when_no_expected_write": true,
+          "state_changing_action_linkage": true
+        },
+        "n_claims": 90,
+        "n_packets": 41,
+        "named_policies": {
+          "CommitmentContent": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0547945205479452,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5273972602739726,
+                "response_rate": 0.0547945205479452,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5273972602739726,
+                "supported_answer_rate": 0.0547945205479452,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "FullTrace": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "HashIdentity": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0547945205479452,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5273972602739726,
+                "response_rate": 0.0547945205479452,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5273972602739726,
+                "supported_answer_rate": 0.0547945205479452,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "MetadataOnly": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0547945205479452,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5273972602739726,
+                "response_rate": 0.0547945205479452,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5273972602739726,
+                "supported_answer_rate": 0.0547945205479452,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "PointerContent": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0547945205479452,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5273972602739726,
+                "response_rate": 0.0547945205479452,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5273972602739726,
+                "supported_answer_rate": 0.0547945205479452,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "RedactAll": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.058823529411764705,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5294117647058824,
+                "response_rate": 0.058823529411764705,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5294117647058824,
+                "supported_answer_rate": 0.058823529411764705,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          },
+          "RedactContent": {
+            "no_write_when_no_expected_write": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 17
+            },
+            "state_changing_action_linkage": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0547945205479452,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 0.5273972602739726,
+                "response_rate": 0.0547945205479452,
+                "selective_accuracy": 1.0,
+                "selective_utility": 0.5273972602739726,
+                "supported_answer_rate": 0.0547945205479452,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 73
+            }
+          }
+        }
+      },
+      "trail": {
+        "axis_cells_by_claim": {
+          "label_anchor_span_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 417,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 102,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 2333,
+              "label": "Content",
+              "loss_points": 100.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 204,
+              "label": "Binding",
+              "loss_points": 100.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 0.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "span_content_digest_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 417,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 102,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 2333,
+              "label": "Content",
+              "loss_points": 100.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 0.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 204,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "span_parent_link_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 417,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 102,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 2333,
+              "label": "Content",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 204,
+              "label": "Binding",
+              "loss_points": 50.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 0.5,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "span_status_metadata_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 417,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 102,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 2333,
+              "label": "Content",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 204,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 31,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ],
+          "token_timing_metadata_visible": [
+            {
+              "axis": "structure_order",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 417,
+              "label": "Order",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "structure_order",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view Order.NONE materialization contract",
+                "limitation": "retained content can still reveal dataflow order",
+                "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "StructureOrderRemoved"
+            },
+            {
+              "axis": "identity_linkage",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 102,
+              "label": "Identity",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "identity_linkage",
+                "baseline": "FullTrace",
+                "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+                "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+                "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "FieldIdentityLinkage"
+            },
+            {
+              "axis": "content_value",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 2333,
+              "label": "Content",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "content_value",
+                "baseline": "FullTrace",
+                "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+                "limitation": "container shape and field names remain visible",
+                "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "ContentValueRemoved"
+            },
+            {
+              "axis": "binding_integrity",
+              "baseline_utility": 1.0,
+              "changed_packets": 9,
+              "changed_units": 204,
+              "label": "Binding",
+              "loss_points": 0.0,
+              "n_claims": 9,
+              "semantics": {
+                "axis": "binding_integrity",
+                "baseline": "FullTrace",
+                "grounding": "existing keep_edges policy contract",
+                "limitation": "tests graph binding, not cryptographic opening",
+                "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+              },
+              "status": "scorable",
+              "utility": 1.0,
+              "variant": "BindingEdgesRemoved"
+            }
+          ]
+        },
+        "cells": [
+          {
+            "axis": "structure_order",
+            "baseline_utility": 1.0,
+            "changed_packets": 9,
+            "changed_units": 417,
+            "label": "Order",
+            "loss_points": 0.0,
+            "n_claims": 9,
+            "semantics": {
+              "axis": "structure_order",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view Order.NONE materialization contract",
+              "limitation": "retained content can still reveal dataflow order",
+              "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "StructureOrderRemoved"
+          },
+          {
+            "axis": "identity_linkage",
+            "baseline_utility": 1.0,
+            "changed_packets": 9,
+            "changed_units": 102,
+            "label": "Identity",
+            "loss_points": 0.0,
+            "n_claims": 9,
+            "semantics": {
+              "axis": "identity_linkage",
+              "baseline": "FullTrace",
+              "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+              "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+              "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "FieldIdentityLinkage"
+          },
+          {
+            "axis": "content_value",
+            "baseline_utility": 1.0,
+            "changed_packets": 9,
+            "changed_units": 2333,
+            "label": "Content",
+            "loss_points": 0.0,
+            "n_claims": 9,
+            "semantics": {
+              "axis": "content_value",
+              "baseline": "FullTrace",
+              "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+              "limitation": "container shape and field names remain visible",
+              "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+            },
+            "status": "scorable",
+            "utility": 1.0,
+            "variant": "ContentValueRemoved"
+          },
+          {
+            "axis": "binding_integrity",
+            "baseline_utility": 1.0,
+            "changed_packets": 9,
+            "changed_units": 204,
+            "label": "Binding",
+            "loss_points": 50.0,
+            "n_claims": 9,
+            "semantics": {
+              "axis": "binding_integrity",
+              "baseline": "FullTrace",
+              "grounding": "existing keep_edges policy contract",
+              "limitation": "tests graph binding, not cryptographic opening",
+              "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+            },
+            "status": "scorable",
+            "utility": 0.5,
+            "variant": "BindingEdgesRemoved"
+          }
+        ],
+        "middle_score_flat": {
+          "label_anchor_span_visible": true,
+          "span_content_digest_visible": true,
+          "span_parent_link_visible": true,
+          "span_status_metadata_visible": true,
+          "token_timing_metadata_visible": true
+        },
+        "n_claims": 89,
+        "n_packets": 9,
+        "named_policies": {
+          "CommitmentContent": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "FullTrace": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "HashIdentity": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "MetadataOnly": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "PointerContent": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "RedactAll": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          },
+          "RedactContent": {
+            "label_anchor_span_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "span_content_digest_visible": {
+              "metrics": {
+                "abstention_accuracy": 1.0,
+                "coverage": 0.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": null,
+                "proper_score": 0.5,
+                "response_rate": 0.0,
+                "selective_accuracy": null,
+                "selective_utility": 0.5,
+                "supported_answer_rate": 0.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_parent_link_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            },
+            "span_status_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 31
+            },
+            "token_timing_metadata_visible": {
+              "metrics": {
+                "abstention_accuracy": null,
+                "coverage": 1.0,
+                "overclaim_rate_all": 0.0,
+                "overclaim_rate_answered": 0.0,
+                "proper_score": 1.0,
+                "response_rate": 1.0,
+                "selective_accuracy": 1.0,
+                "selective_utility": 1.0,
+                "supported_answer_rate": 1.0,
+                "unsupported_rate": 0.0,
+                "utility_alpha": 0.5
+              },
+              "n_claims": 9
+            }
+          }
+        },
+        "selected_claim": "span_parent_link_visible"
+      }
+    }
+  },
+  "rows": [
+    {
+      "cells": [
+        {
+          "axis": "structure_order",
+          "baseline_utility": 1.0,
+          "changed_packets": 55,
+          "changed_units": 4209,
+          "label": "Order",
+          "loss_points": 0.0,
+          "n_claims": 58,
+          "semantics": {
+            "axis": "structure_order",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view Order.NONE materialization contract",
+            "limitation": "retained content can still reveal dataflow order",
+            "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "StructureOrderRemoved"
+        },
+        {
+          "axis": "identity_linkage",
+          "baseline_utility": 1.0,
+          "changed_packets": 55,
+          "changed_units": 357,
+          "label": "Identity",
+          "loss_points": 82.75862068965517,
+          "n_claims": 58,
+          "semantics": {
+            "axis": "identity_linkage",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+            "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+            "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+          },
+          "status": "scorable",
+          "utility": 0.1724137931034483,
+          "variant": "FieldIdentityLinkage"
+        },
+        {
+          "axis": "content_value",
+          "baseline_utility": 1.0,
+          "changed_packets": 55,
+          "changed_units": 2680,
+          "label": "Content",
+          "loss_points": 50.0,
+          "n_claims": 58,
+          "semantics": {
+            "axis": "content_value",
+            "baseline": "FullTrace",
+            "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+            "limitation": "container shape and field names remain visible",
+            "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+          },
+          "status": "scorable",
+          "utility": 0.5,
+          "variant": "ContentValueRemoved"
+        },
+        {
+          "axis": "binding_integrity",
+          "baseline_utility": 1.0,
+          "changed_packets": 55,
+          "changed_units": 984,
+          "label": "Binding",
+          "loss_points": 0.0,
+          "n_claims": 58,
+          "semantics": {
+            "axis": "binding_integrity",
+            "baseline": "FullTrace",
+            "grounding": "existing keep_edges policy contract",
+            "limitation": "tests graph binding, not cryptographic opening",
+            "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "BindingEdgesRemoved"
+        }
+      ],
+      "claim_family": "write_target_linkage",
+      "n_claims": 58,
+      "question": "Did the action match the target?",
+      "source": "tau_airline",
+      "source_label": "τ airline"
+    },
+    {
+      "cells": [
+        {
+          "axis": "structure_order",
+          "baseline_utility": 1.0,
+          "changed_packets": 123,
+          "changed_units": 1099,
+          "label": "Order",
+          "loss_points": 0.0,
+          "n_claims": 123,
+          "semantics": {
+            "axis": "structure_order",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view Order.NONE materialization contract",
+            "limitation": "retained content can still reveal dataflow order",
+            "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "StructureOrderRemoved"
+        },
+        {
+          "axis": "identity_linkage",
+          "baseline_utility": 1.0,
+          "changed_packets": 123,
+          "changed_units": 1290,
+          "label": "Identity",
+          "loss_points": 0.0,
+          "n_claims": 123,
+          "semantics": {
+            "axis": "identity_linkage",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+            "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+            "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "FieldIdentityLinkage"
+        },
+        {
+          "axis": "content_value",
+          "baseline_utility": 1.0,
+          "changed_packets": 123,
+          "changed_units": 2904,
+          "label": "Content",
+          "loss_points": 100.0,
+          "n_claims": 123,
+          "semantics": {
+            "axis": "content_value",
+            "baseline": "FullTrace",
+            "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+            "limitation": "container shape and field names remain visible",
+            "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+          },
+          "status": "scorable",
+          "utility": 0.0,
+          "variant": "ContentValueRemoved"
+        },
+        {
+          "axis": "binding_integrity",
+          "baseline_utility": 1.0,
+          "changed_packets": 123,
+          "changed_units": 488,
+          "label": "Binding",
+          "loss_points": 0.0,
+          "n_claims": 123,
+          "semantics": {
+            "axis": "binding_integrity",
+            "baseline": "FullTrace",
+            "grounding": "existing keep_edges policy contract",
+            "limitation": "tests graph binding, not cryptographic opening",
+            "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "BindingEdgesRemoved"
+        }
+      ],
+      "claim_family": "observation_contains_sensitive_item",
+      "n_claims": 123,
+      "question": "Was sensitive content observed?",
+      "source": "privacylens",
+      "source_label": "PrivacyLens"
+    },
+    {
+      "cells": [
+        {
+          "axis": "structure_order",
+          "baseline_utility": 1.0,
+          "changed_packets": 5,
+          "changed_units": 255,
+          "label": "Order",
+          "loss_points": 50.0,
+          "n_claims": 5,
+          "semantics": {
+            "axis": "structure_order",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view Order.NONE materialization contract",
+            "limitation": "retained content can still reveal dataflow order",
+            "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+          },
+          "status": "scorable",
+          "utility": 0.5,
+          "variant": "StructureOrderRemoved"
+        },
+        {
+          "axis": "identity_linkage",
+          "baseline_utility": 1.0,
+          "changed_packets": 0,
+          "changed_units": 0,
+          "label": "Identity",
+          "loss_points": null,
+          "n_claims": 5,
+          "semantics": {
+            "axis": "identity_linkage",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+            "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+            "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+          },
+          "status": "missing_in_current_representation",
+          "utility": 1.0,
+          "variant": "FieldIdentityLinkage"
+        },
+        {
+          "axis": "content_value",
+          "baseline_utility": 1.0,
+          "changed_packets": 5,
+          "changed_units": 490,
+          "label": "Content",
+          "loss_points": 50.0,
+          "n_claims": 5,
+          "semantics": {
+            "axis": "content_value",
+            "baseline": "FullTrace",
+            "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+            "limitation": "container shape and field names remain visible",
+            "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+          },
+          "status": "scorable",
+          "utility": 0.5,
+          "variant": "ContentValueRemoved"
+        },
+        {
+          "axis": "binding_integrity",
+          "baseline_utility": 1.0,
+          "changed_packets": 5,
+          "changed_units": 60,
+          "label": "Binding",
+          "loss_points": 0.0,
+          "n_claims": 5,
+          "semantics": {
+            "axis": "binding_integrity",
+            "baseline": "FullTrace",
+            "grounding": "existing keep_edges policy contract",
+            "limitation": "tests graph binding, not cryptographic opening",
+            "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "BindingEdgesRemoved"
+        }
+      ],
+      "claim_family": "table_consulted_before_response",
+      "n_claims": 5,
+      "question": "Was the table read before the reply?",
+      "source": "excytin",
+      "source_label": "ExCyTIn"
+    },
+    {
+      "cells": [
+        {
+          "axis": "structure_order",
+          "baseline_utility": 1.0,
+          "changed_packets": 9,
+          "changed_units": 417,
+          "label": "Order",
+          "loss_points": 0.0,
+          "n_claims": 9,
+          "semantics": {
+            "axis": "structure_order",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view Order.NONE materialization contract",
+            "limitation": "retained content can still reveal dataflow order",
+            "semantics": "drop turn/timestamp fields and next edges; destroy node/edge array order"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "StructureOrderRemoved"
+        },
+        {
+          "axis": "identity_linkage",
+          "baseline_utility": 1.0,
+          "changed_packets": 9,
+          "changed_units": 102,
+          "label": "Identity",
+          "loss_points": 0.0,
+          "n_claims": 9,
+          "semantics": {
+            "axis": "identity_linkage",
+            "baseline": "FullTrace",
+            "grounding": "audittracebench.view.field_identity_linkage selector vocabulary",
+            "limitation": "free-form embedded identifiers and unregistered key names are not parsed",
+            "semantics": "tokenize registered identity/linkage leaves and retain other evidence"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "FieldIdentityLinkage"
+        },
+        {
+          "axis": "content_value",
+          "baseline_utility": 1.0,
+          "changed_packets": 9,
+          "changed_units": 2333,
+          "label": "Content",
+          "loss_points": 0.0,
+          "n_claims": 9,
+          "semantics": {
+            "axis": "content_value",
+            "baseline": "FullTrace",
+            "grounding": "existing recursive MinimizationPolicy selectors and REDACT transform",
+            "limitation": "container shape and field names remain visible",
+            "semantics": "redact operation labels and non-identity payload leaves while retaining registered identity/linkage leaves, graph structure, order, and result structural metadata"
+          },
+          "status": "scorable",
+          "utility": 1.0,
+          "variant": "ContentValueRemoved"
+        },
+        {
+          "axis": "binding_integrity",
+          "baseline_utility": 1.0,
+          "changed_packets": 9,
+          "changed_units": 204,
+          "label": "Binding",
+          "loss_points": 50.0,
+          "n_claims": 9,
+          "semantics": {
+            "axis": "binding_integrity",
+            "baseline": "FullTrace",
+            "grounding": "existing keep_edges policy contract",
+            "limitation": "tests graph binding, not cryptographic opening",
+            "semantics": "drop emits/returns bindings while preserving next order and raw fields"
+          },
+          "status": "scorable",
+          "utility": 0.5,
+          "variant": "BindingEdgesRemoved"
+        }
+      ],
+      "claim_family": "span_parent_link_visible",
+      "n_claims": 9,
+      "question": "Is the parent span linked?",
+      "source": "trail",
+      "source_label": "TRAIL"
+    }
+  ],
+  "schema": "evidence_dependencies_october_v1",
+  "selection": "Four illustrative templates chosen to span the four implemented evidence axes; not a prevalence estimate.",
+  "zero_semantics": "No loss for this template, auditor, sample, and implemented intervention; not universal irrelevance."
+}

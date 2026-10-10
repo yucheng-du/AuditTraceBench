@@ -1,0 +1,7 @@
+source,cases,claims,nominal_policies,nominal_middle_policies,effective_middle_representation_profiles,effective_middle_evidence_profiles,middle_score_points,mean_middle_packet_states_per_case,mean_middle_evidence_states_per_claim,middle_score_flat,middle_pareto_front
+tau_airline,55,80,7,5,5,1,1,5.0,1.0,True,MetadataOnly
+tau_non_airline,41,90,7,5,5,1,1,5.0,1.0,True,MetadataOnly
+privacylens,123,246,7,5,5,1,1,5.0,1.0,True,MetadataOnly
+trail,9,89,7,5,5,1,1,5.0,1.0,True,MetadataOnly
+excytin,5,5,7,5,5,2,2,5.0,2.0,False,MetadataOnly;RedactContent
+mantra,2,8,7,5,5,1,1,5.0,1.0,True,MetadataOnly

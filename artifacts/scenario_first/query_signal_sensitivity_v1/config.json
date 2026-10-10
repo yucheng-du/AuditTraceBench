@@ -1,0 +1,23 @@
+{
+  "schema_version": "query_signal_sensitivity_v1",
+  "analysis_stage": "post-hoc sensitivity, configured before this run's scored outputs; not preregistered",
+  "base_commit": "b6dd0fb3823d66bf19a9db0c8412d394ebd5667c",
+  "sample": "frozen primary 30 clusters / 125 claims; 12 tau_airline, 9 privacylens, 9 trail",
+  "budget_fractions": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "seeds": [2026090700, 2026090701, 2026090702, 2026090703, 2026090704, 2026090705, 2026090706, 2026090707, 2026090708, 2026090709, 2026090710, 2026090711, 2026090712, 2026090713, 2026090714, 2026090715, 2026090716, 2026090717, 2026090718, 2026090719],
+  "primary_lexical_config": "ngram_cosine.n3.tw1",
+  "lexical_configs": [{"variant": "ngram_cosine", "ngram_size": 3, "target_weight": 1}, {"variant": "bm25", "ngram_size": 3, "target_weight": 1}],
+  "primary_comparison": "CostStratifiedQueryLexical minus MaskedQuery at metadata cap, ngram_cosine.n3.tw1",
+  "secondary_comparison": "QueryLexical minus MaskedQuery under the same query-independent caps; realized spend is an outcome",
+  "budget_contract": "Per-unit canonical public-view bytes and disclosed evidence leaves, interpolated from sparse skeleton to MetadataOnly, independent of all query-aware selections",
+  "exact_cost_contract": "Query-blind seeded greedy allocation fixes quotas for (field-or-edge, singleton byte increment, disclosed leaves); both masked and actual queries select within these identical cost strata",
+  "candidate_contract": "Every visible top-level non-structural node field and graph edge from the same public FullTrace projection; no selected-plan-derived candidates",
+  "query_intervention": "Public question, claim type, and target bag enabled or set empty; identical lexical scoring code, common seeded hash tie-break, common per-atom greedy or quota filler",
+  "primary_endpoint": "supported_answer_rate: answered non-overclaim claims / all claims under unchanged source scorer contract",
+  "secondary_endpoints": ["public_reference_answerable_rate", "answered_correct_credit_rate", "response_rate", "overclaim_rate_all"],
+  "estimand": "Claim mean within cluster; mean over all 20 seeds within cluster; cluster mean within source; equal mean over three sources",
+  "uncertainty": {"method": "paired percentile bootstrap of clusters within source; seeds averaged, not treated as independent samples", "n_resamples": 10000, "confidence": 0.95, "seed": 20260907},
+  "original_comparators": "Recompute existing QueryAwareAEP, QueryAgnosticRosterFirst, SeededRandom and default lexical under the frozen frontier's query-derived realized cap and original three seeds; report separately because these budgets differ",
+  "selection_boundary": "Public projection only; scorer contexts used after selection, read-only; no LLM calls",
+  "configuration_selection": "No score-based tuning or best-seed selection; report both lexical configurations and all budgets"
+}

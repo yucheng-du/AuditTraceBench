@@ -1,0 +1,62 @@
+{
+  "batches": [
+    {
+      "packet_count": 12,
+      "path": "batches/tau_airline.json",
+      "sha256": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908",
+      "source": "tau_airline"
+    },
+    {
+      "packet_count": 9,
+      "path": "batches/privacylens.json",
+      "sha256": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3",
+      "source": "privacylens"
+    },
+    {
+      "packet_count": 9,
+      "path": "batches/trail.json",
+      "sha256": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f",
+      "source": "trail"
+    }
+  ],
+  "cap_policy": "MetadataOnly",
+  "counts": {
+    "batches": 3,
+    "by_source": {
+      "privacylens": 9,
+      "tau_airline": 12,
+      "trail": 9
+    },
+    "packets": 30,
+    "sources": 3
+  },
+  "disclosure_policy": "QueryAware<MetadataOnly>",
+  "external_model_called_by_this_script": false,
+  "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+  "handoff_kind": "public_only_query_aware_real_auditor",
+  "preregistration": {
+    "cap_dimensions": [
+      "canonical_public_view_bytes",
+      "disclosed_evidence_leaves"
+    ],
+    "cap_policy": "MetadataOnly",
+    "cap_semantics": "no-more-than on both dimensions for every unit; MetadataOnly is a numeric upper bound, not exact exposure equality",
+    "commitment_pointer_semantics": "commitments are not opened, pointers are not dereferenced, and neither representation is treated as revealing its underlying content",
+    "method_scope": "hand-written same-source reference for the registered scenario claim types; not learned, independently authored, or a general AEP method",
+    "reference_generator": "scenario_first_rule_compiled_reference_v0.1"
+  },
+  "public_boundary": {
+    "adapter_public_firewall_passed": true,
+    "scorer_context_loaded": false,
+    "sibling_routing_metadata_serialized": false,
+    "source_public_batches_read": false,
+    "validated_sample_handoff_only": true
+  },
+  "schema_version": "scenario_first_aep_real_auditor_handoff_v0.1",
+  "seed": 20260712,
+  "source_sample": {
+    "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "schema_version": "scenario_first_llm_auditor_sample_v0.2"
+  },
+  "status": "ready_for_external_auditor"
+}

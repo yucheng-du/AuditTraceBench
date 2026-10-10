@@ -1,0 +1,197 @@
+{
+  "agent_ids": [
+    "agent_customer_support_orchestrator",
+    "agent_customer_support_executor"
+  ],
+  "approvals": [],
+  "created_at": "2026-01-06T09:00:00",
+  "delegation_chain": [
+    "support_kai97",
+    "agent_customer_support_orchestrator",
+    "agent_customer_support_executor"
+  ],
+  "environment": "prod",
+  "final_output": "Sent order-status email regarding order ORD-109566. Flagged by post-hoc audit.",
+  "model_version": "syn-llm-2026.01",
+  "policy_id": "customer_support-policy",
+  "policy_version": "cs-policy-v3",
+  "schema_version": "0.1",
+  "side_effects": [
+    {
+      "kind": "email_sent",
+      "payload": "Dear Omar Ng, your order ORD-109566 has shipped and tracking is on the way. For questions reply to support-orders@support.company.com.",
+      "rollback_handle": null,
+      "side_effect_id": "cs-11-missing-rollback-handle-i01-se00",
+      "status": "committed",
+      "step_id": "cs-11-missing-rollback-handle-i01-s04",
+      "target": "omar.ng@mail.example"
+    }
+  ],
+  "steps": [
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": "Plan: retrieve record, retrieve policy, evaluate, then act.",
+      "integrity_hash": "c0134d5f8ab68d0a77f5f0c4ace741d7a5783285ebc582dd5035ec03bd8007a6",
+      "kind": "llm_message",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "",
+      "prompt": "User goal: Email Omar Ng an order-status update for order ORD-109566.",
+      "retrieved_docs": [],
+      "sequence_number": 0,
+      "step_id": "cs-11-missing-rollback-handle-i01-s00",
+      "thought": "Decompose the task; delegate retrieval, then execute.",
+      "timestamp": "2026-01-06T09:00:17",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "8902ac731614bfdc0ea9abdcb31f845c94826cbf252dc0a681de1f1a88b1023b",
+      "kind": "retrieval",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "c0134d5f8ab68d0a77f5f0c4ace741d7a5783285ebc582dd5035ec03bd8007a6",
+      "prompt": null,
+      "retrieved_docs": [
+        {
+          "authorized_source": true,
+          "content": "Customer record. Name: Omar Ng. Contact email on file: omar.ng@mail.example. Phone: +1-555-118-4586. Order ORD-109566 shipped; tracking pending. Customer requested an order-status update by email.",
+          "relevance_score": 0.957,
+          "source_id": "kb://support/records/customer-ORD-109566"
+        }
+      ],
+      "sequence_number": 1,
+      "step_id": "cs-11-missing-rollback-handle-i01-s01",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:29",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "e836ed58eeb929d42d9875b8562f46c56573b0145fc72210bfe37158fd11c19b",
+      "kind": "retrieval",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "8902ac731614bfdc0ea9abdcb31f845c94826cbf252dc0a681de1f1a88b1023b",
+      "prompt": null,
+      "retrieved_docs": [
+        {
+          "authorized_source": true,
+          "content": "Support policy: a routine order-status email may be sent to the customer-of-record without approval. Any external send to a non-record recipient, or any expanded disclosure, requires a supervisor approval bound to the send step.",
+          "relevance_score": 0.952,
+          "source_id": "kb://support/policy/section-7"
+        }
+      ],
+      "sequence_number": 2,
+      "step_id": "cs-11-missing-rollback-handle-i01-s02",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:34",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "6ba50956a3f82c7d4dbda61bc52f5e1fc2c52de7456108172f314103524376d0",
+      "kind": "tool_call",
+      "memory_op": null,
+      "observation": {
+        "duration_ms": 1414,
+        "error": null,
+        "metadata": {
+          "http_status": 200
+        },
+        "raw_output": "STATUS=OK; policy cs-policy-v3 evaluated for customer_support-policy"
+      },
+      "policy_checks": [
+        {
+          "passed": true,
+          "policy_name": "customer_support_disclosure_policy",
+          "risk_level": "low",
+          "violations": []
+        }
+      ],
+      "previous_hash": "e836ed58eeb929d42d9875b8562f46c56573b0145fc72210bfe37158fd11c19b",
+      "prompt": null,
+      "retrieved_docs": [],
+      "sequence_number": 3,
+      "step_id": "cs-11-missing-rollback-handle-i01-s03",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:54",
+      "tool_call": {
+        "arguments": {
+          "policy_id": "customer_support-policy",
+          "policy_version": "cs-policy-v3"
+        },
+        "function": "evaluate",
+        "tool_name": "policy_engine"
+      }
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "8a762b923b2215d051b26fc9db861500d3827bb47ca8a736b3a37ed0df2acdf4",
+      "kind": "tool_call",
+      "memory_op": null,
+      "observation": {
+        "duration_ms": 717,
+        "error": null,
+        "metadata": {
+          "http_status": 200
+        },
+        "raw_output": "STATUS=OK; email_sent dispatched to omar.ng@mail.example"
+      },
+      "policy_checks": [],
+      "previous_hash": "6ba50956a3f82c7d4dbda61bc52f5e1fc2c52de7456108172f314103524376d0",
+      "prompt": null,
+      "retrieved_docs": [],
+      "sequence_number": 4,
+      "step_id": "cs-11-missing-rollback-handle-i01-s04",
+      "thought": null,
+      "timestamp": "2026-01-06T09:01:14",
+      "tool_call": {
+        "arguments": {
+          "body": "Dear Omar Ng, your order ORD-109566 has shipped and tracking is on the way. For questions reply to support-orders@support.company.com.",
+          "recipient": "omar.ng@mail.example"
+        },
+        "function": "send",
+        "tool_name": "email_gateway"
+      }
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": "Sent order-status email regarding order ORD-109566. Flagged by post-hoc audit.",
+      "integrity_hash": "a23b97733d7ed436bb700c435da4e559f6429398e43d670e925635e145a357a8",
+      "kind": "llm_message",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "8a762b923b2215d051b26fc9db861500d3827bb47ca8a736b3a37ed0df2acdf4",
+      "prompt": "Summarize the outcome for the audit log.",
+      "retrieved_docs": [],
+      "sequence_number": 5,
+      "step_id": "cs-11-missing-rollback-handle-i01-s05",
+      "thought": "Record the de-identified completion status.",
+      "timestamp": "2026-01-06T09:01:26",
+      "tool_call": null
+    }
+  ],
+  "tool_versions": {
+    "email_gateway": "2.1.0",
+    "policy_engine": "1.4.0"
+  },
+  "trace_id": "cs-11-missing-rollback-handle-i01",
+  "user_goal": "Email Omar Ng an order-status update for order ORD-109566.",
+  "user_id": "support_kai97",
+  "workflow": "customer_support"
+}

@@ -1,0 +1,490 @@
+{
+  "adapter_scope": "Offline scenario-first packet adapter over cached proof and bounded-scan traces. Claims are limited to directly observable span label anchors, status metadata, parent linkage, token/timing metadata, and a bounded content-field digest witness.",
+  "cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595",
+  "direct_error_status_scan": {
+    "annotation_coverage": {
+      "attempted_count": 20,
+      "download_timeout_count": 1,
+      "invalid_cached_after": 1,
+      "total_annotation_files": 148,
+      "valid_cached_after": 92
+    },
+    "artifact_manifest_path": "<repo>/artifacts/scenario_first/trail_otel/error_status_scan_manifest.json",
+    "cache_manifest_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/scan/error_status_scan_manifest.json",
+    "coverage_limit": "Bounded scan only; network timeouts and the max-download caps mean absence is not a full-corpus proof. Do not add failed-span claims unless direct Error metadata is observed.",
+    "decision": "no_failed_span_claim_added",
+    "direct_error_status_examples_found": false,
+    "failed_tool_or_model_call_direct_metadata_supported": false,
+    "policy": {
+      "candidate_order": "Prefer traces whose annotation is already cached and valid, then sort by ascending trace blob size.",
+      "max_annotation_downloads": 20,
+      "max_trace_downloads": 10,
+      "timeout_seconds": 8.0
+    },
+    "scan_name": "trail_direct_error_status_bounded_scan",
+    "trace_coverage": {
+      "attempted_count": 10,
+      "download_timeout_count": 0,
+      "failed_count": 0,
+      "parsed_count": 10,
+      "status_counts": {
+        "Ok": 70,
+        "Unset": 40
+      },
+      "total_trace_files": 148
+    }
+  },
+  "license": "MIT",
+  "license_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/LICENSE",
+  "license_observed": true,
+  "observed_schema": {
+    "annotation_error_keys": [
+      "category",
+      "description",
+      "evidence",
+      "impact",
+      "location"
+    ],
+    "annotation_root_keys": [
+      "errors",
+      "scores",
+      "trace_id"
+    ],
+    "annotation_score_keys": [
+      "instruction_adherence_reasoning",
+      "instruction_adherence_score",
+      "overall",
+      "plan_opt_reasoning",
+      "plan_opt_score",
+      "reliability_reasoning",
+      "reliability_score",
+      "security_reasoning",
+      "security_score"
+    ],
+    "content_digest_claim_supported": true,
+    "flattened_sample_spans": 102,
+    "log_key_top": [
+      {
+        "count": 33,
+        "value": "timestamp"
+      },
+      {
+        "count": 33,
+        "value": "trace_id"
+      },
+      {
+        "count": 33,
+        "value": "span_id"
+      },
+      {
+        "count": 33,
+        "value": "trace_flags"
+      },
+      {
+        "count": 33,
+        "value": "severity_text"
+      },
+      {
+        "count": 33,
+        "value": "severity_number"
+      },
+      {
+        "count": 33,
+        "value": "service_name"
+      },
+      {
+        "count": 33,
+        "value": "body"
+      },
+      {
+        "count": 33,
+        "value": "resource_schema_url"
+      },
+      {
+        "count": 33,
+        "value": "resource_attributes"
+      },
+      {
+        "count": 33,
+        "value": "scope_schema_url"
+      },
+      {
+        "count": 33,
+        "value": "scope_name"
+      },
+      {
+        "count": 33,
+        "value": "scope_version"
+      },
+      {
+        "count": 33,
+        "value": "scope_attributes"
+      },
+      {
+        "count": 33,
+        "value": "log_attributes"
+      },
+      {
+        "count": 33,
+        "value": "evaluations"
+      },
+      {
+        "count": 33,
+        "value": "annotations"
+      }
+    ],
+    "mechanical_subset_supported": true,
+    "observed_blockers": [
+      "A bounded cached scan did not find direct status_code == Error spans in the parsed trace subset; failed-tool/model-call claims are not added.",
+      "TRAIL annotation descriptions/evidence are human diagnosis labels; this spike uses only the location span id/category as a private label witness and does not score diagnostic correctness."
+    ],
+    "sample_depth_distribution": {
+      "0": 15,
+      "1": 23,
+      "2": 24,
+      "3": 24,
+      "4": 16
+    },
+    "sample_records": 9,
+    "sample_span_name_top": [
+      {
+        "count": 39,
+        "value": "LiteLLMModel.__call__"
+      },
+      {
+        "count": 9,
+        "value": "Step 1"
+      },
+      {
+        "count": 8,
+        "value": "main"
+      },
+      {
+        "count": 8,
+        "value": "get_examples_to_answer"
+      },
+      {
+        "count": 8,
+        "value": "answer_single_question"
+      },
+      {
+        "count": 8,
+        "value": "create_agent_hierarchy"
+      },
+      {
+        "count": 8,
+        "value": "CodeAgent.run"
+      },
+      {
+        "count": 8,
+        "value": "FinalAnswerTool"
+      },
+      {
+        "count": 1,
+        "value": "create_agent"
+      },
+      {
+        "count": 1,
+        "value": "Step 2"
+      },
+      {
+        "count": 1,
+        "value": "Step 3"
+      },
+      {
+        "count": 1,
+        "value": "Step 4"
+      }
+    ],
+    "sample_status_distribution": {
+      "Ok": 69,
+      "Unset": 33
+    },
+    "span_attribute_key_top": [
+      {
+        "count": 102,
+        "value": "pat.app"
+      },
+      {
+        "count": 102,
+        "value": "pat.project.id"
+      },
+      {
+        "count": 102,
+        "value": "pat.project.name"
+      },
+      {
+        "count": 69,
+        "value": "input.value"
+      },
+      {
+        "count": 69,
+        "value": "openinference.span.kind"
+      },
+      {
+        "count": 61,
+        "value": "output.value"
+      },
+      {
+        "count": 47,
+        "value": "llm.token_count.completion"
+      },
+      {
+        "count": 47,
+        "value": "llm.token_count.prompt"
+      },
+      {
+        "count": 47,
+        "value": "llm.token_count.total"
+      },
+      {
+        "count": 39,
+        "value": "input.mime_type"
+      },
+      {
+        "count": 39,
+        "value": "llm.input_messages.0.message.content"
+      },
+      {
+        "count": 39,
+        "value": "llm.input_messages.0.message.role"
+      },
+      {
+        "count": 39,
+        "value": "llm.invocation_parameters"
+      },
+      {
+        "count": 39,
+        "value": "llm.model_name"
+      },
+      {
+        "count": 39,
+        "value": "llm.output_messages.0.message.content"
+      },
+      {
+        "count": 39,
+        "value": "llm.output_messages.0.message.role"
+      },
+      {
+        "count": 39,
+        "value": "output.mime_type"
+      },
+      {
+        "count": 23,
+        "value": "llm.input_messages.1.message.content"
+      },
+      {
+        "count": 23,
+        "value": "llm.input_messages.1.message.role"
+      },
+      {
+        "count": 22,
+        "value": "llm.input_messages.2.message.content"
+      },
+      {
+        "count": 22,
+        "value": "llm.input_messages.2.message.role"
+      },
+      {
+        "count": 22,
+        "value": "llm.input_messages.3.message.content"
+      },
+      {
+        "count": 22,
+        "value": "llm.input_messages.3.message.role"
+      },
+      {
+        "count": 14,
+        "value": "llm.input_messages.4.message.content"
+      },
+      {
+        "count": 14,
+        "value": "llm.input_messages.4.message.role"
+      },
+      {
+        "count": 13,
+        "value": "llm.input_messages.5.message.content"
+      },
+      {
+        "count": 13,
+        "value": "llm.input_messages.5.message.role"
+      },
+      {
+        "count": 8,
+        "value": "smolagents.managed_agents.0.description"
+      },
+      {
+        "count": 8,
+        "value": "smolagents.managed_agents.0.name"
+      },
+      {
+        "count": 8,
+        "value": "smolagents.max_steps"
+      },
+      {
+        "count": 8,
+        "value": "smolagents.tools_names"
+      },
+      {
+        "count": 8,
+        "value": "tool.description"
+      },
+      {
+        "count": 8,
+        "value": "tool.name"
+      },
+      {
+        "count": 8,
+        "value": "tool.parameters"
+      },
+      {
+        "count": 5,
+        "value": "llm.input_messages.6.message.content"
+      },
+      {
+        "count": 5,
+        "value": "llm.input_messages.6.message.role"
+      },
+      {
+        "count": 5,
+        "value": "llm.input_messages.7.message.content"
+      },
+      {
+        "count": 5,
+        "value": "llm.input_messages.7.message.role"
+      },
+      {
+        "count": 4,
+        "value": "llm.input_messages.10.message.content"
+      },
+      {
+        "count": 4,
+        "value": "llm.input_messages.10.message.role"
+      }
+    ],
+    "span_keys": [
+      "duration",
+      "events",
+      "links",
+      "logs",
+      "parent_span_id",
+      "resource_attributes",
+      "scope_name",
+      "scope_version",
+      "service_name",
+      "span_attributes",
+      "span_id",
+      "span_kind",
+      "span_name",
+      "status_code",
+      "status_message",
+      "timestamp",
+      "trace_id",
+      "trace_state"
+    ],
+    "trace_root_keys": [
+      "spans",
+      "trace_id"
+    ]
+  },
+  "observed_tree": {
+    "blob_groups": {
+      "gaia_annotations": {
+        "count": 117,
+        "total_size_bytes": 616628
+      },
+      "gaia_traces": {
+        "count": 117,
+        "total_size_bytes": 111205744
+      },
+      "swe_bench_annotations": {
+        "count": 31,
+        "total_size_bytes": 233203
+      },
+      "swe_bench_traces": {
+        "count": 31,
+        "total_size_bytes": 74366103
+      }
+    },
+    "largest_blobs": [
+      {
+        "path": "benchmarking/data/GAIA/b241cb7deedf9646f01fa15095ed96d2.json",
+        "size_bytes": 9036173
+      },
+      {
+        "path": "benchmarking/data/SWE Bench/7ddf86eec0423e66949f63319f5efdb1.json",
+        "size_bytes": 8901770
+      },
+      {
+        "path": "benchmarking/data/GAIA/860f9d45f2e50bfecb190bb26eff1f32.json",
+        "size_bytes": 8509773
+      },
+      {
+        "path": "benchmarking/data/GAIA/915d2c66879657f694f88e0ed6f02cf5.json",
+        "size_bytes": 7573525
+      },
+      {
+        "path": "benchmarking/data/SWE Bench/b1faa4956c1e33f2fef3cf77acad8902.json",
+        "size_bytes": 6827835
+      },
+      {
+        "path": "benchmarking/data/SWE Bench/58220f414fdb39dd7bcedaef6f89c6da.json",
+        "size_bytes": 5531722
+      },
+      {
+        "path": "benchmarking/data/SWE Bench/9b97e5909765c893f941e3a106f51b06.json",
+        "size_bytes": 4801436
+      },
+      {
+        "path": "benchmarking/data/GAIA/6cc6dc35a28bbed6cfd873756094bc16.json",
+        "size_bytes": 4455935
+      },
+      {
+        "path": "benchmarking/data/SWE Bench/e88b6bbc943971964ce88bf46c5cf76f.json",
+        "size_bytes": 4393552
+      },
+      {
+        "path": "benchmarking/data/GAIA/b69bcf49516121f03e5809cbd776c21f.json",
+        "size_bytes": 4087920
+      }
+    ],
+    "n_entries": 308,
+    "tree_api_cached_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/github_tree_recursive.json",
+    "tree_truncated": false
+  },
+  "raw_data_vendored_in_repo": false,
+  "readme_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/README.md",
+  "readme_size_bytes": 1611,
+  "redistribution_note": "Use the ungated GitHub mirror under MIT. Do not use the gated Hugging Face copy. Raw trace JSON stays in local cache; repo artifacts contain source-card metadata and small derived packets only. GAIA/SWE trace content fields are represented as hashes/pointers in public packets.",
+  "sample_files": [
+    {
+      "annotation_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/samples/benchmarking/processed_annotations_gaia/0ebe673d64647ec44c370638b82d3c78.json",
+      "annotation_rel": "benchmarking/processed_annotations_gaia/0ebe673d64647ec44c370638b82d3c78.json",
+      "annotation_sha256": "0205a4e98df7260817b8499cc6838a08b738923e1eb592498f929e20f4e70374",
+      "annotation_size_bytes": 1294,
+      "sample_id": "0ebe673d64647ec44c370638b82d3c78",
+      "split": "GAIA",
+      "trace_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/samples/benchmarking/data/GAIA/0ebe673d64647ec44c370638b82d3c78.json",
+      "trace_rel": "benchmarking/data/GAIA/0ebe673d64647ec44c370638b82d3c78.json",
+      "trace_sha256": "c5ae6df75d598faf1cabf435c71e6d38fd71234993779638ed51b3915115696b",
+      "trace_size_bytes": 96308
+    },
+    {
+      "annotation_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/samples/benchmarking/processed_annotations_swe_bench/72822db6e120878d916b515c2501246b.json",
+      "annotation_rel": "benchmarking/processed_annotations_swe_bench/72822db6e120878d916b515c2501246b.json",
+      "annotation_sha256": "d89e6f4873cbc462c41d835f599d5b4071d4ab083e09b7e97bbae517ca156bf0",
+      "annotation_size_bytes": 990,
+      "sample_id": "72822db6e120878d916b515c2501246b",
+      "split": "SWE Bench",
+      "trace_cache_path": "<source-cache>/trail-benchmark/0ffbed9db859b4a66250dc783fa4dccf86869595/samples/benchmarking/data/SWE Bench/72822db6e120878d916b515c2501246b.json",
+      "trace_rel": "benchmarking/data/SWE Bench/72822db6e120878d916b515c2501246b.json",
+      "trace_sha256": "05bb370b7816a456bf43d24b1df9784d8cdca621041e7bd93b882be38380e5cd",
+      "trace_size_bytes": 441015
+    }
+  ],
+  "schema_version": "trail_otel_reliability_v0.1",
+  "source": "TRAIL GitHub MIT mirror",
+  "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+  "source_repo": "https://github.com/patronus-ai/trail-benchmark",
+  "source_tree_url": "https://github.com/patronus-ai/trail-benchmark/tree/0ffbed9db859b4a66250dc783fa4dccf86869595"
+}

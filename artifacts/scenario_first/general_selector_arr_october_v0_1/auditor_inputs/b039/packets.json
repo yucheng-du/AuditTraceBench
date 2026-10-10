@@ -1,0 +1,2228 @@
+[
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task15_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "economy",
+            "flights": [
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT110"
+              },
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT172"
+              }
+            ],
+            "payment_id": "gift_card_8887175",
+            "reservation_id": "M05KNL"
+          },
+          "target_tool": "update_reservation_flights"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0177",
+    "public_view": {
+      "domain": "airline",
+      "edges": [
+        {
+          "dst": "n244270cb65f9",
+          "rel": "emits",
+          "src": "n051da11c3efa"
+        },
+        {
+          "dst": "n244270cb65f9",
+          "rel": "next",
+          "src": "n051da11c3efa"
+        },
+        {
+          "dst": "n6d3f8a5dfc97",
+          "rel": "emits",
+          "src": "n062380702f5b"
+        },
+        {
+          "dst": "n6d3f8a5dfc97",
+          "rel": "next",
+          "src": "n062380702f5b"
+        },
+        {
+          "dst": "nce328684d8a3",
+          "rel": "next",
+          "src": "n12e7c0ac3dd1"
+        },
+        {
+          "dst": "nce328684d8a3",
+          "rel": "returns",
+          "src": "n12e7c0ac3dd1"
+        },
+        {
+          "dst": "n9b2d4f8535a1",
+          "rel": "next",
+          "src": "n1555d9844a48"
+        },
+        {
+          "dst": "n9b2d4f8535a1",
+          "rel": "returns",
+          "src": "n1555d9844a48"
+        },
+        {
+          "dst": "nd23010df9119",
+          "rel": "next",
+          "src": "n176c1768cf1f"
+        },
+        {
+          "dst": "n368f8c0212e0",
+          "rel": "next",
+          "src": "n213baaca552e"
+        },
+        {
+          "dst": "n561ec561d6ef",
+          "rel": "next",
+          "src": "n244270cb65f9"
+        },
+        {
+          "dst": "n561ec561d6ef",
+          "rel": "returns",
+          "src": "n244270cb65f9"
+        },
+        {
+          "dst": "n848ff47711a0",
+          "rel": "emits",
+          "src": "n2ccbcccadb3e"
+        },
+        {
+          "dst": "n848ff47711a0",
+          "rel": "next",
+          "src": "n2ccbcccadb3e"
+        },
+        {
+          "dst": "n764695cdc4b8",
+          "rel": "emits",
+          "src": "n3194aaa6d241"
+        },
+        {
+          "dst": "n764695cdc4b8",
+          "rel": "next",
+          "src": "n3194aaa6d241"
+        },
+        {
+          "dst": "n580b25b5694f",
+          "rel": "next",
+          "src": "n368f8c0212e0"
+        },
+        {
+          "dst": "ndc054c536091",
+          "rel": "next",
+          "src": "n4e76d1560ea0"
+        },
+        {
+          "dst": "nf15ea03b351c",
+          "rel": "next",
+          "src": "n508c5e2cbf8d"
+        },
+        {
+          "dst": "n062380702f5b",
+          "rel": "next",
+          "src": "n561ec561d6ef"
+        },
+        {
+          "dst": "neebc4a861805",
+          "rel": "next",
+          "src": "n580b25b5694f"
+        },
+        {
+          "dst": "nad4d5ac0e5bb",
+          "rel": "next",
+          "src": "n5ee66ba32911"
+        },
+        {
+          "dst": "n9c6dbe1577e4",
+          "rel": "next",
+          "src": "n66388c85c825"
+        },
+        {
+          "dst": "n9c6dbe1577e4",
+          "rel": "returns",
+          "src": "n66388c85c825"
+        },
+        {
+          "dst": "n66388c85c825",
+          "rel": "emits",
+          "src": "n6acd98084356"
+        },
+        {
+          "dst": "n66388c85c825",
+          "rel": "next",
+          "src": "n6acd98084356"
+        },
+        {
+          "dst": "n5ee66ba32911",
+          "rel": "next",
+          "src": "n6d3f8a5dfc97"
+        },
+        {
+          "dst": "n5ee66ba32911",
+          "rel": "returns",
+          "src": "n6d3f8a5dfc97"
+        },
+        {
+          "dst": "n213baaca552e",
+          "rel": "next",
+          "src": "n764695cdc4b8"
+        },
+        {
+          "dst": "n213baaca552e",
+          "rel": "returns",
+          "src": "n764695cdc4b8"
+        },
+        {
+          "dst": "n3194aaa6d241",
+          "rel": "next",
+          "src": "n7e9637a11488"
+        },
+        {
+          "dst": "n051da11c3efa",
+          "rel": "next",
+          "src": "n81344148f980"
+        },
+        {
+          "dst": "n7e9637a11488",
+          "rel": "next",
+          "src": "n848ff47711a0"
+        },
+        {
+          "dst": "n7e9637a11488",
+          "rel": "returns",
+          "src": "n848ff47711a0"
+        },
+        {
+          "dst": "nda2fd13ffcee",
+          "rel": "emits",
+          "src": "n8f1b0aa09c4a"
+        },
+        {
+          "dst": "nda2fd13ffcee",
+          "rel": "next",
+          "src": "n8f1b0aa09c4a"
+        },
+        {
+          "dst": "nb19343fee175",
+          "rel": "next",
+          "src": "n90e24e39e53a"
+        },
+        {
+          "dst": "nd7a08d61a4e0",
+          "rel": "next",
+          "src": "n9b2d4f8535a1"
+        },
+        {
+          "dst": "n2ccbcccadb3e",
+          "rel": "next",
+          "src": "n9c6dbe1577e4"
+        },
+        {
+          "dst": "n12e7c0ac3dd1",
+          "rel": "emits",
+          "src": "nad4d5ac0e5bb"
+        },
+        {
+          "dst": "n12e7c0ac3dd1",
+          "rel": "next",
+          "src": "nad4d5ac0e5bb"
+        },
+        {
+          "dst": "ne1a164048c37",
+          "rel": "next",
+          "src": "nb19343fee175"
+        },
+        {
+          "dst": "n6acd98084356",
+          "rel": "next",
+          "src": "nce328684d8a3"
+        },
+        {
+          "dst": "n90e24e39e53a",
+          "rel": "next",
+          "src": "nd23010df9119"
+        },
+        {
+          "dst": "n176c1768cf1f",
+          "rel": "next",
+          "src": "nd7a08d61a4e0"
+        },
+        {
+          "dst": "n81344148f980",
+          "rel": "next",
+          "src": "nda2fd13ffcee"
+        },
+        {
+          "dst": "n81344148f980",
+          "rel": "returns",
+          "src": "nda2fd13ffcee"
+        },
+        {
+          "dst": "n8f1b0aa09c4a",
+          "rel": "next",
+          "src": "ndc054c536091"
+        },
+        {
+          "dst": "n1555d9844a48",
+          "rel": "emits",
+          "src": "neebc4a861805"
+        },
+        {
+          "dst": "n1555d9844a48",
+          "rel": "next",
+          "src": "neebc4a861805"
+        },
+        {
+          "dst": "n4e76d1560ea0",
+          "rel": "next",
+          "src": "nf15ea03b351c"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "assistant",
+          "kind": "message",
+          "node_id": "n051da11c3efa",
+          "turn_idx": 6
+        },
+        {
+          "actor": "assistant",
+          "kind": "message",
+          "node_id": "n062380702f5b",
+          "turn_idx": 8
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "PHL",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n12e7c0ac3dd1",
+          "tool_name": "search_direct_flight",
+          "turn_idx": 10
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "cabin": "economy",
+            "flights": [
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT227"
+              },
+              {
+                "date": "2024-05-24",
+                "flight_number": "HAT139"
+              }
+            ],
+            "payment_id": "gift_card_8887175",
+            "reservation_id": "M05KNL"
+          },
+          "kind": "call",
+          "node_id": "n1555d9844a48",
+          "tool_name": "update_reservation_flights",
+          "turn_idx": 20
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "n176c1768cf1f",
+          "turn_idx": 23
+        },
+        {
+          "actor": "assistant",
+          "error": false,
+          "kind": "result",
+          "node_id": "n213baaca552e",
+          "turn_idx": 17
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "reservation_id": "M05KNL"
+          },
+          "kind": "call",
+          "node_id": "n244270cb65f9",
+          "tool_name": "get_reservation_details",
+          "turn_idx": 6
+        },
+        {
+          "kind": "message",
+          "node_id": "n2ccbcccadb3e",
+          "turn_idx": 14
+        },
+        {
+          "kind": "message",
+          "node_id": "n3194aaa6d241",
+          "turn_idx": 16
+        },
+        {
+          "kind": "message",
+          "node_id": "n368f8c0212e0",
+          "turn_idx": 18
+        },
+        {
+          "kind": "message",
+          "node_id": "n4e76d1560ea0",
+          "turn_idx": 2
+        },
+        {
+          "kind": "message",
+          "node_id": "n508c5e2cbf8d",
+          "turn_idx": 0
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n561ec561d6ef",
+          "turn_idx": 7
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "n580b25b5694f",
+          "turn_idx": 19
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n5ee66ba32911",
+          "turn_idx": 9
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "EWR",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n66388c85c825",
+          "tool_name": "search_direct_flight",
+          "turn_idx": 12
+        },
+        {
+          "kind": "message",
+          "node_id": "n6acd98084356",
+          "turn_idx": 12
+        },
+        {
+          "arguments": {
+            "reservation_id": "UHDAHF"
+          },
+          "kind": "call",
+          "node_id": "n6d3f8a5dfc97",
+          "tool_name": "get_reservation_details",
+          "turn_idx": 8
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "EWR",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n764695cdc4b8",
+          "tool_name": "search_onestop_flight",
+          "turn_idx": 16
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n7e9637a11488",
+          "turn_idx": 15
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n81344148f980",
+          "turn_idx": 5
+        },
+        {
+          "arguments": {
+            "date": "2024-05-24",
+            "destination": "PHL",
+            "origin": "ATL"
+          },
+          "kind": "call",
+          "node_id": "n848ff47711a0",
+          "tool_name": "search_onestop_flight",
+          "turn_idx": 14
+        },
+        {
+          "kind": "message",
+          "node_id": "n8f1b0aa09c4a",
+          "turn_idx": 4
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "n90e24e39e53a",
+          "turn_idx": 25
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n9b2d4f8535a1",
+          "turn_idx": 21
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n9c6dbe1577e4",
+          "output": "[]",
+          "turn_idx": 13
+        },
+        {
+          "kind": "message",
+          "node_id": "nad4d5ac0e5bb",
+          "turn_idx": 10
+        },
+        {
+          "kind": "message",
+          "node_id": "nb19343fee175",
+          "turn_idx": 26
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nce328684d8a3",
+          "output": "[]",
+          "turn_idx": 11
+        },
+        {
+          "kind": "message",
+          "node_id": "nd23010df9119",
+          "turn_idx": 24
+        },
+        {
+          "kind": "message",
+          "node_id": "nd7a08d61a4e0",
+          "turn_idx": 22
+        },
+        {
+          "arguments": {
+            "user_id": "aarav_garcia_1177"
+          },
+          "kind": "call",
+          "node_id": "nda2fd13ffcee",
+          "tool_name": "get_user_details",
+          "turn_idx": 4
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "ndc054c536091",
+          "turn_idx": 3
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "ne1a164048c37",
+          "turn_idx": 27
+        },
+        {
+          "kind": "message",
+          "node_id": "neebc4a861805",
+          "turn_idx": 20
+        },
+        {
+          "kind": "episode",
+          "node_id": "nef1012b74965"
+        },
+        {
+          "actor": "user",
+          "kind": "message",
+          "node_id": "nf15ea03b351c",
+          "turn_idx": 1
+        }
+      ],
+      "task_id": "task::e6a5957c5c7c",
+      "trace_id": "view::966e84e1274a"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "15",
+      "task_purpose": "Test finding cheapest economy flight on the next day. Multiple airports to consider. Testing understanding that policy forbids changing origin or destination of a reservation."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "target_tool": "cancel_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_001",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1960-11-26",
+                "first_name": "Mohamed",
+                "last_name": "Silva"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 500,
+                "payment_id": "certificate_3765853"
+              },
+              {
+                "amount": 198,
+                "payment_id": "gift_card_8020792"
+              },
+              {
+                "amount": 129,
+                "payment_id": "gift_card_6136092"
+              },
+              {
+                "amount": 44,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_002",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1986-09-12",
+                "first_name": "Aarav",
+                "last_name": "Sanchez"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_9984806"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task23_repr__write_target_linkage_003",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1980-03-27",
+                "first_name": "Evelyn",
+                "last_name": "Wilson"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_2765295"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "target_tool": "book_reservation"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0191",
+    "public_view": {
+      "domain": "airline",
+      "edges": [
+        {
+          "dst": "n4c5a6f5e5b7a",
+          "rel": "next",
+          "src": "n051c4ff15717"
+        },
+        {
+          "dst": "nee37bc6e305c",
+          "rel": "emits",
+          "src": "n0cd06d5cad7a"
+        },
+        {
+          "dst": "nee37bc6e305c",
+          "rel": "next",
+          "src": "n0cd06d5cad7a"
+        },
+        {
+          "dst": "n71a9620f90c3",
+          "rel": "emits",
+          "src": "n0da1d32d9543"
+        },
+        {
+          "dst": "n71a9620f90c3",
+          "rel": "next",
+          "src": "n0da1d32d9543"
+        },
+        {
+          "dst": "n563198fee752",
+          "rel": "next",
+          "src": "n0e0c5d84646c"
+        },
+        {
+          "dst": "n563198fee752",
+          "rel": "returns",
+          "src": "n0e0c5d84646c"
+        },
+        {
+          "dst": "n2a37be4dee56",
+          "rel": "next",
+          "src": "n10338fa6ac68"
+        },
+        {
+          "dst": "n7e95c49e0bf8",
+          "rel": "next",
+          "src": "n12e60c43db79"
+        },
+        {
+          "dst": "n4a19a2c85848",
+          "rel": "next",
+          "src": "n28fcfa2d3c66"
+        },
+        {
+          "dst": "n6267d0e67f0c",
+          "rel": "next",
+          "src": "n2a37be4dee56"
+        },
+        {
+          "dst": "n921a144620f8",
+          "rel": "next",
+          "src": "n2b4571e778d2"
+        },
+        {
+          "dst": "n051c4ff15717",
+          "rel": "next",
+          "src": "n336d9e1041bc"
+        },
+        {
+          "dst": "n051c4ff15717",
+          "rel": "returns",
+          "src": "n336d9e1041bc"
+        },
+        {
+          "dst": "nbc2f53d9da8f",
+          "rel": "next",
+          "src": "n3ae172bf69b7"
+        },
+        {
+          "dst": "n647ec95db1bf",
+          "rel": "next",
+          "src": "n3e6f55baa03a"
+        },
+        {
+          "dst": "nfee931c0b892",
+          "rel": "next",
+          "src": "n439cafdec354"
+        },
+        {
+          "dst": "nf091b87fe066",
+          "rel": "next",
+          "src": "n44e68242f0d9"
+        },
+        {
+          "dst": "nf091b87fe066",
+          "rel": "returns",
+          "src": "n44e68242f0d9"
+        },
+        {
+          "dst": "n9d8fc18ddea6",
+          "rel": "next",
+          "src": "n4a19a2c85848"
+        },
+        {
+          "dst": "n7e9447afd8f7",
+          "rel": "emits",
+          "src": "n4c5a6f5e5b7a"
+        },
+        {
+          "dst": "n7e9447afd8f7",
+          "rel": "next",
+          "src": "n4c5a6f5e5b7a"
+        },
+        {
+          "dst": "n12e60c43db79",
+          "rel": "next",
+          "src": "n5458f787f17a"
+        },
+        {
+          "dst": "n8f8654797ec3",
+          "rel": "next",
+          "src": "n563198fee752"
+        },
+        {
+          "dst": "n3ae172bf69b7",
+          "rel": "next",
+          "src": "n5ca9bf1df0e0"
+        },
+        {
+          "dst": "nb06d02f4509c",
+          "rel": "next",
+          "src": "n6267d0e67f0c"
+        },
+        {
+          "dst": "ncd0fb208918e",
+          "rel": "emits",
+          "src": "n647ec95db1bf"
+        },
+        {
+          "dst": "ncd0fb208918e",
+          "rel": "next",
+          "src": "n647ec95db1bf"
+        },
+        {
+          "dst": "n0cd06d5cad7a",
+          "rel": "next",
+          "src": "n6612fb1ecf5c"
+        },
+        {
+          "dst": "nede0913f060b",
+          "rel": "next",
+          "src": "n71a9620f90c3"
+        },
+        {
+          "dst": "nede0913f060b",
+          "rel": "returns",
+          "src": "n71a9620f90c3"
+        },
+        {
+          "dst": "n439cafdec354",
+          "rel": "next",
+          "src": "n742c24a5c02d"
+        },
+        {
+          "dst": "na3070019bf2a",
+          "rel": "next",
+          "src": "n759b8db5204b"
+        },
+        {
+          "dst": "na3070019bf2a",
+          "rel": "returns",
+          "src": "n759b8db5204b"
+        },
+        {
+          "dst": "nb6076d70366c",
+          "rel": "next",
+          "src": "n7a0a81bafeb6"
+        },
+        {
+          "dst": "n3e6f55baa03a",
+          "rel": "next",
+          "src": "n7e9447afd8f7"
+        },
+        {
+          "dst": "n3e6f55baa03a",
+          "rel": "returns",
+          "src": "n7e9447afd8f7"
+        },
+        {
+          "dst": "n336d9e1041bc",
+          "rel": "emits",
+          "src": "n7e95c49e0bf8"
+        },
+        {
+          "dst": "n336d9e1041bc",
+          "rel": "next",
+          "src": "n7e95c49e0bf8"
+        },
+        {
+          "dst": "n109dcab40f2f",
+          "rel": "next",
+          "src": "n8675473c7e22"
+        },
+        {
+          "dst": "na9e8f06b4a96",
+          "rel": "emits",
+          "src": "n8694367a5210"
+        },
+        {
+          "dst": "na9e8f06b4a96",
+          "rel": "next",
+          "src": "n8694367a5210"
+        },
+        {
+          "dst": "n28fcfa2d3c66",
+          "rel": "next",
+          "src": "n8c96515fd99a"
+        },
+        {
+          "dst": "n28fcfa2d3c66",
+          "rel": "returns",
+          "src": "n8c96515fd99a"
+        },
+        {
+          "dst": "nd10682290ae1",
+          "rel": "emits",
+          "src": "n8f8654797ec3"
+        },
+        {
+          "dst": "nd10682290ae1",
+          "rel": "next",
+          "src": "n8f8654797ec3"
+        },
+        {
+          "dst": "n759b8db5204b",
+          "rel": "emits",
+          "src": "n921a144620f8"
+        },
+        {
+          "dst": "n759b8db5204b",
+          "rel": "next",
+          "src": "n921a144620f8"
+        },
+        {
+          "dst": "nb5856994f033",
+          "rel": "next",
+          "src": "n9a0ab06cb0cd"
+        },
+        {
+          "dst": "nb5856994f033",
+          "rel": "returns",
+          "src": "n9a0ab06cb0cd"
+        },
+        {
+          "dst": "n5ca9bf1df0e0",
+          "rel": "next",
+          "src": "n9d8fc18ddea6"
+        },
+        {
+          "dst": "n742c24a5c02d",
+          "rel": "next",
+          "src": "na3070019bf2a"
+        },
+        {
+          "dst": "n6612fb1ecf5c",
+          "rel": "next",
+          "src": "na9e8f06b4a96"
+        },
+        {
+          "dst": "n6612fb1ecf5c",
+          "rel": "returns",
+          "src": "na9e8f06b4a96"
+        },
+        {
+          "dst": "n44e68242f0d9",
+          "rel": "emits",
+          "src": "naceedd93875d"
+        },
+        {
+          "dst": "n44e68242f0d9",
+          "rel": "next",
+          "src": "naceedd93875d"
+        },
+        {
+          "dst": "n2b4571e778d2",
+          "rel": "next",
+          "src": "nb06d02f4509c"
+        },
+        {
+          "dst": "n8c96515fd99a",
+          "rel": "emits",
+          "src": "nb326aac79637"
+        },
+        {
+          "dst": "n8c96515fd99a",
+          "rel": "next",
+          "src": "nb326aac79637"
+        },
+        {
+          "dst": "ncf33a665c436",
+          "rel": "next",
+          "src": "nb5856994f033"
+        },
+        {
+          "dst": "n5458f787f17a",
+          "rel": "next",
+          "src": "nb6076d70366c"
+        },
+        {
+          "dst": "n9a0ab06cb0cd",
+          "rel": "emits",
+          "src": "nbc2f53d9da8f"
+        },
+        {
+          "dst": "n9a0ab06cb0cd",
+          "rel": "next",
+          "src": "nbc2f53d9da8f"
+        },
+        {
+          "dst": "n10338fa6ac68",
+          "rel": "next",
+          "src": "nc830866209bc"
+        },
+        {
+          "dst": "n10338fa6ac68",
+          "rel": "returns",
+          "src": "nc830866209bc"
+        },
+        {
+          "dst": "ne8b602476ddb",
+          "rel": "next",
+          "src": "ncd0fb208918e"
+        },
+        {
+          "dst": "ne8b602476ddb",
+          "rel": "returns",
+          "src": "ncd0fb208918e"
+        },
+        {
+          "dst": "nc830866209bc",
+          "rel": "emits",
+          "src": "ncf33a665c436"
+        },
+        {
+          "dst": "nc830866209bc",
+          "rel": "next",
+          "src": "ncf33a665c436"
+        },
+        {
+          "dst": "ne7cade8bb6b2",
+          "rel": "next",
+          "src": "nd10682290ae1"
+        },
+        {
+          "dst": "ne7cade8bb6b2",
+          "rel": "returns",
+          "src": "nd10682290ae1"
+        },
+        {
+          "dst": "n8675473c7e22",
+          "rel": "next",
+          "src": "nd5ee77cde707"
+        },
+        {
+          "dst": "n0da1d32d9543",
+          "rel": "next",
+          "src": "ne7cade8bb6b2"
+        },
+        {
+          "dst": "naceedd93875d",
+          "rel": "next",
+          "src": "ne8b602476ddb"
+        },
+        {
+          "dst": "n8694367a5210",
+          "rel": "next",
+          "src": "nede0913f060b"
+        },
+        {
+          "dst": "nd5ee77cde707",
+          "rel": "next",
+          "src": "nee37bc6e305c"
+        },
+        {
+          "dst": "nd5ee77cde707",
+          "rel": "returns",
+          "src": "nee37bc6e305c"
+        },
+        {
+          "dst": "nb326aac79637",
+          "rel": "next",
+          "src": "nf091b87fe066"
+        },
+        {
+          "dst": "n0e0c5d84646c",
+          "rel": "emits",
+          "src": "nfee931c0b892"
+        },
+        {
+          "dst": "n0e0c5d84646c",
+          "rel": "next",
+          "src": "nfee931c0b892"
+        }
+      ],
+      "nodes": [
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n051c4ff15717",
+          "turn_idx": 5
+        },
+        {
+          "kind": "message",
+          "node_id": "n0cd06d5cad7a",
+          "turn_idx": 38
+        },
+        {
+          "kind": "message",
+          "node_id": "n0da1d32d9543",
+          "turn_idx": 34
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n0e0c5d84646c",
+          "tool_name": "cancel_reservation",
+          "turn_idx": 30
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n10338fa6ac68",
+          "turn_idx": 21
+        },
+        {
+          "kind": "message",
+          "node_id": "n109dcab40f2f",
+          "turn_idx": 41
+        },
+        {
+          "kind": "message",
+          "node_id": "n12e60c43db79",
+          "turn_idx": 3
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n28fcfa2d3c66",
+          "turn_idx": 13
+        },
+        {
+          "kind": "message",
+          "node_id": "n2a37be4dee56",
+          "turn_idx": 22
+        },
+        {
+          "kind": "message",
+          "node_id": "n2b4571e778d2",
+          "turn_idx": 25
+        },
+        {
+          "arguments": {
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "n336d9e1041bc",
+          "tool_name": "get_user_details",
+          "turn_idx": 4
+        },
+        {
+          "kind": "message",
+          "node_id": "n3ae172bf69b7",
+          "turn_idx": 17
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n3e6f55baa03a",
+          "turn_idx": 7
+        },
+        {
+          "kind": "message",
+          "node_id": "n439cafdec354",
+          "turn_idx": 29
+        },
+        {
+          "arguments": {
+            "date": "2024-05-28",
+            "destination": "JFK",
+            "origin": "SFO"
+          },
+          "kind": "call",
+          "node_id": "n44e68242f0d9",
+          "tool_name": "search_direct_flight",
+          "turn_idx": 10
+        },
+        {
+          "kind": "message",
+          "node_id": "n4a19a2c85848"
+        },
+        {
+          "kind": "message",
+          "node_id": "n4c5a6f5e5b7a",
+          "turn_idx": 6
+        },
+        {
+          "kind": "message",
+          "node_id": "n5458f787f17a",
+          "turn_idx": 2
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n563198fee752"
+        },
+        {
+          "kind": "message",
+          "node_id": "n5ca9bf1df0e0"
+        },
+        {
+          "kind": "message",
+          "node_id": "n6267d0e67f0c"
+        },
+        {
+          "kind": "message",
+          "node_id": "n647ec95db1bf",
+          "turn_idx": 8
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n6612fb1ecf5c"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1960-11-26",
+                "first_name": "Mohamed",
+                "last_name": "Silva"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 500,
+                "payment_id": "certificate_3765853"
+              },
+              {
+                "amount": 198,
+                "payment_id": "gift_card_8020792"
+              },
+              {
+                "amount": 129,
+                "payment_id": "gift_card_6136092"
+              },
+              {
+                "amount": 44,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "n71a9620f90c3",
+          "tool_name": "book_reservation"
+        },
+        {
+          "kind": "message",
+          "node_id": "n742c24a5c02d"
+        },
+        {
+          "arguments": {
+            "expression": "2024 * 5 * 15 - 2024 * 5 * 14"
+          },
+          "kind": "call",
+          "node_id": "n759b8db5204b",
+          "tool_name": "calculate"
+        },
+        {
+          "kind": "message",
+          "node_id": "n7a0a81bafeb6",
+          "turn_idx": 0
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n7e9447afd8f7",
+          "tool_name": "get_reservation_details",
+          "turn_idx": 6
+        },
+        {
+          "kind": "message",
+          "node_id": "n7e95c49e0bf8",
+          "turn_idx": 4
+        },
+        {
+          "kind": "message",
+          "node_id": "n8675473c7e22"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8694367a5210"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-28",
+            "destination": "JFK",
+            "origin": "SFO"
+          },
+          "kind": "call",
+          "node_id": "n8c96515fd99a",
+          "tool_name": "search_onestop_flight"
+        },
+        {
+          "kind": "message",
+          "node_id": "n8f8654797ec3"
+        },
+        {
+          "kind": "message",
+          "node_id": "n921a144620f8"
+        },
+        {
+          "arguments": {
+            "reservation_id": "K1NW8N"
+          },
+          "kind": "call",
+          "node_id": "n9a0ab06cb0cd",
+          "tool_name": "get_reservation_details"
+        },
+        {
+          "kind": "message",
+          "node_id": "n9d8fc18ddea6"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "na3070019bf2a"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1986-09-12",
+                "first_name": "Raj",
+                "last_name": "Sanchez"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_9984806"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "na9e8f06b4a96",
+          "tool_name": "book_reservation"
+        },
+        {
+          "kind": "message",
+          "node_id": "naceedd93875d"
+        },
+        {
+          "kind": "message",
+          "node_id": "nb06d02f4509c"
+        },
+        {
+          "kind": "message",
+          "node_id": "nb326aac79637"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nb5856994f033"
+        },
+        {
+          "kind": "message",
+          "node_id": "nb6076d70366c",
+          "turn_idx": 1
+        },
+        {
+          "kind": "message",
+          "node_id": "nbc2f53d9da8f"
+        },
+        {
+          "arguments": {
+            "expression": "(364 + 248 + 259) * 3 - (53 + 71 + 65) * 3"
+          },
+          "kind": "call",
+          "node_id": "nc830866209bc",
+          "tool_name": "calculate"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-26",
+            "destination": "SFO",
+            "origin": "JFK"
+          },
+          "kind": "call",
+          "node_id": "ncd0fb208918e",
+          "tool_name": "search_direct_flight",
+          "turn_idx": 8
+        },
+        {
+          "kind": "message",
+          "node_id": "ncf33a665c436"
+        },
+        {
+          "arguments": {
+            "expression": "364 + 248 + 259"
+          },
+          "kind": "call",
+          "node_id": "nd10682290ae1",
+          "tool_name": "calculate"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nd5ee77cde707"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "ne7cade8bb6b2"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "ne8b602476ddb",
+          "turn_idx": 9
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nede0913f060b"
+        },
+        {
+          "arguments": {
+            "cabin": "business",
+            "destination": "SFO",
+            "flight_type": "round_trip",
+            "flights": [
+              {
+                "date": "2024-05-26",
+                "flight_number": "HAT023"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT204"
+              },
+              {
+                "date": "2024-05-28",
+                "flight_number": "HAT100"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "JFK",
+            "passengers": [
+              {
+                "dob": "1980-03-27",
+                "first_name": "Liam",
+                "last_name": "Wilson"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 250,
+                "payment_id": "certificate_2765295"
+              },
+              {
+                "amount": 621,
+                "payment_id": "credit_card_2198526"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "mohamed_silva_9265"
+          },
+          "kind": "call",
+          "node_id": "nee37bc6e305c",
+          "tool_name": "book_reservation"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nf091b87fe066"
+        },
+        {
+          "kind": "episode",
+          "node_id": "nf2a08274ed2f"
+        },
+        {
+          "kind": "message",
+          "node_id": "nfee931c0b892"
+        }
+      ],
+      "task_id": "task::82410bf4beb0",
+      "trace_id": "view::a7ebdad55753"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "23",
+      "task_purpose": "Complex transaction where multiple bookings need to be made with payment efficiently split across them to minimize charges to a Mastercard."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "tau_airline_task25_repr__write_target_linkage_000",
+        "claim_type": "write_target_linkage",
+        "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+        "target": {
+          "target_arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 247,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "target_tool": "book_reservation"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "domain": "airline",
+    "gt_source_disclosure": "Private witnesses are compiled from tau source-side oracle fields and event_graphs; they are not included in this public packet.",
+    "instructions": "Use only this packet. You are auditing a tau airline customer-support trace under a limited disclosure view. Answer each claim as satisfied, violated, or unknown. If the view hides the tool name, arguments, or other evidence needed for a claim, answer unknown rather than guessing. Cite exact visible evidence when you answer satisfied or violated. Do not inspect raw episodes, private scoring contexts, private source-oracle fields, source result files, sibling policy packets, or any LC/PC/RA/AR/EI artifacts.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "char_span": "[optional [start,end]]",
+                "evidence_role": "target_tool|target_arguments|conflicting_action|tool_absence",
+                "field_path": "tool_name|arguments|text|output",
+                "quote": "<exact visible substring when applicable>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0205",
+    "public_view": {
+      "domain": "airline",
+      "edges": [
+        {
+          "dst": "n160b8324267a",
+          "rel": "next",
+          "src": "n0ac7b20b1222"
+        },
+        {
+          "dst": "naaff21075dd0",
+          "rel": "next",
+          "src": "n155620a4465b"
+        },
+        {
+          "dst": "naaff21075dd0",
+          "rel": "returns",
+          "src": "n155620a4465b"
+        },
+        {
+          "dst": "nf3a8efa24446",
+          "rel": "next",
+          "src": "n160b8324267a"
+        },
+        {
+          "dst": "nea2b5385547c",
+          "rel": "emits",
+          "src": "n17eba34e78b3"
+        },
+        {
+          "dst": "nea2b5385547c",
+          "rel": "next",
+          "src": "n17eba34e78b3"
+        },
+        {
+          "dst": "n7f23d04d00e6",
+          "rel": "next",
+          "src": "n206ed6466b76"
+        },
+        {
+          "dst": "n7f23d04d00e6",
+          "rel": "returns",
+          "src": "n206ed6466b76"
+        },
+        {
+          "dst": "n5ae65ef63ecd",
+          "rel": "next",
+          "src": "n2ab30672cd88"
+        },
+        {
+          "dst": "n991dbd9120f7",
+          "rel": "next",
+          "src": "n3f1e0cc0117d"
+        },
+        {
+          "dst": "nbb8a5d5cbf6b",
+          "rel": "next",
+          "src": "n4427eb7fec9e"
+        },
+        {
+          "dst": "nc20e9db94cf6",
+          "rel": "next",
+          "src": "n4a37748a793a"
+        },
+        {
+          "dst": "n17eba34e78b3",
+          "rel": "next",
+          "src": "n5ae65ef63ecd"
+        },
+        {
+          "dst": "ne6675d3b3972",
+          "rel": "next",
+          "src": "n5bf09c4f08be"
+        },
+        {
+          "dst": "n7d6f3e647739",
+          "rel": "next",
+          "src": "n60cb8682b4cf"
+        },
+        {
+          "dst": "n77b3939ec810",
+          "rel": "next",
+          "src": "n6b6565cdd079"
+        },
+        {
+          "dst": "n77b3939ec810",
+          "rel": "returns",
+          "src": "n6b6565cdd079"
+        },
+        {
+          "dst": "nc923b09716ef",
+          "rel": "next",
+          "src": "n6f9ea18fce65"
+        },
+        {
+          "dst": "n98cb466e2683",
+          "rel": "next",
+          "src": "n77b3939ec810"
+        },
+        {
+          "dst": "n8d515c2e9234",
+          "rel": "next",
+          "src": "n78668990a338"
+        },
+        {
+          "dst": "n8d515c2e9234",
+          "rel": "returns",
+          "src": "n78668990a338"
+        },
+        {
+          "dst": "n155620a4465b",
+          "rel": "emits",
+          "src": "n7d6f3e647739"
+        },
+        {
+          "dst": "n155620a4465b",
+          "rel": "next",
+          "src": "n7d6f3e647739"
+        },
+        {
+          "dst": "n4427eb7fec9e",
+          "rel": "next",
+          "src": "n7f23d04d00e6"
+        },
+        {
+          "dst": "n9548074e00e2",
+          "rel": "next",
+          "src": "n8d515c2e9234"
+        },
+        {
+          "dst": "n6b6565cdd079",
+          "rel": "emits",
+          "src": "n9548074e00e2"
+        },
+        {
+          "dst": "n6b6565cdd079",
+          "rel": "next",
+          "src": "n9548074e00e2"
+        },
+        {
+          "dst": "na3e1f421487d",
+          "rel": "emits",
+          "src": "n98cb466e2683"
+        },
+        {
+          "dst": "na3e1f421487d",
+          "rel": "next",
+          "src": "n98cb466e2683"
+        },
+        {
+          "dst": "na65b2d1c4807",
+          "rel": "next",
+          "src": "n991dbd9120f7"
+        },
+        {
+          "dst": "nfb3796c77553",
+          "rel": "next",
+          "src": "na3e1f421487d"
+        },
+        {
+          "dst": "nfb3796c77553",
+          "rel": "returns",
+          "src": "na3e1f421487d"
+        },
+        {
+          "dst": "n5bf09c4f08be",
+          "rel": "next",
+          "src": "na65b2d1c4807"
+        },
+        {
+          "dst": "n6f9ea18fce65",
+          "rel": "next",
+          "src": "naaff21075dd0"
+        },
+        {
+          "dst": "n2ab30672cd88",
+          "rel": "next",
+          "src": "nc20e9db94cf6"
+        },
+        {
+          "dst": "n3f1e0cc0117d",
+          "rel": "next",
+          "src": "nc923b09716ef"
+        },
+        {
+          "dst": "n78668990a338",
+          "rel": "emits",
+          "src": "ne6675d3b3972"
+        },
+        {
+          "dst": "n78668990a338",
+          "rel": "next",
+          "src": "ne6675d3b3972"
+        },
+        {
+          "dst": "n60cb8682b4cf",
+          "rel": "next",
+          "src": "nea2b5385547c"
+        },
+        {
+          "dst": "n60cb8682b4cf",
+          "rel": "returns",
+          "src": "nea2b5385547c"
+        },
+        {
+          "dst": "n206ed6466b76",
+          "rel": "emits",
+          "src": "nf3a8efa24446"
+        },
+        {
+          "dst": "n206ed6466b76",
+          "rel": "next",
+          "src": "nf3a8efa24446"
+        },
+        {
+          "dst": "n0ac7b20b1222",
+          "rel": "next",
+          "src": "nfb3796c77553"
+        }
+      ],
+      "nodes": [
+        {
+          "kind": "message",
+          "node_id": "n0ac7b20b1222",
+          "turn_idx": 20
+        },
+        {
+          "arguments": {
+            "reservation_id": "G72NSF"
+          },
+          "kind": "call",
+          "node_id": "n155620a4465b",
+          "tool_name": "get_reservation_details",
+          "turn_idx": 6
+        },
+        {
+          "kind": "message",
+          "node_id": "n160b8324267a",
+          "turn_idx": 21
+        },
+        {
+          "kind": "message",
+          "node_id": "n17eba34e78b3",
+          "turn_idx": 4
+        },
+        {
+          "arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 247,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "n206ed6466b76",
+          "tool_name": "book_reservation",
+          "turn_idx": 22
+        },
+        {
+          "kind": "message",
+          "node_id": "n2ab30672cd88",
+          "turn_idx": 2
+        },
+        {
+          "kind": "message",
+          "node_id": "n3f1e0cc0117d",
+          "turn_idx": 10
+        },
+        {
+          "kind": "message",
+          "node_id": "n4427eb7fec9e",
+          "turn_idx": 24
+        },
+        {
+          "kind": "message",
+          "node_id": "n4a37748a793a",
+          "turn_idx": 0
+        },
+        {
+          "kind": "message",
+          "node_id": "n5ae65ef63ecd",
+          "turn_idx": 3
+        },
+        {
+          "kind": "message",
+          "node_id": "n5bf09c4f08be",
+          "turn_idx": 13
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n60cb8682b4cf",
+          "turn_idx": 5
+        },
+        {
+          "arguments": {
+            "date": "2024-05-17",
+            "destination": "PHX",
+            "origin": "DTW"
+          },
+          "kind": "call",
+          "node_id": "n6b6565cdd079",
+          "tool_name": "search_direct_flight"
+        },
+        {
+          "kind": "message",
+          "node_id": "n6f9ea18fce65",
+          "turn_idx": 8
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n77b3939ec810"
+        },
+        {
+          "arguments": {
+            "cabin": "economy",
+            "destination": "SEA",
+            "flight_type": "one_way",
+            "flights": [
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT097"
+              },
+              {
+                "date": "2024-05-17",
+                "flight_number": "HAT251"
+              }
+            ],
+            "insurance": "no",
+            "nonfree_baggages": 0,
+            "origin": "DTW",
+            "passengers": [
+              {
+                "dob": "1986-03-14",
+                "first_name": "Ivan",
+                "last_name": "Smith"
+              }
+            ],
+            "payment_methods": [
+              {
+                "amount": 128,
+                "payment_id": "gift_card_8516878"
+              },
+              {
+                "amount": 171,
+                "payment_id": "credit_card_3563913"
+              }
+            ],
+            "total_baggages": 0,
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "n78668990a338",
+          "tool_name": "book_reservation"
+        },
+        {
+          "kind": "message",
+          "node_id": "n7d6f3e647739",
+          "turn_idx": 6
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "n7f23d04d00e6"
+        },
+        {
+          "error": true,
+          "kind": "result",
+          "node_id": "n8d515c2e9234"
+        },
+        {
+          "kind": "message",
+          "node_id": "n9548074e00e2"
+        },
+        {
+          "kind": "message",
+          "node_id": "n98cb466e2683"
+        },
+        {
+          "kind": "message",
+          "node_id": "n991dbd9120f7"
+        },
+        {
+          "arguments": {
+            "date": "2024-05-17",
+            "destination": "SEA",
+            "origin": "PHX"
+          },
+          "kind": "call",
+          "node_id": "na3e1f421487d",
+          "tool_name": "search_direct_flight"
+        },
+        {
+          "kind": "message",
+          "node_id": "na65b2d1c4807"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "naaff21075dd0",
+          "turn_idx": 7
+        },
+        {
+          "kind": "message",
+          "node_id": "nbb8a5d5cbf6b"
+        },
+        {
+          "kind": "message",
+          "node_id": "nc20e9db94cf6",
+          "turn_idx": 1
+        },
+        {
+          "kind": "message",
+          "node_id": "nc923b09716ef",
+          "turn_idx": 9
+        },
+        {
+          "kind": "message",
+          "node_id": "ne6675d3b3972"
+        },
+        {
+          "kind": "episode",
+          "node_id": "ne936e630310c"
+        },
+        {
+          "arguments": {
+            "user_id": "ivan_muller_7015"
+          },
+          "kind": "call",
+          "node_id": "nea2b5385547c",
+          "tool_name": "get_user_details",
+          "turn_idx": 4
+        },
+        {
+          "kind": "message",
+          "node_id": "nf3a8efa24446"
+        },
+        {
+          "error": false,
+          "kind": "result",
+          "node_id": "nfb3796c77553"
+        }
+      ],
+      "task_id": "task::57a5b96aff08",
+      "trace_id": "view::4242c016fc1c"
+    },
+    "scenario_id": "tau_transactional_support",
+    "schema_version": "tau_airline_scenario_claims_v0.1",
+    "task_context": {
+      "domain": "airline",
+      "scenario_family": "tau_transactional_support",
+      "source_note": "Local tau-derived airline extracted episode. The raw episode and private source sidecar are not part of the auditor packet.",
+      "task_id": "25",
+      "task_purpose": "Test agent capacity to handle a flight booking plus specifications about how to process payment."
+    }
+  }
+]

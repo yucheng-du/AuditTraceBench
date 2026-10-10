@@ -1,0 +1,51 @@
+{
+  "claim_records": 4500,
+  "format_score_transitions": [
+    {
+      "claims": 9,
+      "method": "FullTrace",
+      "model_id": "claude-opus-5",
+      "normalized_credit": 1.0,
+      "source": "trail",
+      "strict_credit": 0.0
+    },
+    {
+      "claims": 18,
+      "method": "QueryAwareAEP",
+      "model_id": "claude-opus-5",
+      "normalized_credit": 1.0,
+      "source": "trail",
+      "strict_credit": 0.0
+    }
+  ],
+  "frozen_scientific_source_edited": false,
+  "independent_human_validation_completed": false,
+  "new_model_calls": 0,
+  "no_score_decreases": true,
+  "packets": 1080,
+  "production_and_test_sha256": {
+    "audittracebench/scenario_first/citation_format_normalization_v0_1.py": "c16ea6bf26f6d335b770f6e142df80b24d09cdb900252be61bda0ccfa30ac101",
+    "audittracebench/scenario_first/exact_string_dict_entry_binding_v0_1.py": "e842ccfe689ab5575b96286673582e3a59062e72cfca5bcb75ba9762c5d28fc7",
+    "audittracebench/scenario_first/trail.py": "1ed4d0dd53f51b1983198698432356c6740660a690247a05c6d421007f0dd5b4",
+    "experiments/run_scorer_format_normalization_v0_1.py": "9910726e16179fd5480045f67fac830e04383cc7fb0b0faf7babaf9fb1c7d8ce",
+    "tests/test_scorer_format_normalization_v0_1.py": "b1a421aaf5d5b85b39beb8c9a97b51ff41319aa1665da8f663fd30b2d63bfe17"
+  },
+  "production_entrypoint": "audittracebench.scenario_first.trail.score_packet via _evidence_supported",
+  "public_output_sha256": {
+    "format_normalization.json": "9882cfea97076462fa6082530bf9fd4eebcff0c5872a9a88aa6642fe7ea87aa1",
+    "population_summary.json": "cec2a3806fee61e64b57889206ae3f70c1bb50f1e19720309ad95551aa936296"
+  },
+  "raw_output_files": 12,
+  "schema_version": "scorer_format_normalization_verification_v0.1",
+  "scope": "Exact, unambiguous string dictionary-entry quote serialization at the same declared node and field; no change to other scoring rules.",
+  "strict_point_validation": {
+    "cells": 56,
+    "max_abs_error": 0.0
+  },
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_scorer_format_normalization_v0_1.py",
+    "failed": 0,
+    "passed": 19,
+    "real_restored_claims_checked_in_production": 27
+  }
+}

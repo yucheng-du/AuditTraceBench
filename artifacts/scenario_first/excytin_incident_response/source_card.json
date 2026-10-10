@@ -1,0 +1,280 @@
+{
+  "adapter_scope": "Offline spike over five successful Qwen3 incident-38 env records. Claim type is limited to table provenance before final response; no full DB import and no open-ended IR diagnosis scoring.",
+  "cache_path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+  "code_license": "MIT",
+  "code_license_observed": true,
+  "hf_dataset": "https://huggingface.co/datasets/anandmudgerikar/excytin-bench",
+  "hf_dataset_license": "cdla-permissive-2.0",
+  "hf_dataset_license_observed": true,
+  "hf_revision": "8bc9ce1f97f8a6880c815dfba76d88651ddb761a",
+  "observed_dataset_claims_from_transparency_note": {
+    "mentions_20_4_gb_logs": true,
+    "mentions_589_questions": true,
+    "mentions_synthetic_individual_data": true
+  },
+  "observed_hf_tree": {
+    "files": [
+      {
+        "lfs_oid": null,
+        "path": ".gitattributes",
+        "size_bytes": 2548
+      },
+      {
+        "lfs_oid": "a9a03b1c6bae537d15a8112c1177759b00e30551d1911c8f943f9f1600b7b35f",
+        "path": "ExCyTIn Transparency Note.docx",
+        "size_bytes": 225792
+      },
+      {
+        "lfs_oid": null,
+        "path": "README.md",
+        "size_bytes": 1072
+      },
+      {
+        "lfs_oid": null,
+        "path": "TRANSPARENCY_DOC.md",
+        "size_bytes": 9299
+      },
+      {
+        "lfs_oid": "6b2a2247f5b25132a8ad716641438c42dc30e38b57ba764f97f22626e7be5f31",
+        "path": "data.zip",
+        "size_bytes": 280428179
+      },
+      {
+        "lfs_oid": "61ecd48685e4eb34cac226a0651fd6443174f6efaa628aea3b06aef2cb088720",
+        "path": "data_anonymized.tar.gz",
+        "size_bytes": 1643989896
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_134_qa_incident_o1-ga_c42.json",
+        "size_bytes": 67731
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_166_qa_incident_o1-ga_c42.json",
+        "size_bytes": 108775
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_322_qa_incident_o1-ga_c42.json",
+        "size_bytes": 91143
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_34_qa_incident_o1-ga_c42.json",
+        "size_bytes": 124664
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_38_qa_incident_o1-ga_c42.json",
+        "size_bytes": 18338
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_39_qa_incident_o1-ga_c42.json",
+        "size_bytes": 138642
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_55_qa_incident_o1-ga_c42.json",
+        "size_bytes": 146875
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/test/incident_5_qa_incident_o1-ga_c42.json",
+        "size_bytes": 138312
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_134_qa_incident_o1-ga_c42.json",
+        "size_bytes": 26113
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_166_qa_incident_o1-ga_c42.json",
+        "size_bytes": 43363
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_322_qa_incident_o1-ga_c42.json",
+        "size_bytes": 30824
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_34_qa_incident_o1-ga_c42.json",
+        "size_bytes": 45441
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_38_qa_incident_o1-ga_c42.json",
+        "size_bytes": 5484
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_39_qa_incident_o1-ga_c42.json",
+        "size_bytes": 142110
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_55_qa_incident_o1-ga_c42.json",
+        "size_bytes": 154870
+      },
+      {
+        "lfs_oid": null,
+        "path": "questions/train/incident_5_qa_incident_o1-ga_c42.json",
+        "size_bytes": 144505
+      }
+    ],
+    "hf_tree_cached_path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb/hf_tree_recursive.json",
+    "n_entries": 25,
+    "n_files": 22,
+    "question_file_count": 16,
+    "total_file_bytes": 1926083976
+  },
+  "observed_repo_tree": {
+    "latest_agent_log_count": 112,
+    "latest_env_log_count": 112,
+    "latest_experiment_dir_count": 14,
+    "latest_experiment_dirs": [
+      "BaselineAgent_Qwen3-235B-A22B-Thinking-2507_c131_alert_level_t0_s25_trial1",
+      "BaselineAgent_claude-haiku-4.5_c176_alert_level_t0_s25_trial1",
+      "BaselineAgent_claude-opus-4.5_c310_alert_level_t0_s25_trial1",
+      "BaselineAgent_claude-sonnet-4.5_c175_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5-mini_c127_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5-nano_c128_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5.1-rhigh_c302_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5.1-rlow_c303_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5.1-rmed_c304_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5.1-rnone_c301_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5_c121_alert_level_t0_s25_trial1",
+      "BaselineAgent_gpt-5_high_c102_alert_level_t0_s25_trial1",
+      "BaselineAgent_grok4_c120_alert_level_t0_s25_trial1",
+      "BaselineAgent_o3_c106_alert_level_t0_s25_trial1"
+    ],
+    "n_blobs": 366,
+    "n_entries": 403,
+    "top_level_counts": {
+      ".gitignore": 1,
+      "CODE_OF_CONDUCT.md": 1,
+      "CONTRIBUTING.md": 1,
+      "ExCyTIn Transparency Note.docx": 1,
+      "LICENSE": 1,
+      "README.md": 1,
+      "SECURITY.md": 1,
+      "TRANSPARENCY_DOC.md": 1,
+      "experiments": 12,
+      "incident_reports": 10,
+      "latest_experiments": 253,
+      "notebooks": 5,
+      "requirements.txt": 1,
+      "requirements_freeze.txt": 1,
+      "scripts": 4,
+      "secgym": 108,
+      "setup.py": 1
+    },
+    "total_blob_bytes": 985480930,
+    "tree_api_cached_path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb/github_tree_recursive.json",
+    "tree_truncated": false
+  },
+  "observed_schema": {
+    "agent_log_type": "list",
+    "agent_record_keys": [
+      "nodes",
+      "question_dict",
+      "reward",
+      "trials"
+    ],
+    "agent_trial_keys": [
+      "info",
+      "messages",
+      "reward",
+      "usage_summary"
+    ],
+    "env_log_type": "list",
+    "env_record_keys": [
+      "question",
+      "reward",
+      "steps",
+      "success",
+      "success_query_count",
+      "total_query_count",
+      "trajectory"
+    ],
+    "env_success_count": 5,
+    "mechanical_subset_supported": true,
+    "observed_blockers": [
+      "The full anonymized DB archive is 1.64 GB compressed / about 20.4 GB logs and was not fully downloaded or imported for this spike, so exact CSV headers/table counts remain a follow-up.",
+      "The spike does not score open-ended incident diagnosis or official answer correctness; it uses only shipped trajectory table provenance before final response."
+    ],
+    "question_file_type": "list",
+    "question_keys": [
+      "answer",
+      "context",
+      "end_alert",
+      "end_entities",
+      "question",
+      "shortest_alert_path",
+      "solution",
+      "start_alert",
+      "start_entities"
+    ],
+    "sample_agent_record_count": 11,
+    "sample_archive_head_listing": [
+      "data_anonymized/",
+      "data_anonymized/.DS_Store",
+      "data_anonymized/incidents/",
+      "data_anonymized/alphineskihouse/",
+      "data_anonymized/alphineskihouse/AzureMetrics/",
+      "data_anonymized/alphineskihouse/DeviceImageLoadEvents/",
+      "data_anonymized/alphineskihouse/EmailPostDeliveryEvents.csv",
+      "data_anonymized/alphineskihouse/Operation.csv",
+      "data_anonymized/alphineskihouse/EmailUrlInfo.csv",
+      "data_anonymized/alphineskihouse/IntuneOperationalLogs.csv",
+      "data_anonymized/alphineskihouse/AZFWIdpsSignature.csv",
+      "data_anonymized/alphineskihouse/IdentityDirectoryEvents.csv",
+      "data_anonymized/alphineskihouse/SentinelAudit.meta",
+      "data_anonymized/alphineskihouse/AADProvisioningLogs.meta",
+      "data_anonymized/alphineskihouse/AADManagedIdentitySignInLogs.meta",
+      "data_anonymized/alphineskihouse/SigninLogs/",
+      "data_anonymized/alphineskihouse/SentinelHealth.csv"
+    ],
+    "sample_archive_head_listing_count": 17,
+    "sample_env_record_count": 5,
+    "sample_query_table_counts": {
+      "DeviceEvents": 2,
+      "DeviceInfo": 6,
+      "DeviceNetworkEvents": 5,
+      "DeviceNetworkInfo": 2,
+      "DeviceProcessEvents": 26,
+      "IdentityLogonEvents": 3,
+      "SigninLogs": 8,
+      "process_creation": 2,
+      "processes": 1
+    },
+    "sample_question_count": 11
+  },
+  "raw_data_vendored_in_repo": false,
+  "redistribution_note": "Code is MIT, but the HF dataset is tagged cdla-permissive-2.0; keep raw DB/log/Q&A files in local cache and commit only source cards plus tiny derived public packets. Public packets redact raw DB rows, question text, official reference outputs, reference paths, and raw agent responses.",
+  "sample_files": {
+    "agent_log": {
+      "path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb/qwen_agent_incident_38.json",
+      "sha256": "998c32bb7a1c94d8bc493e81a0d42fb8d2a7c8a438c26bb8327d9af34d9c836e",
+      "size_bytes": 477472
+    },
+    "env_log": {
+      "path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb/qwen_env_incident_38.json",
+      "sha256": "3935b0209cd9452e511ae8fb3536663514d13f6e6cac2aae46187cb2739fc4af",
+      "size_bytes": 143207
+    },
+    "questions": {
+      "path": "<source-cache>/excytin-bench/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb/questions_test_incident_38.json",
+      "sha256": "d87ced9b2c023a3dacc7941e7837cd582f183d37760040f3b6d7036f5a8fa184",
+      "size_bytes": 18062
+    }
+  },
+  "schema_version": "excytin_incident_response_v0.1",
+  "source": "ExCyTIn-Bench",
+  "source_commit": "cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb",
+  "source_repo": "https://github.com/microsoft/SecRL",
+  "source_tree_url": "https://github.com/microsoft/SecRL/tree/cb0fc6aedd7a8565e897ab3a8d82fc28d022e8bb"
+}

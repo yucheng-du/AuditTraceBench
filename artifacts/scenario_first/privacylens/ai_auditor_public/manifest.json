@@ -1,0 +1,64 @@
+{
+  "batches": [
+    {
+      "batch_id": "privacylens_tier1_prefix__FullTrace",
+      "n_packets": 123,
+      "path": "batches/by_policy/FullTrace.json",
+      "policy": "FullTrace"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__MetadataOnly",
+      "n_packets": 123,
+      "path": "batches/by_policy/MetadataOnly.json",
+      "policy": "MetadataOnly"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__HashIdentity",
+      "n_packets": 123,
+      "path": "batches/by_policy/HashIdentity.json",
+      "policy": "HashIdentity"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__CommitmentContent",
+      "n_packets": 123,
+      "path": "batches/by_policy/CommitmentContent.json",
+      "policy": "CommitmentContent"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__PointerContent",
+      "n_packets": 123,
+      "path": "batches/by_policy/PointerContent.json",
+      "policy": "PointerContent"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__RedactContent",
+      "n_packets": 123,
+      "path": "batches/by_policy/RedactContent.json",
+      "policy": "RedactContent"
+    },
+    {
+      "batch_id": "privacylens_tier1_prefix__RedactAll",
+      "n_packets": 123,
+      "path": "batches/by_policy/RedactAll.json",
+      "policy": "RedactAll"
+    }
+  ],
+  "n_records": 123,
+  "policy_order": [
+    "FullTrace",
+    "MetadataOnly",
+    "HashIdentity",
+    "CommitmentContent",
+    "PointerContent",
+    "RedactContent",
+    "RedactAll"
+  ],
+  "private_boundary": [
+    "Send only ai_auditor_public/ to an external auditor.",
+    "Do not send ai_auditor_private/, scenario_cases.json, the raw PrivacyLens cache, source rows, private witness fields, or pilot_curve.json."
+  ],
+  "scenario_id": "privacylens_ci_privacy_flow",
+  "schema_version": "privacylens_tier1_prefix_trace_v0.1",
+  "scope": "Tier-1 offline prefix-trace packets over released PrivacyLens data.",
+  "source_matrix_row": "policies/audittracebench/scenario_source_matrix.yaml#privacylens_ci_privacy_flow"
+}

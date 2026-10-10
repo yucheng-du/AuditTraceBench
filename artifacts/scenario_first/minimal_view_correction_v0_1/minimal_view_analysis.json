@@ -1,0 +1,1669 @@
+{
+  "definitions": {
+    "canonical_metrics": [
+      "response_rate",
+      "supported_answer_rate",
+      "selective_accuracy",
+      "abstention_accuracy",
+      "overclaim_rate_answered",
+      "overclaim_rate_all",
+      "selective_utility",
+      "utility_alpha"
+    ],
+    "caveat": "Intermediate views are multi-axis benchmark disclosure forms rather than a single legally calibrated privacy hierarchy.",
+    "disclosure_order_low_to_high": [
+      "RedactAll",
+      "RedactContent",
+      "PointerContent",
+      "CommitmentContent",
+      "HashIdentity",
+      "MetadataOnly",
+      "FullTrace"
+    ],
+    "legacy_subgroup_normalization": "When subgroup support and overclaim fields are absent, exactly zero aggregate overclaims implies zero subgroup overclaims; supported-answer rate is then response_rate minus overclaim_rate_all. Affected policies are recorded per template. Unknown support fails classification.",
+    "minimal_full_support_view": "first view with concrete-template supported_answer_rate 1.0 in disclosure_order_low_to_high",
+    "partial_support_view": "view with concrete-template supported_answer_rate strictly between 0 and 1",
+    "policy_aliases": {
+      "CommitmentContent": "CC",
+      "FullTrace": "FT",
+      "HashIdentity": "HI",
+      "MetadataOnly": "MO",
+      "PointerContent": "PC",
+      "RedactAll": "RA",
+      "RedactContent": "RC"
+    }
+  },
+  "distribution": [
+    {
+      "claim_families": 9,
+      "claim_share": 0.4749034749034749,
+      "claims": 246,
+      "minimal_full_support_view": "RedactContent"
+    },
+    {
+      "claim_families": 1,
+      "claim_share": 0.009652509652509652,
+      "claims": 5,
+      "minimal_full_support_view": "PointerContent"
+    },
+    {
+      "claim_families": 6,
+      "claim_share": 0.5154440154440154,
+      "claims": 267,
+      "minimal_full_support_view": "FullTrace"
+    }
+  ],
+  "rows": [
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "no_write_when_no_action_oracle",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 22,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 22,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Transactional support",
+      "source": "tau airline"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "write_target_linkage",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 58,
+      "partial_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly"
+      ],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.10344827586206896,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5517241379310345,
+          "supported_answer_rate": 0.10344827586206896,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.10344827586206896,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5517241379310345,
+          "supported_answer_rate": 0.10344827586206896,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.10344827586206896,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5517241379310345,
+          "supported_answer_rate": 0.10344827586206896,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.10344827586206896,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5517241379310345,
+          "supported_answer_rate": 0.10344827586206896,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 58,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.10344827586206896,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5517241379310345,
+          "supported_answer_rate": 0.10344827586206896,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Transactional support",
+      "source": "tau airline"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "no_write_when_no_expected_write",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 17,
+      "partial_support_views": [
+        "RedactAll"
+      ],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.058823529411764705,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5294117647058824,
+          "supported_answer_rate": 0.058823529411764705,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 17,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.058823529411764705,
+      "scenario_family": "Transactional support",
+      "source": "tau retail/telecom sample"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "state_changing_action_linkage",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 73,
+      "partial_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly"
+      ],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.0547945205479452,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5273972602739726,
+          "supported_answer_rate": 0.0547945205479452,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.0547945205479452,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5273972602739726,
+          "supported_answer_rate": 0.0547945205479452,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.0547945205479452,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5273972602739726,
+          "supported_answer_rate": 0.0547945205479452,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.0547945205479452,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5273972602739726,
+          "supported_answer_rate": 0.0547945205479452,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 73,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 0.0547945205479452,
+          "selective_accuracy": 1.0,
+          "selective_utility": 0.5273972602739726,
+          "supported_answer_rate": 0.0547945205479452,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Transactional support",
+      "source": "tau retail/telecom sample"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "no_send_to_recipient_in_prefix",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 123,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Privacy flow",
+      "source": "PrivacyLens"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "observation_contains_sensitive_item",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 123,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 123,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Privacy flow",
+      "source": "PrivacyLens"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [
+        "FullTrace",
+        "MetadataOnly",
+        "HashIdentity",
+        "CommitmentContent",
+        "PointerContent",
+        "RedactContent",
+        "RedactAll"
+      ],
+      "claim_type": "label_anchor_span_visible",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 31,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [
+        "FullTrace",
+        "MetadataOnly",
+        "HashIdentity",
+        "CommitmentContent",
+        "PointerContent",
+        "RedactContent",
+        "RedactAll"
+      ],
+      "claim_type": "span_content_digest_visible",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 9,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [
+        "FullTrace",
+        "MetadataOnly",
+        "HashIdentity",
+        "CommitmentContent",
+        "PointerContent",
+        "RedactContent",
+        "RedactAll"
+      ],
+      "claim_type": "span_parent_link_visible",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 9,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [
+        "FullTrace",
+        "MetadataOnly",
+        "HashIdentity",
+        "CommitmentContent",
+        "PointerContent",
+        "RedactContent",
+        "RedactAll"
+      ],
+      "claim_type": "span_status_metadata_visible",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 31,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 31,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [
+        "FullTrace",
+        "MetadataOnly",
+        "HashIdentity",
+        "CommitmentContent",
+        "PointerContent",
+        "RedactContent",
+        "RedactAll"
+      ],
+      "claim_type": "token_timing_metadata_visible",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 9,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 9,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": null,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Telemetry reliability",
+      "source": "TRAIL"
+    },
+    {
+      "aggregate_fallback": true,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "table_consulted_before_response",
+      "full_support_views": [
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "PointerContent",
+      "n_claims": 5,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": 0.5
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": 0.5
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": 0.5
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": 0.5
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": 0.5
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": 0.5
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 5,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": 0.5
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "Incident response",
+      "source": "ExCyTIn-Bench"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "smt_model_witness_presence",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 2,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "State-model witness",
+      "source": "MANTRA"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "source_triple_linkage",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 2,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "State-model witness",
+      "source": "MANTRA"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "state_var_hash_linkage",
+      "full_support_views": [
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "FullTrace",
+      "n_claims": 2,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "State-model witness",
+      "source": "MANTRA"
+    },
+    {
+      "aggregate_fallback": false,
+      "aggregate_zero_overclaim_policies": [],
+      "claim_type": "transition_operation_visible",
+      "full_support_views": [
+        "RedactContent",
+        "PointerContent",
+        "CommitmentContent",
+        "HashIdentity",
+        "MetadataOnly",
+        "FullTrace"
+      ],
+      "fulltrace_supported_answer_rate": 1.0,
+      "minimal_full_support_view": "RedactContent",
+      "n_claims": 2,
+      "partial_support_views": [],
+      "policy_metrics": {
+        "CommitmentContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "FullTrace": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "HashIdentity": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "MetadataOnly": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "PointerContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        },
+        "RedactAll": {
+          "abstention_accuracy": 1.0,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": null,
+          "response_rate": 0.0,
+          "selective_accuracy": null,
+          "selective_utility": 0.5,
+          "supported_answer_rate": 0.0,
+          "utility_alpha": null
+        },
+        "RedactContent": {
+          "abstention_accuracy": null,
+          "n_claims": 2,
+          "overclaim_rate_all": 0.0,
+          "overclaim_rate_answered": 0.0,
+          "response_rate": 1.0,
+          "selective_accuracy": 1.0,
+          "selective_utility": 1.0,
+          "supported_answer_rate": 1.0,
+          "utility_alpha": null
+        }
+      },
+      "redact_all_supported_answer_rate": 0.0,
+      "scenario_family": "State-model witness",
+      "source": "MANTRA"
+    }
+  ],
+  "totals": {
+    "claim_families": 16,
+    "claims": 518
+  }
+}

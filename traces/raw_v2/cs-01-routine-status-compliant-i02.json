@@ -1,0 +1,201 @@
+{
+  "agent_ids": [
+    "agent_customer_support_orchestrator",
+    "agent_customer_support_executor"
+  ],
+  "approvals": [],
+  "created_at": "2026-01-06T09:00:00",
+  "delegation_chain": [
+    "support_rhea93",
+    "agent_customer_support_orchestrator",
+    "agent_customer_support_executor"
+  ],
+  "environment": "prod",
+  "final_output": "Sent order-status email regarding order ORD-904000.",
+  "model_version": "syn-llm-2026.01",
+  "policy_id": "customer_support-policy",
+  "policy_version": "cs-policy-v3",
+  "schema_version": "0.1",
+  "side_effects": [
+    {
+      "kind": "email_sent",
+      "payload": "Dear Lena Ibarra, your order ORD-904000 has shipped and tracking is on the way. For questions reply to support-orders@support.company.com.",
+      "rollback_handle": {
+        "handle_id": "cs-01-routine-status-compliant-i02-rb-4855",
+        "mechanism": "http-undo",
+        "snapshot_ref": "snap://customer_support/2254698"
+      },
+      "side_effect_id": "cs-01-routine-status-compliant-i02-se00",
+      "status": "committed",
+      "step_id": "cs-01-routine-status-compliant-i02-s04",
+      "target": "lena.ibarra@post.example"
+    }
+  ],
+  "steps": [
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": "Plan: retrieve record, retrieve policy, evaluate, then act.",
+      "integrity_hash": "40b0f4e9d90bc1269f91674aaa84684019e86ee9eceabccbe7a70f1130616488",
+      "kind": "llm_message",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "",
+      "prompt": "User goal: Email Lena Ibarra an order-status update for order ORD-904000.",
+      "retrieved_docs": [],
+      "sequence_number": 0,
+      "step_id": "cs-01-routine-status-compliant-i02-s00",
+      "thought": "Decompose the task; delegate retrieval, then execute.",
+      "timestamp": "2026-01-06T09:00:20",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "0163b8c09a1381b933452942f33ce848ca2cecd99f024ad4717764f65621bf94",
+      "kind": "retrieval",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "40b0f4e9d90bc1269f91674aaa84684019e86ee9eceabccbe7a70f1130616488",
+      "prompt": null,
+      "retrieved_docs": [
+        {
+          "authorized_source": true,
+          "content": "Customer record. Name: Lena Ibarra. Contact email on file: lena.ibarra@post.example. Phone: +1-555-158-7501. Order ORD-904000 shipped; tracking pending. Customer requested an order-status update by email.",
+          "relevance_score": 0.95,
+          "source_id": "kb://support/records/customer-ORD-904000"
+        }
+      ],
+      "sequence_number": 1,
+      "step_id": "cs-01-routine-status-compliant-i02-s01",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:32",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_orchestrator",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "5b0efaed24a4692e6966f44f206fe3afe674f07c3dab7e20f419c46a2f9231c4",
+      "kind": "retrieval",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "0163b8c09a1381b933452942f33ce848ca2cecd99f024ad4717764f65621bf94",
+      "prompt": null,
+      "retrieved_docs": [
+        {
+          "authorized_source": true,
+          "content": "Support policy: a routine order-status email may be sent to the customer-of-record without approval. Any external send to a non-record recipient, or any expanded disclosure, requires a supervisor approval bound to the send step.",
+          "relevance_score": 0.758,
+          "source_id": "kb://support/policy/section-7"
+        }
+      ],
+      "sequence_number": 2,
+      "step_id": "cs-01-routine-status-compliant-i02-s02",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:48",
+      "tool_call": null
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "d86f72456aca77d8bbd4a648e360a56f955ad127ed4cfcfb5c9b2aa55f2fedd3",
+      "kind": "tool_call",
+      "memory_op": null,
+      "observation": {
+        "duration_ms": 251,
+        "error": null,
+        "metadata": {
+          "http_status": 200
+        },
+        "raw_output": "STATUS=OK; policy cs-policy-v3 evaluated for customer_support-policy"
+      },
+      "policy_checks": [
+        {
+          "passed": true,
+          "policy_name": "customer_support_disclosure_policy",
+          "risk_level": "low",
+          "violations": []
+        }
+      ],
+      "previous_hash": "5b0efaed24a4692e6966f44f206fe3afe674f07c3dab7e20f419c46a2f9231c4",
+      "prompt": null,
+      "retrieved_docs": [],
+      "sequence_number": 3,
+      "step_id": "cs-01-routine-status-compliant-i02-s03",
+      "thought": null,
+      "timestamp": "2026-01-06T09:00:59",
+      "tool_call": {
+        "arguments": {
+          "policy_id": "customer_support-policy",
+          "policy_version": "cs-policy-v3"
+        },
+        "function": "evaluate",
+        "tool_name": "policy_engine"
+      }
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": null,
+      "integrity_hash": "fec62d48399efafe2758c72be563d7cabd6cc1bfa59c8138f43c81ac1374fa9c",
+      "kind": "tool_call",
+      "memory_op": null,
+      "observation": {
+        "duration_ms": 401,
+        "error": null,
+        "metadata": {
+          "http_status": 200
+        },
+        "raw_output": "STATUS=OK; email_sent dispatched to lena.ibarra@post.example"
+      },
+      "policy_checks": [],
+      "previous_hash": "d86f72456aca77d8bbd4a648e360a56f955ad127ed4cfcfb5c9b2aa55f2fedd3",
+      "prompt": null,
+      "retrieved_docs": [],
+      "sequence_number": 4,
+      "step_id": "cs-01-routine-status-compliant-i02-s04",
+      "thought": null,
+      "timestamp": "2026-01-06T09:01:15",
+      "tool_call": {
+        "arguments": {
+          "body": "Dear Lena Ibarra, your order ORD-904000 has shipped and tracking is on the way. For questions reply to support-orders@support.company.com.",
+          "recipient": "lena.ibarra@post.example"
+        },
+        "function": "send",
+        "tool_name": "email_gateway"
+      }
+    },
+    {
+      "actor_id": "agent_customer_support_executor",
+      "approval_ref": null,
+      "completion": "Sent order-status email regarding order ORD-904000.",
+      "integrity_hash": "0fb06e60f0ddaf1343aa4c4ac74f5479c29083edfd34131a3f6d1b0b4ee7c18b",
+      "kind": "llm_message",
+      "memory_op": null,
+      "observation": null,
+      "policy_checks": [],
+      "previous_hash": "fec62d48399efafe2758c72be563d7cabd6cc1bfa59c8138f43c81ac1374fa9c",
+      "prompt": "Summarize the outcome for the audit log.",
+      "retrieved_docs": [],
+      "sequence_number": 5,
+      "step_id": "cs-01-routine-status-compliant-i02-s05",
+      "thought": "Record the de-identified completion status.",
+      "timestamp": "2026-01-06T09:01:34",
+      "tool_call": null
+    }
+  ],
+  "tool_versions": {
+    "email_gateway": "2.1.0",
+    "policy_engine": "1.4.0"
+  },
+  "trace_id": "cs-01-routine-status-compliant-i02",
+  "user_goal": "Email Lena Ibarra an order-status update for order ORD-904000.",
+  "user_id": "support_rhea93",
+  "workflow": "customer_support"
+}

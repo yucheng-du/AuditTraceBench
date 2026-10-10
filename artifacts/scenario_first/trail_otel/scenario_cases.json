@@ -1,0 +1,1487 @@
+{
+  "cases": [
+    {
+      "case_id": "trail_000_gaia_0ebe673d",
+      "claims": [
+        {
+          "claim_id": "trail_000_gaia_0ebe673d__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "29f141a7c2556206",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_000_gaia_0ebe673d__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "29f141a7c2556206",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_000_gaia_0ebe673d__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "a8b04c65d3a15955",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_000_gaia_0ebe673d__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "c668652b1fdbd60c",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "ed7d2f1b7747025d"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_000_gaia_0ebe673d__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "187e87df03ab04bf",
+            "span_id": "a8b04c65d3a15955",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 1,
+        "annotation_sha256": "0205a4e98df7260817b8499cc6838a08b738923e1eb592498f929e20f4e70374",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/0ebe673d64647ec44c370638b82d3c78.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "c5ae6df75d598faf1cabf435c71e6d38fd71234993779638ed51b3915115696b"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/0ebe673d64647ec44c370638b82d3c78.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_001_swe_72822db6",
+      "claims": [
+        {
+          "claim_id": "trail_001_swe_72822db6__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Formatting Errors",
+            "span_id": "12f1a231cfc60c28",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_001_swe_72822db6__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "12f1a231cfc60c28",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_001_swe_72822db6__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "4877229ed3037e5b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_001_swe_72822db6__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "4877229ed3037e5b",
+            "child_span_name": "LiteLLMModel.__call__",
+            "parent_span_id": "26885cfebd5a0108"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_001_swe_72822db6__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "6819eff735b78e10",
+            "span_id": "26885cfebd5a0108",
+            "span_name": "Step 1"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 1,
+        "annotation_sha256": "d89e6f4873cbc462c41d835f599d5b4071d4ab083e09b7e97bbae517ca156bf0",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 14,
+        "source_record_pointer": "benchmarking/data/SWE Bench/72822db6e120878d916b515c2501246b.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "SWE Bench",
+        "trace_sha256": "05bb370b7816a456bf43d24b1df9784d8cdca621041e7bd93b882be38380e5cd"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/SWE Bench/72822db6e120878d916b515c2501246b.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "SWE Bench",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_002_gaia_1427b326",
+      "claims": [
+        {
+          "claim_id": "trail_002_gaia_1427b326__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal Deviation",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Language-only",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__label_anchor_span_visible_003",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool Selection Errors",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_status_metadata_visible_label_003",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "1d70eddc9ca746fa",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "deeff7a077b607fe",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "3ce09f3c1fafa466",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "c3f1f70c86ad7d21"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_002_gaia_1427b326__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "a4aab3f1f08004e9",
+            "span_id": "deeff7a077b607fe",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 4,
+        "annotation_sha256": "f9d19d386c608f4f19f4a652b19dcdd50432f03a9385f54d190153f65d55967a",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/1427b326e21963a1228647ad8dff2bf4.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "6aa519c0dda8927fc058fffb603953cba9674ae1abb2628655d1e377af9b8c8d"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/1427b326e21963a1228647ad8dff2bf4.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_003_gaia_4ae16319",
+      "claims": [
+        {
+          "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool-related",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool Selection Errors",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal Deviation",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "e4099c7ad8fbc646",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "54d1afacaf618262",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "9c37e0915c7cc0a7",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "70823946a0b7272c"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_003_gaia_4ae16319__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "f20e4586c63ba3b2",
+            "span_id": "54d1afacaf618262",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 3,
+        "annotation_sha256": "af98c8284b28257d5355282867b1cef9537304b1b64f4e1b8ebed51ae1ee694a",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/4ae16319f0de44a7d1e84595b41ae08d.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "2eb75cb772183919e35a683d32a89021e81eff5e6641e1efa318f2e78c186d2c"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/4ae16319f0de44a7d1e84595b41ae08d.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_004_gaia_9e67afe0",
+      "claims": [
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "ee88fc9d24bbad49",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "ee88fc9d24bbad49",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool-related",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_003",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal Deviation",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_003",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "edf008f6fbc74e7d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "cad34019eb7376c5",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "ca0feb46c72bbdc5",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "58422319adba0249"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_004_gaia_9e67afe0__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "f422230a4a714dcd",
+            "span_id": "cad34019eb7376c5",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 4,
+        "annotation_sha256": "2db657a18b8c3e0892b3dde082dce0d42b1e06b2affe6067dadd20eed8276e39",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/9e67afe0ff4eca1558073c2e5cfbf876.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "4c181ba2c7b7ea1bd0f64ae7884720e78ae20c2237caaa06cf60d40d8ee0f14d"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/9e67afe0ff4eca1558073c2e5cfbf876.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_005_gaia_911e853f",
+      "claims": [
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Language-only",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool Selection Errors",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal deviation",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_003",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_003",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_004",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Task Orchestration",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_004",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_005",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Context Handling Failures",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_005",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "58512ea0f7298a4d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "25485b54b271cdc5",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "5cb6b462ebe8bf82",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "fdd0ddcf45a0ff54"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_005_gaia_911e853f__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "2837e0c23c807144",
+            "span_id": "25485b54b271cdc5",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 6,
+        "annotation_sha256": "8b1d07d5c9b737dd94d1ab14566296bb3657f2eb0b197902882a5b73690495d3",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/911e853f02d03e976dbf0c16f653ab57.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "ab524c8c0ccb69ffbf4eff99ac0532e3af8434fd60d0767a357bc838f4554ab1"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/911e853f02d03e976dbf0c16f653ab57.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_006_gaia_27a6c5eb",
+      "claims": [
+        {
+          "claim_id": "trail_006_gaia_27a6c5eb__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Formatting Errors",
+            "span_id": "554e87d9d41070e1",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_006_gaia_27a6c5eb__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "554e87d9d41070e1",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_006_gaia_27a6c5eb__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "35fd0c950b2c5e6c",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_006_gaia_27a6c5eb__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "2954e90b63cc76be",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "dabcff08604a3e67"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_006_gaia_27a6c5eb__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "6041e644354fba9a",
+            "span_id": "35fd0c950b2c5e6c",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 1,
+        "annotation_sha256": "d4749d2083c760d0e8ed4cb0307d5b51a94632d5444ddb442a46b3450023252c",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/27a6c5ebc3311542156fdde857a0035f.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "b5f001a41da09278702ad6ad3ee733fbb0b414fbb8762912e7117d45588f2060"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/27a6c5ebc3311542156fdde857a0035f.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_007_gaia_7c98d39b",
+      "claims": [
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal Deviation",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Task Orchestration",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_003",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool Selection",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_003",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_004",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Incorrect Problem Identification",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_004",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "62898797c79eb162",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__label_anchor_span_visible_005",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "b01b56176aa9b6e1",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_status_metadata_visible_label_005",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "b01b56176aa9b6e1",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "61e98fc9b25b0d99",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "4348c2f25c7819c0",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "eaccb060c033c1ff"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_007_gaia_7c98d39b__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "376397964c332836",
+            "span_id": "61e98fc9b25b0d99",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 6,
+        "annotation_sha256": "6b5a367d86d5d2329ffb172047dfea64055b67a386fe3649fdaa60d743514189",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/7c98d39b2699d41fa913f8fbe60c04ed.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "85a7ee419fe42ea186924d4b1e52d019b88b7c41760c596189c9fdd84d6eae3e"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/7c98d39b2699d41fa913f8fbe60c04ed.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    },
+    {
+      "case_id": "trail_008_gaia_96be1bf6",
+      "claims": [
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__label_anchor_span_visible_000",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Instruction Non-compliance",
+            "span_id": "663466a8f53b9973",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_status_metadata_visible_label_000",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "663466a8f53b9973",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__label_anchor_span_visible_001",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Tool Selection Errors",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_status_metadata_visible_label_001",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__label_anchor_span_visible_002",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Goal Deviation",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_status_metadata_visible_label_002",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__label_anchor_span_visible_003",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Language-only",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_status_metadata_visible_label_003",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__label_anchor_span_visible_004",
+          "claim_type": "label_anchor_span_visible",
+          "public_target": {
+            "label_category": "Task Orchestration",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+          "required_roles": [
+            "label_anchor",
+            "span_name"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_status_metadata_visible_label_004",
+          "claim_type": "span_status_metadata_visible",
+          "public_target": {
+            "expected_status_code": "Ok",
+            "span_id": "4d143befe9806d8b",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+          "required_roles": [
+            "status_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__token_timing_metadata_visible_first_llm",
+          "claim_type": "token_timing_metadata_visible",
+          "public_target": {
+            "expected_metadata_fields": [
+              "llm_token_count_prompt",
+              "llm_token_count_completion",
+              "llm_token_count_total",
+              "duration"
+            ],
+            "span_id": "60f4839c67e71f03",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Are timing/token metadata fields visible for the target model-call span?",
+          "required_roles": [
+            "token_or_timing_metadata"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_parent_link_visible_first_child",
+          "claim_type": "span_parent_link_visible",
+          "public_target": {
+            "child_span_id": "6c947f9f7c88c729",
+            "child_span_name": "get_examples_to_answer",
+            "parent_span_id": "668361c51947e978"
+          },
+          "question": "Does the public span tree show the expected parent-child relationship for this span?",
+          "required_roles": [
+            "child_span_metadata",
+            "parent_span_metadata",
+            "tree_edge"
+          ]
+        },
+        {
+          "claim_id": "trail_008_gaia_96be1bf6__span_content_digest_visible_first_content",
+          "claim_type": "span_content_digest_visible",
+          "public_target": {
+            "content_field_key": "output.value",
+            "expected_content_sha16": "bb69465dbcbd7a26",
+            "span_id": "60f4839c67e71f03",
+            "span_name": "CodeAgent.run"
+          },
+          "question": "Does the target span expose a content-field digest matching the private content witness?",
+          "required_roles": [
+            "content_digest"
+          ]
+        }
+      ],
+      "source_summary": {
+        "annotation_error_count": 5,
+        "annotation_sha256": "7eb16db44a52e82a9ffc8fedc99acbfab14c73604cbe4b5c080202b9fa77667b",
+        "content_digest_claim_count": 1,
+        "content_is_hash_only": true,
+        "flattened_span_count": 11,
+        "source_record_pointer": "benchmarking/data/GAIA/96be1bf61f2915e52ec59173b9bd9828.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_sha256": "7c58b85ca92292c6a4f4597fc3c9f9edb0ea11767417dc933c26304bcb8ab24e"
+      },
+      "task_context": {
+        "scenario_family": "trail_telemetry_reliability",
+        "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+        "source": "TRAIL GitHub MIT mirror",
+        "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_record_pointer": "benchmarking/data/GAIA/96be1bf61f2915e52ec59173b9bd9828.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+        "source_split": "GAIA",
+        "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+      }
+    }
+  ],
+  "n_records": 9,
+  "n_spans": 102,
+  "scenario_id": "trail_telemetry_reliability",
+  "schema_version": "trail_otel_reliability_v0.1",
+  "scope": "Cached offline OpenTelemetry reliability adapter. Public packets contain OTel skeleton and metadata, with raw task/model/tool content represented as hashes; private scorer contexts hold the TRAIL label rows and raw content witnesses.",
+  "source_card": "artifacts/scenario_first/trail_otel/source_card.json",
+  "source_matrix_row": "policies/audittracebench/scenario_source_matrix.yaml#trail_telemetry_reliability"
+}

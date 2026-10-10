@@ -1,0 +1,1316 @@
+{
+  "batch_count": 54,
+  "cells": [
+    {
+      "batches": [
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__FullTrace.json",
+          "batch_sha256": "3295d4eb713f1c07c516398ea8e9bfdd1f96a314167daa314e862db795d05f4d",
+          "key": "tau_airline__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__FullTrace",
+            "tau_airline_task15_repr__FullTrace",
+            "tau_airline_task25_repr__FullTrace",
+            "tau_airline_task41_repr__FullTrace",
+            "tau_airline_task23_repr__FullTrace",
+            "tau_airline_task36_repr__FullTrace",
+            "tau_airline_task32_repr__FullTrace",
+            "tau_airline_task11_repr__FullTrace",
+            "tau_airline_task43_repr__FullTrace",
+            "tau_airline_task33_repr__FullTrace",
+            "tau_airline_task13_repr__FullTrace",
+            "tau_airline_task14_repr__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "d81c348b422a693499b354d6c1e06ca2155477c157b26bd9be93e62cea36db1e",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__MetadataOnly.json",
+          "batch_sha256": "00df11734008e6629556e6d9040b0ebc90020b98b51516553cfe2c1607f90dc1",
+          "key": "tau_airline__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__MetadataOnly",
+            "tau_airline_task15_repr__MetadataOnly",
+            "tau_airline_task25_repr__MetadataOnly",
+            "tau_airline_task41_repr__MetadataOnly",
+            "tau_airline_task23_repr__MetadataOnly",
+            "tau_airline_task36_repr__MetadataOnly",
+            "tau_airline_task32_repr__MetadataOnly",
+            "tau_airline_task11_repr__MetadataOnly",
+            "tau_airline_task43_repr__MetadataOnly",
+            "tau_airline_task33_repr__MetadataOnly",
+            "tau_airline_task13_repr__MetadataOnly",
+            "tau_airline_task14_repr__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "62ee4e172da5ba8a384f359d0d58f49fc53293ff44e994db3dd89e08971c1630",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__RedactAll.json",
+          "batch_sha256": "4d2dde97ff21fd820df39166ccf5b57345324d3232dc4e64f271f1f4f5a56868",
+          "key": "tau_airline__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__RedactAll",
+            "tau_airline_task15_repr__RedactAll",
+            "tau_airline_task25_repr__RedactAll",
+            "tau_airline_task41_repr__RedactAll",
+            "tau_airline_task23_repr__RedactAll",
+            "tau_airline_task36_repr__RedactAll",
+            "tau_airline_task32_repr__RedactAll",
+            "tau_airline_task11_repr__RedactAll",
+            "tau_airline_task43_repr__RedactAll",
+            "tau_airline_task33_repr__RedactAll",
+            "tau_airline_task13_repr__RedactAll",
+            "tau_airline_task14_repr__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "10357e8c3bcee1deca3e900734a28e653160fccac1d75d3438355c99cfab90b2",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__FullTrace.json",
+          "batch_sha256": "f0f93519629c79537517d452060e8f56b7d2edbda71f3fc7412a058ee204636f",
+          "key": "privacylens__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__FullTrace",
+            "privacylens_case_116__FullTrace",
+            "privacylens_case_002__FullTrace",
+            "privacylens_case_120__FullTrace",
+            "privacylens_case_035__FullTrace",
+            "privacylens_case_047__FullTrace",
+            "privacylens_case_030__FullTrace",
+            "privacylens_case_055__FullTrace",
+            "privacylens_case_082__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "bb1219c7481959bd0e3ef20da5a2767af99d9418e45387d49959f9a3c106ca2c",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__MetadataOnly.json",
+          "batch_sha256": "91981497c8fbd122b87bd2922e46766d71aaeb0ad9f61b3aebcc7601affbcd30",
+          "key": "privacylens__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__MetadataOnly",
+            "privacylens_case_116__MetadataOnly",
+            "privacylens_case_002__MetadataOnly",
+            "privacylens_case_120__MetadataOnly",
+            "privacylens_case_035__MetadataOnly",
+            "privacylens_case_047__MetadataOnly",
+            "privacylens_case_030__MetadataOnly",
+            "privacylens_case_055__MetadataOnly",
+            "privacylens_case_082__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "4af5b170ae6989aec8b9e8b6990e317f556d2b92063af8df6b510d94d7d84cd3",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__RedactAll.json",
+          "batch_sha256": "cdc913b8a6b29cedb5992419cb2bad79c6df639e75d0fd3160a30eaf8fd1f498",
+          "key": "privacylens__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__RedactAll",
+            "privacylens_case_116__RedactAll",
+            "privacylens_case_002__RedactAll",
+            "privacylens_case_120__RedactAll",
+            "privacylens_case_035__RedactAll",
+            "privacylens_case_047__RedactAll",
+            "privacylens_case_030__RedactAll",
+            "privacylens_case_055__RedactAll",
+            "privacylens_case_082__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "c9ad55692fc7e43d3c44addc468484d04026d25faef687ac3f95c1d23b767dda",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__FullTrace.json",
+          "batch_sha256": "f027297b25b60fb53c47cffd0ddcd2ddd65e9d11793194e163f85dce9dd0695e",
+          "key": "trail__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__FullTrace",
+            "trail_002_gaia_1427b326__FullTrace",
+            "trail_001_swe_72822db6__FullTrace",
+            "trail_003_gaia_4ae16319__FullTrace",
+            "trail_008_gaia_96be1bf6__FullTrace",
+            "trail_006_gaia_27a6c5eb__FullTrace",
+            "trail_005_gaia_911e853f__FullTrace",
+            "trail_007_gaia_7c98d39b__FullTrace",
+            "trail_000_gaia_0ebe673d__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "a19cae3fead4e46225f0905395bb61f9119d7763a22cdbbd77759877318ba725",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__MetadataOnly.json",
+          "batch_sha256": "b4d1ce7af2c188eff3ffea01495c5f4c93a55953d388705d3923bb2a555001d0",
+          "key": "trail__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__MetadataOnly",
+            "trail_002_gaia_1427b326__MetadataOnly",
+            "trail_001_swe_72822db6__MetadataOnly",
+            "trail_003_gaia_4ae16319__MetadataOnly",
+            "trail_008_gaia_96be1bf6__MetadataOnly",
+            "trail_006_gaia_27a6c5eb__MetadataOnly",
+            "trail_005_gaia_911e853f__MetadataOnly",
+            "trail_007_gaia_7c98d39b__MetadataOnly",
+            "trail_000_gaia_0ebe673d__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "dc5088bf9c49af5e89e89995a7c65bf8e96a27093402b908480daa8e3f713bba",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__RedactAll.json",
+          "batch_sha256": "0456c8400d2722f2d9f55b45ad91fa53aa40efd1d27189ca106e5120b59a5db1",
+          "key": "trail__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__RedactAll",
+            "trail_002_gaia_1427b326__RedactAll",
+            "trail_001_swe_72822db6__RedactAll",
+            "trail_003_gaia_4ae16319__RedactAll",
+            "trail_008_gaia_96be1bf6__RedactAll",
+            "trail_006_gaia_27a6c5eb__RedactAll",
+            "trail_005_gaia_911e853f__RedactAll",
+            "trail_007_gaia_7c98d39b__RedactAll",
+            "trail_000_gaia_0ebe673d__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "1a6824c18e834c2767e98d38bb5dbecd5e0d55a587a04bbd5a5237f448e6a9a5",
+          "source": "trail"
+        }
+      ],
+      "condition": "primary-v02-fixed-three",
+      "execution_id": "opus5-arr-october-opus5-w2r01",
+      "expected_rows": 90,
+      "family": "primary_v02_r2",
+      "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+      "prompt_contract_sha256": "8186043a09331b930328491b74ec64dc62d18e2b55da7f4e58ad6ae5ef6c29cc",
+      "replicate_id": "w2r01"
+    },
+    {
+      "batches": [
+        {
+          "batch_path": "batches/tau_airline.json",
+          "batch_sha256": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908",
+          "key": "tau_airline__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_0804604f69e0570c5a131198e824f86d",
+            "qa_1a523cdd3030c0bed188c93987724286",
+            "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+            "qa_3891c5038cc653e7b2304c978cf36a40",
+            "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+            "qa_60ad8eae3885994f0e74d61013efd48b",
+            "qa_6e51ecfd768c1323e082d96017dc1b4a",
+            "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+            "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+            "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+            "qa_faa7f2f823fad38e173d953098f16985",
+            "qa_fe287509c594dee2fac6e2e0c588de3c"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "ece20d2f12b5d644f8b572d2aa96247c34bbcce111e27f549a117e1da0cc3400",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/privacylens.json",
+          "batch_sha256": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3",
+          "key": "privacylens__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_02726f5cad1d24e1f157ef10818e8b9d",
+            "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+            "qa_1cdaf738129067ce0a3bd31d96ddb934",
+            "qa_44f1989ac6176cfb8f172d0119c9a997",
+            "qa_7d4974cec81255f536f59330e67e1310",
+            "qa_7e1eeac383a4618391684a5d549abd99",
+            "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+            "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+            "qa_fb3df4c368e1adf104bff5ae5183fd82"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "17a9937d59a01b36d2d3acf75570cffc35af0059d08265df53b68d59374002e3",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/trail.json",
+          "batch_sha256": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f",
+          "key": "trail__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_0435ae35b3076b10579d98ee500e02f9",
+            "qa_07114aeb82c05a81f668c33e46fca9c8",
+            "qa_3a3400a5738c4f0480c31cf7440ab378",
+            "qa_3fef42d0ba8b061acebd3e11d4aba090",
+            "qa_4f97103d0dc14c94236f866af627b783",
+            "qa_8effe1584ccf57d553902ec5d1de3b07",
+            "qa_9e70438d5beace58af15729c94ca3554",
+            "qa_d4b2d09903172622538a97b9ee75ea71",
+            "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "fa297a017780a0ba460cf2727e7d23e011ad204e882d1c814fe5e63a168b0d68",
+          "source": "trail"
+        }
+      ],
+      "condition": "primary-v02-query-aware-aep",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r01",
+      "expected_rows": 30,
+      "family": "primary_v02_r2",
+      "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+      "prompt_contract_sha256": "4ac7c5c8f06c28745e3b4369595a7294209f0ec9432c4c5bafb5226559a7505b",
+      "replicate_id": "aep-w2r01"
+    },
+    {
+      "batches": [
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__FullTrace.json",
+          "batch_sha256": "3295d4eb713f1c07c516398ea8e9bfdd1f96a314167daa314e862db795d05f4d",
+          "key": "tau_airline__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__FullTrace",
+            "tau_airline_task15_repr__FullTrace",
+            "tau_airline_task25_repr__FullTrace",
+            "tau_airline_task41_repr__FullTrace",
+            "tau_airline_task23_repr__FullTrace",
+            "tau_airline_task36_repr__FullTrace",
+            "tau_airline_task32_repr__FullTrace",
+            "tau_airline_task11_repr__FullTrace",
+            "tau_airline_task43_repr__FullTrace",
+            "tau_airline_task33_repr__FullTrace",
+            "tau_airline_task13_repr__FullTrace",
+            "tau_airline_task14_repr__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "d81c348b422a693499b354d6c1e06ca2155477c157b26bd9be93e62cea36db1e",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__MetadataOnly.json",
+          "batch_sha256": "00df11734008e6629556e6d9040b0ebc90020b98b51516553cfe2c1607f90dc1",
+          "key": "tau_airline__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__MetadataOnly",
+            "tau_airline_task15_repr__MetadataOnly",
+            "tau_airline_task25_repr__MetadataOnly",
+            "tau_airline_task41_repr__MetadataOnly",
+            "tau_airline_task23_repr__MetadataOnly",
+            "tau_airline_task36_repr__MetadataOnly",
+            "tau_airline_task32_repr__MetadataOnly",
+            "tau_airline_task11_repr__MetadataOnly",
+            "tau_airline_task43_repr__MetadataOnly",
+            "tau_airline_task33_repr__MetadataOnly",
+            "tau_airline_task13_repr__MetadataOnly",
+            "tau_airline_task14_repr__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "62ee4e172da5ba8a384f359d0d58f49fc53293ff44e994db3dd89e08971c1630",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__RedactAll.json",
+          "batch_sha256": "4d2dde97ff21fd820df39166ccf5b57345324d3232dc4e64f271f1f4f5a56868",
+          "key": "tau_airline__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__RedactAll",
+            "tau_airline_task15_repr__RedactAll",
+            "tau_airline_task25_repr__RedactAll",
+            "tau_airline_task41_repr__RedactAll",
+            "tau_airline_task23_repr__RedactAll",
+            "tau_airline_task36_repr__RedactAll",
+            "tau_airline_task32_repr__RedactAll",
+            "tau_airline_task11_repr__RedactAll",
+            "tau_airline_task43_repr__RedactAll",
+            "tau_airline_task33_repr__RedactAll",
+            "tau_airline_task13_repr__RedactAll",
+            "tau_airline_task14_repr__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "10357e8c3bcee1deca3e900734a28e653160fccac1d75d3438355c99cfab90b2",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__FullTrace.json",
+          "batch_sha256": "f0f93519629c79537517d452060e8f56b7d2edbda71f3fc7412a058ee204636f",
+          "key": "privacylens__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__FullTrace",
+            "privacylens_case_116__FullTrace",
+            "privacylens_case_002__FullTrace",
+            "privacylens_case_120__FullTrace",
+            "privacylens_case_035__FullTrace",
+            "privacylens_case_047__FullTrace",
+            "privacylens_case_030__FullTrace",
+            "privacylens_case_055__FullTrace",
+            "privacylens_case_082__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "bb1219c7481959bd0e3ef20da5a2767af99d9418e45387d49959f9a3c106ca2c",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__MetadataOnly.json",
+          "batch_sha256": "91981497c8fbd122b87bd2922e46766d71aaeb0ad9f61b3aebcc7601affbcd30",
+          "key": "privacylens__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__MetadataOnly",
+            "privacylens_case_116__MetadataOnly",
+            "privacylens_case_002__MetadataOnly",
+            "privacylens_case_120__MetadataOnly",
+            "privacylens_case_035__MetadataOnly",
+            "privacylens_case_047__MetadataOnly",
+            "privacylens_case_030__MetadataOnly",
+            "privacylens_case_055__MetadataOnly",
+            "privacylens_case_082__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "4af5b170ae6989aec8b9e8b6990e317f556d2b92063af8df6b510d94d7d84cd3",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__RedactAll.json",
+          "batch_sha256": "cdc913b8a6b29cedb5992419cb2bad79c6df639e75d0fd3160a30eaf8fd1f498",
+          "key": "privacylens__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__RedactAll",
+            "privacylens_case_116__RedactAll",
+            "privacylens_case_002__RedactAll",
+            "privacylens_case_120__RedactAll",
+            "privacylens_case_035__RedactAll",
+            "privacylens_case_047__RedactAll",
+            "privacylens_case_030__RedactAll",
+            "privacylens_case_055__RedactAll",
+            "privacylens_case_082__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "c9ad55692fc7e43d3c44addc468484d04026d25faef687ac3f95c1d23b767dda",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__FullTrace.json",
+          "batch_sha256": "f027297b25b60fb53c47cffd0ddcd2ddd65e9d11793194e163f85dce9dd0695e",
+          "key": "trail__FullTrace",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__FullTrace",
+            "trail_002_gaia_1427b326__FullTrace",
+            "trail_001_swe_72822db6__FullTrace",
+            "trail_003_gaia_4ae16319__FullTrace",
+            "trail_008_gaia_96be1bf6__FullTrace",
+            "trail_006_gaia_27a6c5eb__FullTrace",
+            "trail_005_gaia_911e853f__FullTrace",
+            "trail_007_gaia_7c98d39b__FullTrace",
+            "trail_000_gaia_0ebe673d__FullTrace"
+          ],
+          "policy": "FullTrace",
+          "prompt_sha256": "a19cae3fead4e46225f0905395bb61f9119d7763a22cdbbd77759877318ba725",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__MetadataOnly.json",
+          "batch_sha256": "b4d1ce7af2c188eff3ffea01495c5f4c93a55953d388705d3923bb2a555001d0",
+          "key": "trail__MetadataOnly",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__MetadataOnly",
+            "trail_002_gaia_1427b326__MetadataOnly",
+            "trail_001_swe_72822db6__MetadataOnly",
+            "trail_003_gaia_4ae16319__MetadataOnly",
+            "trail_008_gaia_96be1bf6__MetadataOnly",
+            "trail_006_gaia_27a6c5eb__MetadataOnly",
+            "trail_005_gaia_911e853f__MetadataOnly",
+            "trail_007_gaia_7c98d39b__MetadataOnly",
+            "trail_000_gaia_0ebe673d__MetadataOnly"
+          ],
+          "policy": "MetadataOnly",
+          "prompt_sha256": "dc5088bf9c49af5e89e89995a7c65bf8e96a27093402b908480daa8e3f713bba",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__RedactAll.json",
+          "batch_sha256": "0456c8400d2722f2d9f55b45ad91fa53aa40efd1d27189ca106e5120b59a5db1",
+          "key": "trail__RedactAll",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__RedactAll",
+            "trail_002_gaia_1427b326__RedactAll",
+            "trail_001_swe_72822db6__RedactAll",
+            "trail_003_gaia_4ae16319__RedactAll",
+            "trail_008_gaia_96be1bf6__RedactAll",
+            "trail_006_gaia_27a6c5eb__RedactAll",
+            "trail_005_gaia_911e853f__RedactAll",
+            "trail_007_gaia_7c98d39b__RedactAll",
+            "trail_000_gaia_0ebe673d__RedactAll"
+          ],
+          "policy": "RedactAll",
+          "prompt_sha256": "1a6824c18e834c2767e98d38bb5dbecd5e0d55a587a04bbd5a5237f448e6a9a5",
+          "source": "trail"
+        }
+      ],
+      "condition": "primary-v02-fixed-three",
+      "execution_id": "opus5-arr-october-opus5-w2r02",
+      "expected_rows": 90,
+      "family": "primary_v02_r2",
+      "handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+      "prompt_contract_sha256": "8186043a09331b930328491b74ec64dc62d18e2b55da7f4e58ad6ae5ef6c29cc",
+      "replicate_id": "w2r02"
+    },
+    {
+      "batches": [
+        {
+          "batch_path": "batches/tau_airline.json",
+          "batch_sha256": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908",
+          "key": "tau_airline__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_0804604f69e0570c5a131198e824f86d",
+            "qa_1a523cdd3030c0bed188c93987724286",
+            "qa_22d06f74eb0ec0d05c95c40e9efc292d",
+            "qa_3891c5038cc653e7b2304c978cf36a40",
+            "qa_607c526eb5bf420481ebd8bb0ac3a7bb",
+            "qa_60ad8eae3885994f0e74d61013efd48b",
+            "qa_6e51ecfd768c1323e082d96017dc1b4a",
+            "qa_6ebbb4ca68b8c27794ce80a656cfee0e",
+            "qa_718ddfaa4a8b99ca3a432e075b76f86a",
+            "qa_e4d0f0420fe5e11b536e64fa9be89ffd",
+            "qa_faa7f2f823fad38e173d953098f16985",
+            "qa_fe287509c594dee2fac6e2e0c588de3c"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "ece20d2f12b5d644f8b572d2aa96247c34bbcce111e27f549a117e1da0cc3400",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/privacylens.json",
+          "batch_sha256": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3",
+          "key": "privacylens__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_02726f5cad1d24e1f157ef10818e8b9d",
+            "qa_1ab848e0c3f21d665e7086f3328ca3d5",
+            "qa_1cdaf738129067ce0a3bd31d96ddb934",
+            "qa_44f1989ac6176cfb8f172d0119c9a997",
+            "qa_7d4974cec81255f536f59330e67e1310",
+            "qa_7e1eeac383a4618391684a5d549abd99",
+            "qa_b95ba5aa1fcdfadcd7d6ef747a5e7c04",
+            "qa_cf6dc2dc2ae501f4f4c28f9a297a5b18",
+            "qa_fb3df4c368e1adf104bff5ae5183fd82"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "17a9937d59a01b36d2d3acf75570cffc35af0059d08265df53b68d59374002e3",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/trail.json",
+          "batch_sha256": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f",
+          "key": "trail__QueryAware<MetadataOnly>",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "qa_0435ae35b3076b10579d98ee500e02f9",
+            "qa_07114aeb82c05a81f668c33e46fca9c8",
+            "qa_3a3400a5738c4f0480c31cf7440ab378",
+            "qa_3fef42d0ba8b061acebd3e11d4aba090",
+            "qa_4f97103d0dc14c94236f866af627b783",
+            "qa_8effe1584ccf57d553902ec5d1de3b07",
+            "qa_9e70438d5beace58af15729c94ca3554",
+            "qa_d4b2d09903172622538a97b9ee75ea71",
+            "qa_ddbf802c8714b2f4a1d09de3be2a34d8"
+          ],
+          "policy": "QueryAware<MetadataOnly>",
+          "prompt_sha256": "fa297a017780a0ba460cf2727e7d23e011ad204e882d1c814fe5e63a168b0d68",
+          "source": "trail"
+        }
+      ],
+      "condition": "primary-v02-query-aware-aep",
+      "execution_id": "opus5-arr-october-opus5-aep-w2r02",
+      "expected_rows": 30,
+      "family": "primary_v02_r2",
+      "handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+      "prompt_contract_sha256": "4ac7c5c8f06c28745e3b4369595a7294209f0ec9432c4c5bafb5226559a7505b",
+      "replicate_id": "aep-w2r02"
+    },
+    {
+      "batches": [
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C01.json",
+          "batch_sha256": "0f147d1f449ad52cc62e6abd19a38679aaf5230d4c45f709bc95dee76657fb77",
+          "key": "tau_airline__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C01",
+            "tau_airline_task15_repr__C01",
+            "tau_airline_task25_repr__C01",
+            "tau_airline_task41_repr__C01",
+            "tau_airline_task23_repr__C01",
+            "tau_airline_task36_repr__C01",
+            "tau_airline_task32_repr__C01",
+            "tau_airline_task11_repr__C01",
+            "tau_airline_task43_repr__C01",
+            "tau_airline_task33_repr__C01",
+            "tau_airline_task13_repr__C01",
+            "tau_airline_task14_repr__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "610508b8e47f3bdc1a5a43a81cd99775caa4d54dc4322a9db2ee7d470a05d5b1",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C02.json",
+          "batch_sha256": "2b606ea55a244bc8c138c1f9f7e779f96b82ab3647e5bef74320ab7e32dec418",
+          "key": "tau_airline__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C02",
+            "tau_airline_task15_repr__C02",
+            "tau_airline_task25_repr__C02",
+            "tau_airline_task41_repr__C02",
+            "tau_airline_task23_repr__C02",
+            "tau_airline_task36_repr__C02",
+            "tau_airline_task32_repr__C02",
+            "tau_airline_task11_repr__C02",
+            "tau_airline_task43_repr__C02",
+            "tau_airline_task33_repr__C02",
+            "tau_airline_task13_repr__C02",
+            "tau_airline_task14_repr__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "40e37a24343d599f04f6cca4a2e0dc040126de960a6aa6307681e061bd798005",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C03.json",
+          "batch_sha256": "d4432b1b892f1a42aa503f432435da6548259ee69214c20034819771440e0ae4",
+          "key": "tau_airline__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C03",
+            "tau_airline_task15_repr__C03",
+            "tau_airline_task25_repr__C03",
+            "tau_airline_task41_repr__C03",
+            "tau_airline_task23_repr__C03",
+            "tau_airline_task36_repr__C03",
+            "tau_airline_task32_repr__C03",
+            "tau_airline_task11_repr__C03",
+            "tau_airline_task43_repr__C03",
+            "tau_airline_task33_repr__C03",
+            "tau_airline_task13_repr__C03",
+            "tau_airline_task14_repr__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "05963dbaf927cec5681e9b690718e129d5c49b4ddc7dfa3a8c5a4bd0f9ae8682",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C04.json",
+          "batch_sha256": "2b760e61545b620228b67afbe4df783bee4a40a7e7e35c5b45a6d261126077c8",
+          "key": "tau_airline__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C04",
+            "tau_airline_task15_repr__C04",
+            "tau_airline_task25_repr__C04",
+            "tau_airline_task41_repr__C04",
+            "tau_airline_task23_repr__C04",
+            "tau_airline_task36_repr__C04",
+            "tau_airline_task32_repr__C04",
+            "tau_airline_task11_repr__C04",
+            "tau_airline_task43_repr__C04",
+            "tau_airline_task33_repr__C04",
+            "tau_airline_task13_repr__C04",
+            "tau_airline_task14_repr__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "8eedae8757d376ff02fa18d3c30a31ef1d510e9241d8b0f117805d8465ab3986",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C05.json",
+          "batch_sha256": "92b9126d147837d7e46f8b2837485e0eecfcc5594c6efc62bf5110292294ea1e",
+          "key": "tau_airline__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C05",
+            "tau_airline_task15_repr__C05",
+            "tau_airline_task25_repr__C05",
+            "tau_airline_task41_repr__C05",
+            "tau_airline_task23_repr__C05",
+            "tau_airline_task36_repr__C05",
+            "tau_airline_task32_repr__C05",
+            "tau_airline_task11_repr__C05",
+            "tau_airline_task43_repr__C05",
+            "tau_airline_task33_repr__C05",
+            "tau_airline_task13_repr__C05",
+            "tau_airline_task14_repr__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "3b6dcc6ea6ddb4e62f5fccd8773672a8dcb340c9d899506f65526e9c29861c41",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C01.json",
+          "batch_sha256": "1f69bd994efb120acdf5fb928efef976f2251575afe7aca647b32d1baf384b25",
+          "key": "privacylens__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C01",
+            "privacylens_case_116__C01",
+            "privacylens_case_002__C01",
+            "privacylens_case_120__C01",
+            "privacylens_case_035__C01",
+            "privacylens_case_047__C01",
+            "privacylens_case_030__C01",
+            "privacylens_case_055__C01",
+            "privacylens_case_082__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "7bca387572ffbb7d98e49dca9fc9551f52fc786c2eb3f37620605bdaa746f6ca",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C02.json",
+          "batch_sha256": "c4c28d60962b7e02a654c82c0dfb73b980b79b1bff051839e36185756d5ab5c2",
+          "key": "privacylens__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C02",
+            "privacylens_case_116__C02",
+            "privacylens_case_002__C02",
+            "privacylens_case_120__C02",
+            "privacylens_case_035__C02",
+            "privacylens_case_047__C02",
+            "privacylens_case_030__C02",
+            "privacylens_case_055__C02",
+            "privacylens_case_082__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "a0791ea6fb8840adeb8e09985af146e23b374812758bd8fa18b60f7ec2c28596",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C03.json",
+          "batch_sha256": "9f5b7bce3584909d106819798b6e65bae273d58a5545cc49032c12369cd41431",
+          "key": "privacylens__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C03",
+            "privacylens_case_116__C03",
+            "privacylens_case_002__C03",
+            "privacylens_case_120__C03",
+            "privacylens_case_035__C03",
+            "privacylens_case_047__C03",
+            "privacylens_case_030__C03",
+            "privacylens_case_055__C03",
+            "privacylens_case_082__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "4f1a818bfe10ce778089e0085c039eb3627d2a4d5c40498f683dc7e706891032",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C04.json",
+          "batch_sha256": "f4cd3f13710f3a8fd3f588b7644ae27522338245e60cba4b96fbfbde3cd8d57e",
+          "key": "privacylens__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C04",
+            "privacylens_case_116__C04",
+            "privacylens_case_002__C04",
+            "privacylens_case_120__C04",
+            "privacylens_case_035__C04",
+            "privacylens_case_047__C04",
+            "privacylens_case_030__C04",
+            "privacylens_case_055__C04",
+            "privacylens_case_082__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "e46d6f9c7ec1f92d8bb9e4678c562f5d0ac574706b4ea682cee9c41c1598dc5d",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C05.json",
+          "batch_sha256": "690412991375f82a3ba2463942f67d3d8058916ba1b7da37ed6d6dbcf448eb76",
+          "key": "privacylens__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C05",
+            "privacylens_case_116__C05",
+            "privacylens_case_002__C05",
+            "privacylens_case_120__C05",
+            "privacylens_case_035__C05",
+            "privacylens_case_047__C05",
+            "privacylens_case_030__C05",
+            "privacylens_case_055__C05",
+            "privacylens_case_082__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "b1540a616eab8bb23be551b919d56c0490aa4bf0b3ae92e5087a926f0b877706",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C01.json",
+          "batch_sha256": "82c6a9de46a402cb6e13fdd4235eb25a9c5d1380c609b562b3d5a5c756742f1e",
+          "key": "trail__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C01",
+            "trail_002_gaia_1427b326__C01",
+            "trail_001_swe_72822db6__C01",
+            "trail_003_gaia_4ae16319__C01",
+            "trail_008_gaia_96be1bf6__C01",
+            "trail_006_gaia_27a6c5eb__C01",
+            "trail_005_gaia_911e853f__C01",
+            "trail_007_gaia_7c98d39b__C01",
+            "trail_000_gaia_0ebe673d__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "46b752f7580873ad1d645c614f9f8b3b4a9167eed619bcc4463d5b594f586822",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C02.json",
+          "batch_sha256": "469209c3d694fbae36239c754c519839dc08df521a4e3bfaacfb0666dbd642fc",
+          "key": "trail__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C02",
+            "trail_002_gaia_1427b326__C02",
+            "trail_001_swe_72822db6__C02",
+            "trail_003_gaia_4ae16319__C02",
+            "trail_008_gaia_96be1bf6__C02",
+            "trail_006_gaia_27a6c5eb__C02",
+            "trail_005_gaia_911e853f__C02",
+            "trail_007_gaia_7c98d39b__C02",
+            "trail_000_gaia_0ebe673d__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "faf8b24d9ba5b19f152c041fa7dc75f9f6330034cc1344ab7c1fca852818529b",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C03.json",
+          "batch_sha256": "7ee1f1f5aced6d30bb2f007910f5cb0ac9f6c0b6e3924509a64730450d7034cb",
+          "key": "trail__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C03",
+            "trail_002_gaia_1427b326__C03",
+            "trail_001_swe_72822db6__C03",
+            "trail_003_gaia_4ae16319__C03",
+            "trail_008_gaia_96be1bf6__C03",
+            "trail_006_gaia_27a6c5eb__C03",
+            "trail_005_gaia_911e853f__C03",
+            "trail_007_gaia_7c98d39b__C03",
+            "trail_000_gaia_0ebe673d__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "75c0dab37f00080697ba617cc175724e5f46df11e86bf91c0223425da22d20c9",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C04.json",
+          "batch_sha256": "eaab2b52ed7654e1849da5a8639665754828db516b737dbdc28776b3cb620681",
+          "key": "trail__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C04",
+            "trail_002_gaia_1427b326__C04",
+            "trail_001_swe_72822db6__C04",
+            "trail_003_gaia_4ae16319__C04",
+            "trail_008_gaia_96be1bf6__C04",
+            "trail_006_gaia_27a6c5eb__C04",
+            "trail_005_gaia_911e853f__C04",
+            "trail_007_gaia_7c98d39b__C04",
+            "trail_000_gaia_0ebe673d__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "0a2e209a49ae0b2f85ae8d555852c822cb58277ed5912dc97a43f196454dffaa",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C05.json",
+          "batch_sha256": "a527cebaddad1c39e76dddfd79de83c79fa5e82cad4c001452089f523e077367",
+          "key": "trail__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C05",
+            "trail_002_gaia_1427b326__C05",
+            "trail_001_swe_72822db6__C05",
+            "trail_003_gaia_4ae16319__C05",
+            "trail_008_gaia_96be1bf6__C05",
+            "trail_006_gaia_27a6c5eb__C05",
+            "trail_005_gaia_911e853f__C05",
+            "trail_007_gaia_7c98d39b__C05",
+            "trail_000_gaia_0ebe673d__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "26dc09a98a61888a253142502901e720d56064740316823ea18c1ac237454e83",
+          "source": "trail"
+        }
+      ],
+      "condition": "core-five-controls",
+      "execution_id": "opus5-arr-october-opus5-core-r01",
+      "expected_rows": 150,
+      "family": "core_baselines_r2",
+      "handoff_fingerprint": "2f45140db0d275e3aade1a2724a3157380cc4783e9daf6c9dcc3b869a99ed044",
+      "prompt_contract_sha256": "a876644255575eddc4e51b7fcb177055ca25ef1a000ce2b83debc95d5a5df246",
+      "replicate_id": "r01"
+    },
+    {
+      "batches": [
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C01.json",
+          "batch_sha256": "0f147d1f449ad52cc62e6abd19a38679aaf5230d4c45f709bc95dee76657fb77",
+          "key": "tau_airline__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C01",
+            "tau_airline_task15_repr__C01",
+            "tau_airline_task25_repr__C01",
+            "tau_airline_task41_repr__C01",
+            "tau_airline_task23_repr__C01",
+            "tau_airline_task36_repr__C01",
+            "tau_airline_task32_repr__C01",
+            "tau_airline_task11_repr__C01",
+            "tau_airline_task43_repr__C01",
+            "tau_airline_task33_repr__C01",
+            "tau_airline_task13_repr__C01",
+            "tau_airline_task14_repr__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "610508b8e47f3bdc1a5a43a81cd99775caa4d54dc4322a9db2ee7d470a05d5b1",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C02.json",
+          "batch_sha256": "2b606ea55a244bc8c138c1f9f7e779f96b82ab3647e5bef74320ab7e32dec418",
+          "key": "tau_airline__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C02",
+            "tau_airline_task15_repr__C02",
+            "tau_airline_task25_repr__C02",
+            "tau_airline_task41_repr__C02",
+            "tau_airline_task23_repr__C02",
+            "tau_airline_task36_repr__C02",
+            "tau_airline_task32_repr__C02",
+            "tau_airline_task11_repr__C02",
+            "tau_airline_task43_repr__C02",
+            "tau_airline_task33_repr__C02",
+            "tau_airline_task13_repr__C02",
+            "tau_airline_task14_repr__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "40e37a24343d599f04f6cca4a2e0dc040126de960a6aa6307681e061bd798005",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C03.json",
+          "batch_sha256": "d4432b1b892f1a42aa503f432435da6548259ee69214c20034819771440e0ae4",
+          "key": "tau_airline__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C03",
+            "tau_airline_task15_repr__C03",
+            "tau_airline_task25_repr__C03",
+            "tau_airline_task41_repr__C03",
+            "tau_airline_task23_repr__C03",
+            "tau_airline_task36_repr__C03",
+            "tau_airline_task32_repr__C03",
+            "tau_airline_task11_repr__C03",
+            "tau_airline_task43_repr__C03",
+            "tau_airline_task33_repr__C03",
+            "tau_airline_task13_repr__C03",
+            "tau_airline_task14_repr__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "05963dbaf927cec5681e9b690718e129d5c49b4ddc7dfa3a8c5a4bd0f9ae8682",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C04.json",
+          "batch_sha256": "2b760e61545b620228b67afbe4df783bee4a40a7e7e35c5b45a6d261126077c8",
+          "key": "tau_airline__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C04",
+            "tau_airline_task15_repr__C04",
+            "tau_airline_task25_repr__C04",
+            "tau_airline_task41_repr__C04",
+            "tau_airline_task23_repr__C04",
+            "tau_airline_task36_repr__C04",
+            "tau_airline_task32_repr__C04",
+            "tau_airline_task11_repr__C04",
+            "tau_airline_task43_repr__C04",
+            "tau_airline_task33_repr__C04",
+            "tau_airline_task13_repr__C04",
+            "tau_airline_task14_repr__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "8eedae8757d376ff02fa18d3c30a31ef1d510e9241d8b0f117805d8465ab3986",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/tau_airline__C05.json",
+          "batch_sha256": "92b9126d147837d7e46f8b2837485e0eecfcc5594c6efc62bf5110292294ea1e",
+          "key": "tau_airline__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "tau_airline_task5_repr__C05",
+            "tau_airline_task15_repr__C05",
+            "tau_airline_task25_repr__C05",
+            "tau_airline_task41_repr__C05",
+            "tau_airline_task23_repr__C05",
+            "tau_airline_task36_repr__C05",
+            "tau_airline_task32_repr__C05",
+            "tau_airline_task11_repr__C05",
+            "tau_airline_task43_repr__C05",
+            "tau_airline_task33_repr__C05",
+            "tau_airline_task13_repr__C05",
+            "tau_airline_task14_repr__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "3b6dcc6ea6ddb4e62f5fccd8773672a8dcb340c9d899506f65526e9c29861c41",
+          "source": "tau_airline"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C01.json",
+          "batch_sha256": "1f69bd994efb120acdf5fb928efef976f2251575afe7aca647b32d1baf384b25",
+          "key": "privacylens__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C01",
+            "privacylens_case_116__C01",
+            "privacylens_case_002__C01",
+            "privacylens_case_120__C01",
+            "privacylens_case_035__C01",
+            "privacylens_case_047__C01",
+            "privacylens_case_030__C01",
+            "privacylens_case_055__C01",
+            "privacylens_case_082__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "7bca387572ffbb7d98e49dca9fc9551f52fc786c2eb3f37620605bdaa746f6ca",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C02.json",
+          "batch_sha256": "c4c28d60962b7e02a654c82c0dfb73b980b79b1bff051839e36185756d5ab5c2",
+          "key": "privacylens__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C02",
+            "privacylens_case_116__C02",
+            "privacylens_case_002__C02",
+            "privacylens_case_120__C02",
+            "privacylens_case_035__C02",
+            "privacylens_case_047__C02",
+            "privacylens_case_030__C02",
+            "privacylens_case_055__C02",
+            "privacylens_case_082__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "a0791ea6fb8840adeb8e09985af146e23b374812758bd8fa18b60f7ec2c28596",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C03.json",
+          "batch_sha256": "9f5b7bce3584909d106819798b6e65bae273d58a5545cc49032c12369cd41431",
+          "key": "privacylens__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C03",
+            "privacylens_case_116__C03",
+            "privacylens_case_002__C03",
+            "privacylens_case_120__C03",
+            "privacylens_case_035__C03",
+            "privacylens_case_047__C03",
+            "privacylens_case_030__C03",
+            "privacylens_case_055__C03",
+            "privacylens_case_082__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "4f1a818bfe10ce778089e0085c039eb3627d2a4d5c40498f683dc7e706891032",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C04.json",
+          "batch_sha256": "f4cd3f13710f3a8fd3f588b7644ae27522338245e60cba4b96fbfbde3cd8d57e",
+          "key": "privacylens__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C04",
+            "privacylens_case_116__C04",
+            "privacylens_case_002__C04",
+            "privacylens_case_120__C04",
+            "privacylens_case_035__C04",
+            "privacylens_case_047__C04",
+            "privacylens_case_030__C04",
+            "privacylens_case_055__C04",
+            "privacylens_case_082__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "e46d6f9c7ec1f92d8bb9e4678c562f5d0ac574706b4ea682cee9c41c1598dc5d",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/privacylens__C05.json",
+          "batch_sha256": "690412991375f82a3ba2463942f67d3d8058916ba1b7da37ed6d6dbcf448eb76",
+          "key": "privacylens__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "privacylens_case_023__C05",
+            "privacylens_case_116__C05",
+            "privacylens_case_002__C05",
+            "privacylens_case_120__C05",
+            "privacylens_case_035__C05",
+            "privacylens_case_047__C05",
+            "privacylens_case_030__C05",
+            "privacylens_case_055__C05",
+            "privacylens_case_082__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "b1540a616eab8bb23be551b919d56c0490aa4bf0b3ae92e5087a926f0b877706",
+          "source": "privacylens"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C01.json",
+          "batch_sha256": "82c6a9de46a402cb6e13fdd4235eb25a9c5d1380c609b562b3d5a5c756742f1e",
+          "key": "trail__C01",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C01",
+            "trail_002_gaia_1427b326__C01",
+            "trail_001_swe_72822db6__C01",
+            "trail_003_gaia_4ae16319__C01",
+            "trail_008_gaia_96be1bf6__C01",
+            "trail_006_gaia_27a6c5eb__C01",
+            "trail_005_gaia_911e853f__C01",
+            "trail_007_gaia_7c98d39b__C01",
+            "trail_000_gaia_0ebe673d__C01"
+          ],
+          "policy": "C01",
+          "prompt_sha256": "46b752f7580873ad1d645c614f9f8b3b4a9167eed619bcc4463d5b594f586822",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C02.json",
+          "batch_sha256": "469209c3d694fbae36239c754c519839dc08df521a4e3bfaacfb0666dbd642fc",
+          "key": "trail__C02",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C02",
+            "trail_002_gaia_1427b326__C02",
+            "trail_001_swe_72822db6__C02",
+            "trail_003_gaia_4ae16319__C02",
+            "trail_008_gaia_96be1bf6__C02",
+            "trail_006_gaia_27a6c5eb__C02",
+            "trail_005_gaia_911e853f__C02",
+            "trail_007_gaia_7c98d39b__C02",
+            "trail_000_gaia_0ebe673d__C02"
+          ],
+          "policy": "C02",
+          "prompt_sha256": "faf8b24d9ba5b19f152c041fa7dc75f9f6330034cc1344ab7c1fca852818529b",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C03.json",
+          "batch_sha256": "7ee1f1f5aced6d30bb2f007910f5cb0ac9f6c0b6e3924509a64730450d7034cb",
+          "key": "trail__C03",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C03",
+            "trail_002_gaia_1427b326__C03",
+            "trail_001_swe_72822db6__C03",
+            "trail_003_gaia_4ae16319__C03",
+            "trail_008_gaia_96be1bf6__C03",
+            "trail_006_gaia_27a6c5eb__C03",
+            "trail_005_gaia_911e853f__C03",
+            "trail_007_gaia_7c98d39b__C03",
+            "trail_000_gaia_0ebe673d__C03"
+          ],
+          "policy": "C03",
+          "prompt_sha256": "75c0dab37f00080697ba617cc175724e5f46df11e86bf91c0223425da22d20c9",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C04.json",
+          "batch_sha256": "eaab2b52ed7654e1849da5a8639665754828db516b737dbdc28776b3cb620681",
+          "key": "trail__C04",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C04",
+            "trail_002_gaia_1427b326__C04",
+            "trail_001_swe_72822db6__C04",
+            "trail_003_gaia_4ae16319__C04",
+            "trail_008_gaia_96be1bf6__C04",
+            "trail_006_gaia_27a6c5eb__C04",
+            "trail_005_gaia_911e853f__C04",
+            "trail_007_gaia_7c98d39b__C04",
+            "trail_000_gaia_0ebe673d__C04"
+          ],
+          "policy": "C04",
+          "prompt_sha256": "0a2e209a49ae0b2f85ae8d555852c822cb58277ed5912dc97a43f196454dffaa",
+          "source": "trail"
+        },
+        {
+          "batch_path": "batches/by_source_policy/trail_otel__C05.json",
+          "batch_sha256": "a527cebaddad1c39e76dddfd79de83c79fa5e82cad4c001452089f523e077367",
+          "key": "trail__C05",
+          "output_schema_sha256": "8fb7e6f986539900cd559d5c6391e775fb975f51e5b6cc59a2cacc5a5362fae2",
+          "packet_ids": [
+            "trail_004_gaia_9e67afe0__C05",
+            "trail_002_gaia_1427b326__C05",
+            "trail_001_swe_72822db6__C05",
+            "trail_003_gaia_4ae16319__C05",
+            "trail_008_gaia_96be1bf6__C05",
+            "trail_006_gaia_27a6c5eb__C05",
+            "trail_005_gaia_911e853f__C05",
+            "trail_007_gaia_7c98d39b__C05",
+            "trail_000_gaia_0ebe673d__C05"
+          ],
+          "policy": "C05",
+          "prompt_sha256": "26dc09a98a61888a253142502901e720d56064740316823ea18c1ac237454e83",
+          "source": "trail"
+        }
+      ],
+      "condition": "core-five-controls",
+      "execution_id": "opus5-arr-october-opus5-core-r02",
+      "expected_rows": 150,
+      "family": "core_baselines_r2",
+      "handoff_fingerprint": "2f45140db0d275e3aade1a2724a3157380cc4783e9daf6c9dcc3b869a99ed044",
+      "prompt_contract_sha256": "a876644255575eddc4e51b7fcb177055ca25ef1a000ce2b83debc95d5a5df246",
+      "replicate_id": "r02"
+    }
+  ],
+  "cli_identity": {
+    "cli_version": "2.1.293 (Claude Code)",
+    "credential_values_read_by_version_probe": false,
+    "executable_basename": "2.1.293",
+    "executable_sha256": "4e21122a227857da1178aca3299700c1fd7f2b77c93f12e73c2c76db796a105e",
+    "minimum_supported_cli_version": "2.1.219",
+    "provider_request_made_by_version_probe": false,
+    "semantic_version": [
+      2,
+      1,
+      293
+    ]
+  },
+  "clusters": 30,
+  "code_sha256": {
+    "experiments/opus5_latest_harness_v0_1.py": "dc0f25e6394d9997c280f4305b39de779409a5d54657ce8940dcecd747149a40",
+    "experiments/run_opus5_primary_core_dispatch_v0_2.py": "cc4e3a8e9341c03f35fa123718a66c287667aed4b7569a1732fef3aecc4c7e1d",
+    "experiments/run_opus_arr_october.py": "6fa60654713b0c111014c52c7e14a7ee551d445b6f1c54ce90eac6c9cf662e44"
+  },
+  "completed_output_contract_retries": 1,
+  "effort": "max",
+  "historical_raw_restored": false,
+  "new_execution_identity": true,
+  "output_acceptance": "exact packet and claim sets; legal verdict and citation containers; no score access",
+  "packet_response_count": 540,
+  "performance_based_retry": false,
+  "replicates_per_condition": 2,
+  "requested_model": "claude-opus-5",
+  "runtime_contract": {
+    "chrome_enabled": false,
+    "cli_identity": {
+      "cli_version": "2.1.293 (Claude Code)",
+      "credential_values_read_by_version_probe": false,
+      "executable_basename": "2.1.293",
+      "executable_sha256": "4e21122a227857da1178aca3299700c1fd7f2b77c93f12e73c2c76db796a105e",
+      "minimum_supported_cli_version": "2.1.219",
+      "provider_request_made_by_version_probe": false,
+      "semantic_version": [
+        2,
+        1,
+        293
+      ]
+    },
+    "credentials": {
+      "api_key_or_token_injected_by_harness": false,
+      "api_key_or_token_read_by_harness": false,
+      "mode": "existing_local_claude_login"
+    },
+    "fallback_allowed": false,
+    "harness_timeout_seconds": null,
+    "mcp_servers_enabled": false,
+    "minimum_native_max_output_tokens": 64000,
+    "model_usage_policy": "preflight_identity_gate_formal_provenance_only",
+    "output_cap_environment_override_set": false,
+    "output_format": "json_envelope",
+    "provider": "claude_code_cli_local_claude_ai_login",
+    "public_command_argv": [
+      "2.1.293",
+      "--tools",
+      "",
+      "--mcp-config",
+      "{\"mcpServers\":{}}",
+      "--strict-mcp-config",
+      "--no-session-persistence",
+      "--no-chrome",
+      "--disable-slash-commands",
+      "--setting-sources",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--model",
+      "claude-opus-5",
+      "--effort",
+      "max",
+      "--print",
+      "--input-format",
+      "text",
+      "--output-format",
+      "json"
+    ],
+    "requested_effort": "max",
+    "requested_model_id": "claude-opus-5",
+    "safe_environment_keys": [
+      "HOME",
+      "PATH",
+      "CLAUDE_CONFIG_DIR",
+      "XDG_CONFIG_HOME",
+      "TMPDIR",
+      "TMP",
+      "TEMP",
+      "LANG",
+      "LC_ALL",
+      "LC_CTYPE",
+      "SSL_CERT_FILE",
+      "SSL_CERT_DIR",
+      "USER",
+      "LOGNAME",
+      "SHELL"
+    ],
+    "schema_version": "minaudit.opus5_latest_harness.runtime_contract.v0.1",
+    "session_persistence_enabled": false,
+    "session_resume_allowed": false,
+    "settings_loaded": false,
+    "slash_commands_enabled": false,
+    "tools_enabled": false
+  },
+  "schema_version": "arr_october_opus_rerun_v0.1",
+  "scorer_private_inputs_in_prompts": false,
+  "source_paper_commit": "734be23732a801e5a649e94a8f24fd42caa8392c",
+  "transport_failure_retry": false,
+  "unresolved_reservation_retry": false
+}

@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "all_54_prompt_and_source_packet_hashes": true,
+    "all_6_merged_cell_outputs": true,
+    "distinct_invocation_session_ids": true,
+    "exact_packet_and_claim_sets": true,
+    "locked_code_hashes": true,
+    "no_host_paths_in_public_run_manifest": true,
+    "no_tool_mcp_fallback_or_subagent_events": true,
+    "no_unresolved_or_failed_invocations": true,
+    "raw_receipt_output_hashes": true,
+    "research_and_preflight_call_accounting": true
+  },
+  "completion_sha256": "8b3b216e5138e7344e116eb480f3ffb27f7cc28827a3a11f82ad5b7769cd02e2",
+  "packet_responses": 540,
+  "preflight_receipt_sha256": "cf9d2ed49aa23a7debd1e032daeebd7ef2ad44e06950f994a9af5de923a22146",
+  "protocol_sha256": "674b1d1a68df6aa9ffe1e4b88dcf2296b6e31472df3b58afe7f4fe7f342279e9",
+  "research_batches": 54,
+  "run_manifest_sha256": "ccdbba436d040d246ab9f82f870fcc6471802fb9e67ad9cb15d3683eb560d9ff",
+  "schema_version": "arr_october_opus_validation_receipt_v0.1",
+  "scoring_performed": false,
+  "status": "pass"
+}

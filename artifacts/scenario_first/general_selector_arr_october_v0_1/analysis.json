@@ -1,0 +1,1925 @@
+{
+  "cells": [
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "mean_leaves": 60.43333333333333,
+      "mean_view_bytes": 3480.5333333333333,
+      "method": "GeneralPublicLLM",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0584045584045584,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.1388888888888889
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8518518518518517,
+          "lower": 0.8333333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8888888888888888
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8675213675213675,
+          "lower": 0.7870370370370371,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9294871794871794
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7934472934472935,
+          "lower": 0.7129629629629629,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8675213675213675
+        }
+      }
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "mean_leaves": 47.233333333333334,
+      "mean_view_bytes": 3396.9,
+      "method": "LexicalNgram",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.06550692106247662,
+          "lower": 0.0058361391694725035,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.14719416386083053
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.44212279490057266,
+          "lower": 0.3414094650205761,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5504220445192667
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6555544763878097,
+          "lower": 0.5937818624276958,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.7188411357161357
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.3766158738380961,
+          "lower": 0.29176604002992895,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.4744553800109356
+        }
+      }
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "mean_leaves": 62.333333333333336,
+      "mean_view_bytes": 3108.866666666667,
+      "method": "RosterFirst",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.4166666666666667,
+          "lower": 0.3333333333333333,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6805555555555555,
+          "lower": 0.6111111111111112,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.75
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.4166666666666667,
+          "lower": 0.3333333333333333,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5
+        }
+      }
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "mean_leaves": 103.63333333333334,
+      "mean_view_bytes": 5894.033333333334,
+      "method": "GeneralPublicLLM",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9259259259259259,
+          "lower": 0.8703703703703703,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9814814814814815
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9629629629629629,
+          "lower": 0.9351851851851851,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9907407407407408
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9259259259259259,
+          "lower": 0.8703703703703703,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9814814814814815
+        }
+      }
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "mean_leaves": 85.33333333333333,
+      "mean_view_bytes": 5816.4,
+      "method": "LexicalNgram",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.1681652709430487,
+          "lower": 0.08940129572074018,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.25739945753834637
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6018518518518519,
+          "lower": 0.49074074074074076,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.7222222222222222
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6327606549828771,
+          "lower": 0.5654285375118708,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.6994355592966703
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.43368658090880313,
+          "lower": 0.34654666321332983,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5295671458171459
+        }
+      }
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "mean_leaves": 130.4,
+      "mean_view_bytes": 5787.033333333334,
+      "method": "RosterFirst",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7924746035857146,
+          "lower": 0.7794555238999683,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8037557915335692
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8962373017928574,
+          "lower": 0.8897277619499842,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9018778957667847
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7924746035857146,
+          "lower": 0.7794555238999683,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8037557915335692
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "mean_leaves": 60.43333333333333,
+      "mean_view_bytes": 3480.5333333333333,
+      "method": "GeneralPublicLLM",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.029059829059829064,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.07236467236467237
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.849002849002849,
+          "lower": 0.8276353276353277,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8888888888888888
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8954415954415954,
+          "lower": 0.8509971509971509,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9351851851851851
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.81994301994302,
+          "lower": 0.7686609686609686,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8717948717948718
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "mean_leaves": 47.233333333333334,
+      "mean_view_bytes": 3396.9,
+      "method": "LexicalNgram",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.10537857204523872,
+          "lower": 0.0858499525166192,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.12230035396702064
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.4321714293936516,
+          "lower": 0.33299091340758014,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5385338966588967
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6107071426515871,
+          "lower": 0.5625740758726869,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.6625666386083052
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.3267928573484129,
+          "lower": 0.23052922386255725,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.4306684185156407
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "mean_leaves": 26.2,
+      "mean_view_bytes": 2397.5,
+      "method": "NativeQueryAware",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8333333333333334,
+          "lower": 0.8333333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8333333333333334
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9166666666666666,
+          "lower": 0.9166666666666666,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9166666666666666
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8333333333333334,
+          "lower": 0.8333333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8333333333333334
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "mean_leaves": 62.333333333333336,
+      "mean_view_bytes": 3108.866666666667,
+      "method": "RosterFirst",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.47222222222222215,
+          "lower": 0.4166666666666667,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7361111111111112,
+          "lower": 0.7083333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.75
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.47222222222222215,
+          "lower": 0.4166666666666667,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "mean_leaves": 52.46666666666667,
+      "mean_view_bytes": 3548.7444444444445,
+      "method": "SeededRandom",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.020760309649198536,
+          "lower": 0.009686609686609686,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.03164407608852054
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.09811937034159257,
+          "lower": 0.0662551440329218,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.13153943278943278
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.5282993755215978,
+          "lower": 0.5128277072721518,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.5461842427120206
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.07735906069239402,
+          "lower": 0.04808325419436532,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.11055051943940832
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "mean_leaves": 103.63333333333334,
+      "mean_view_bytes": 5894.033333333334,
+      "method": "GeneralPublicLLM",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9259259259259259,
+          "lower": 0.8703703703703703,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9814814814814815
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9629629629629629,
+          "lower": 0.9351851851851851,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9907407407407408
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9259259259259259,
+          "lower": 0.8703703703703703,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9814814814814815
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "mean_leaves": 85.33333333333333,
+      "mean_view_bytes": 5816.4,
+      "method": "LexicalNgram",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.10537857204523872,
+          "lower": 0.0858499525166192,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.12230035396702064
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.4892421364643587,
+          "lower": 0.38445912112578784,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.6029180695847363
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.6392424961869406,
+          "lower": 0.5866595351664796,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.6954694649486316
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.38386356441912,
+          "lower": 0.28151141040029926,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.4945568397651731
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "mean_leaves": 26.533333333333335,
+      "mean_view_bytes": 2420.366666666667,
+      "method": "NativeQueryAware",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8518518518518517,
+          "lower": 0.8333333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8888888888888888
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.9259259259259259,
+          "lower": 0.9166666666666666,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9444444444444445
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8518518518518517,
+          "lower": 0.8333333333333334,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8888888888888888
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "mean_leaves": 130.4,
+      "mean_view_bytes": 5787.033333333334,
+      "method": "RosterFirst",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.0,
+          "lower": 0.0,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.0
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7924746035857146,
+          "lower": 0.7794555238999683,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8037557915335692
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.8962373017928574,
+          "lower": 0.8897277619499842,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.9018778957667847
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.7924746035857146,
+          "lower": 0.7794555238999683,
+          "n_resamples": 10000,
+          "n_rows": 30,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.8037557915335692
+        }
+      }
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "mean_leaves": 96.62222222222222,
+      "mean_view_bytes": 5946.7555555555555,
+      "method": "SeededRandom",
+      "metrics": {
+        "overclaim_rate_all": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.02869147313591758,
+          "lower": 0.014889637111859333,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.045267489711934165
+        },
+        "response_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.22875958061143245,
+          "lower": 0.17284200024940766,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.28448675981083393
+        },
+        "selective_utility": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.5856883171697986,
+          "lower": 0.5578599564016231,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.61309670781893
+        },
+        "supported_answer_rate": {
+          "clusters_by_source": {
+            "privacylens": 9,
+            "tau_airline": 12,
+            "trail": 9
+          },
+          "confidence": 0.95,
+          "estimand": "equal_source_cluster_macro",
+          "estimate": 0.20006810747551487,
+          "lower": 0.14653820973265416,
+          "n_resamples": 10000,
+          "n_rows": 90,
+          "n_sources": 3,
+          "seed": 20261008,
+          "upper": 0.2527944569148272
+        }
+      }
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4097290569512792,
+        "lower": 0.30193064908342687,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.506614758698092
+      },
+      "metric": "response_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4168314196091974,
+        "lower": 0.3097326541770986,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.5118131816742928
+      },
+      "metric": "supported_answer_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": -0.007102362657918214,
+        "lower": -0.019079685746352413,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.005180005180005181
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.2119668911335578,
+        "lower": 0.1582189955106622,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.25976430976430975
+      },
+      "metric": "selective_utility",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4351851851851852,
+        "lower": 0.3611111111111111,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.5277777777777778
+      },
+      "metric": "response_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.3767806267806268,
+        "lower": 0.32763532763532766,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.44800569800569806
+      },
+      "metric": "supported_answer_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.0584045584045584,
+        "lower": 0.0,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.1388888888888889
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.18696581196581197,
+        "lower": 0.160968660968661,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.2222222222222222
+      },
+      "metric": "selective_utility",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.3240740740740741,
+        "lower": 0.20370370370370372,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.4351851851851852
+      },
+      "metric": "response_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4922393450171228,
+        "lower": 0.3964564627759073,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.5805471920055254
+      },
+      "metric": "supported_answer_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": -0.1681652709430487,
+        "lower": -0.25739945753834637,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": -0.0894012957207402
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.33020230798008576,
+        "lower": 0.264283810325477,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.39765484258539807
+      },
+      "metric": "selective_utility",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.13345132234021123,
+        "lower": 0.07789576678465567,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.18844678983567872
+      },
+      "metric": "response_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.13345132234021123,
+        "lower": 0.07789576678465567,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.18844678983567872
+      },
+      "metric": "supported_answer_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.0,
+        "lower": 0.0,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.0
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "gpt-6-astra/ultra",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.0667256611701056,
+        "lower": 0.03894788339232783,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.09422339491783936
+      },
+      "metric": "selective_utility",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4168314196091974,
+        "lower": 0.3097326541770986,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.5118131816742928
+      },
+      "metric": "response_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.49315016259460703,
+        "lower": 0.38118902702236035,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.591682098765432
+      },
+      "metric": "supported_answer_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": -0.07631874298540965,
+        "lower": -0.10572390572390572,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": -0.0430976430976431
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.28473445279000836,
+        "lower": 0.22153615032087254,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.34047243265993266
+      },
+      "metric": "selective_utility",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.3767806267806268,
+        "lower": 0.32763532763532766,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.44800569800569806
+      },
+      "metric": "response_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.34772079772079767,
+        "lower": 0.28205128205128205,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.4259259259259259
+      },
+      "metric": "supported_answer_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.029059829059829064,
+        "lower": 0.0,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.07236467236467237
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 0.5,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.15933048433048433,
+        "lower": 0.1074074074074074,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.20655270655270652
+      },
+      "metric": "selective_utility",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.4366837894615672,
+        "lower": 0.32508394126449686,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.5421034957840513
+      },
+      "metric": "response_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.542062361506806,
+        "lower": 0.4313618377507266,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.6460765777432443
+      },
+      "metric": "supported_answer_rate",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": -0.10537857204523872,
+        "lower": -0.12230035396702064,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": -0.0858499525166192
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.32372046677602234,
+        "lower": 0.26794084002417334,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.37758164803303695
+      },
+      "metric": "selective_utility",
+      "reference": "LexicalNgram",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.13345132234021123,
+        "lower": 0.07789576678465567,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.18844678983567872
+      },
+      "metric": "response_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.13345132234021123,
+        "lower": 0.07789576678465567,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.18844678983567872
+      },
+      "metric": "supported_answer_rate",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.0,
+        "lower": 0.0,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.0
+      },
+      "metric": "overclaim_rate_all",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    },
+    {
+      "auditor": "rule",
+      "budget_fraction": 1.0,
+      "interval": {
+        "clusters_by_source": {
+          "privacylens": 9,
+          "tau_airline": 12,
+          "trail": 9
+        },
+        "confidence": 0.95,
+        "estimand": "equal_source_cluster_macro",
+        "estimate": 0.0667256611701056,
+        "lower": 0.03894788339232783,
+        "n_resamples": 10000,
+        "n_rows": 60,
+        "n_sources": 3,
+        "seed": 20261008,
+        "upper": 0.09422339491783936
+      },
+      "metric": "selective_utility",
+      "reference": "RosterFirst",
+      "target": "GeneralPublicLLM"
+    }
+  ],
+  "receipt": {
+    "model_claim_responses": 750,
+    "model_outputs": 180,
+    "protocol_sha256": "3d67b9d46ecd4471dc366f1c1f36de88fbeae28509fb1e4816bffed349e42b00",
+    "runner_sha256": "ebcd582892222a3dbc0194b8057eb942d7674127ee3e5ee5e94ebf4c0c33d422",
+    "scored_claim_rows": 2500,
+    "scored_packet_rows": 600,
+    "scorer_files": {
+      "audittracebench.scenario_first.privacylens": "6633bf1a229c3e7016e20a7eb740618ff29c4b2aba45c1787a1fc1ef61644469",
+      "audittracebench.scenario_first.tau_airline": "1b77db77f64882c9a92cc3046a5aa4c8459403c959141df560e544dcb83ec826",
+      "audittracebench.scenario_first.trail": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51"
+    },
+    "selector_module_sha256": "0a2e303e067d27e535abb5fae43ecf261869e8353e58814d96739231ad870958",
+    "strict_metric_adapter_sha256": "14896181e9d15232c04b31f7acfb4081bcc4932d4c0c305e473a653092547f7b"
+  }
+}

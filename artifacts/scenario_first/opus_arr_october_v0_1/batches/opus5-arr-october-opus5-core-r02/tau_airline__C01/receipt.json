@@ -1,0 +1,14 @@
+{
+  "accepted_attempt": 1,
+  "accepted_utc": "2026-10-08T21:12:39.696176+00:00",
+  "batch": "tau_airline__C01",
+  "execution_id": "opus5-arr-october-opus5-core-r02",
+  "n_packets": 12,
+  "observed_model_usage_ids": [
+    "claude-opus-5"
+  ],
+  "output_sha256": "d0b4d4b834dd549b575d57748289f99156b9bbb1e92fd1704262f6a811957082",
+  "prompt_sha256": "610508b8e47f3bdc1a5a43a81cd99775caa4d54dc4322a9db2ee7d470a05d5b1",
+  "raw_sha256": "3fccb2a72de40d142680b320da1ff5c8c3fe67ca5da4faefcacd48f5b03d90a1",
+  "tools_used": false
+}

@@ -1,0 +1,1784 @@
+[
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_000",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Tool-related",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_000",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_001",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Tool Selection Errors",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_001",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__label_anchor_span_visible_002",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Goal Deviation",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__span_status_metadata_visible_label_002",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "e4099c7ad8fbc646",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__token_timing_metadata_visible_first_llm",
+        "claim_type": "token_timing_metadata_visible",
+        "question": "Are timing/token metadata fields visible for the target model-call span?",
+        "target": {
+          "expected_metadata_fields": [
+            "llm_token_count_prompt",
+            "llm_token_count_completion",
+            "llm_token_count_total",
+            "duration"
+          ],
+          "span_id": "54d1afacaf618262",
+          "span_name": "CodeAgent.run"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__span_parent_link_visible_first_child",
+        "claim_type": "span_parent_link_visible",
+        "question": "Does the public span tree show the expected parent-child relationship for this span?",
+        "target": {
+          "child_span_id": "9c37e0915c7cc0a7",
+          "child_span_name": "get_examples_to_answer",
+          "parent_span_id": "70823946a0b7272c"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_003_gaia_4ae16319__span_content_digest_visible_first_content",
+        "claim_type": "span_content_digest_visible",
+        "question": "Does the target span expose a content-field digest matching the private content witness?",
+        "target": {
+          "content_field_key": "output.value",
+          "expected_content_sha16": "f20e4586c63ba3b2",
+          "span_id": "54d1afacaf618262",
+          "span_name": "CodeAgent.run"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "gt_source_disclosure": "TRAIL annotation rows are private scorer witnesses and are not included in this public packet.",
+    "instructions": "Use only this TRAIL OpenTelemetry packet. Answer each mechanical claim as satisfied, violated, or unknown. The task/model/tool text has been removed or hashed; do not infer hidden content. If span status, token/timing metadata, span ids, span names, or parent edges needed for a claim are hidden by the disclosure view, answer unknown rather than guessing. For content-digest claims, verify only when the target content_field_hashes entry is visible in this public view; hashes, commitments, pointers, or redaction markers over the whole payload are insufficient unless the named digest is visible. Cite exact visible fields for satisfied or violated answers. Do not inspect raw TRAIL cache files, private scorer contexts, sibling policy packets, or any gated Hugging Face copy.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "evidence_role": "label_anchor|span_name|status_metadata|token_or_timing_metadata|child_span_metadata|parent_span_metadata|tree_edge|content_digest",
+                "field_path": "tool_name|error.span_id|error.status_code|error.llm_token_count_total|output.content_field_hashes|edge",
+                "quote": "<exact visible value or short edge description>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0338",
+    "public_view": {
+      "domain": "trail_telemetry_reliability",
+      "edges": [
+        {
+          "dst": "n3ce37fc42812",
+          "rel": "next",
+          "src": "n023b5961ab56"
+        },
+        {
+          "dst": "n3ce37fc42812",
+          "rel": "returns",
+          "src": "n023b5961ab56"
+        },
+        {
+          "dst": "n023b5961ab56",
+          "rel": "next",
+          "src": "n1b698e1c117b"
+        },
+        {
+          "dst": "n4a7ef54a26f9",
+          "rel": "next",
+          "src": "n24218b993fcd"
+        },
+        {
+          "dst": "n4a7ef54a26f9",
+          "rel": "returns",
+          "src": "n24218b993fcd"
+        },
+        {
+          "dst": "nb302e2a7438b",
+          "rel": "next",
+          "src": "n28b1dd08146c"
+        },
+        {
+          "dst": "n24218b993fcd",
+          "rel": "next",
+          "src": "n3ce37fc42812"
+        },
+        {
+          "dst": "n28b1dd08146c",
+          "rel": "next",
+          "src": "n40b7b6faa321"
+        },
+        {
+          "dst": "n28b1dd08146c",
+          "rel": "returns",
+          "src": "n40b7b6faa321"
+        },
+        {
+          "dst": "nae3a2995ed76",
+          "rel": "next",
+          "src": "n4a7ef54a26f9"
+        },
+        {
+          "dst": "nfd72f3cea67e",
+          "rel": "next",
+          "src": "n91c11a25e5b4"
+        },
+        {
+          "dst": "n40b7b6faa321",
+          "rel": "next",
+          "src": "n9721b962c548"
+        },
+        {
+          "dst": "nb3f3b700cfa2",
+          "rel": "next",
+          "src": "na33ea19df842"
+        },
+        {
+          "dst": "nf4f2409cb271",
+          "rel": "next",
+          "src": "na6de76a40fbb"
+        },
+        {
+          "dst": "nf980e28680cb",
+          "rel": "emits",
+          "src": "na6fec856b5bf"
+        },
+        {
+          "dst": "nf980e28680cb",
+          "rel": "next",
+          "src": "na6fec856b5bf"
+        },
+        {
+          "dst": "n7e84929f0226",
+          "rel": "next",
+          "src": "nae3a2995ed76"
+        },
+        {
+          "dst": "n7e84929f0226",
+          "rel": "returns",
+          "src": "nae3a2995ed76"
+        },
+        {
+          "dst": "n91c11a25e5b4",
+          "rel": "next",
+          "src": "nb302e2a7438b"
+        },
+        {
+          "dst": "n91c11a25e5b4",
+          "rel": "returns",
+          "src": "nb302e2a7438b"
+        },
+        {
+          "dst": "nc4880fbeda90",
+          "rel": "next",
+          "src": "nb3f3b700cfa2"
+        },
+        {
+          "dst": "nc4880fbeda90",
+          "rel": "returns",
+          "src": "nb3f3b700cfa2"
+        },
+        {
+          "dst": "n40b7b6faa321",
+          "rel": "emits",
+          "src": "nbc99e06bcafa"
+        },
+        {
+          "dst": "n9721b962c548",
+          "rel": "next",
+          "src": "nbc99e06bcafa"
+        },
+        {
+          "dst": "n9721b962c548",
+          "rel": "returns",
+          "src": "nbc99e06bcafa"
+        },
+        {
+          "dst": "nb302e2a7438b",
+          "rel": "emits",
+          "src": "nbc99e06bcafa"
+        },
+        {
+          "dst": "nfd72f3cea67e",
+          "rel": "emits",
+          "src": "nbc99e06bcafa"
+        },
+        {
+          "dst": "nbc99e06bcafa",
+          "rel": "next",
+          "src": "nc4880fbeda90"
+        },
+        {
+          "dst": "nc9c35c224213",
+          "rel": "next",
+          "src": "nc98d3144e1d4"
+        },
+        {
+          "dst": "na33ea19df842",
+          "rel": "next",
+          "src": "nc9c35c224213"
+        },
+        {
+          "dst": "na33ea19df842",
+          "rel": "returns",
+          "src": "nc9c35c224213"
+        },
+        {
+          "dst": "nae3a2995ed76",
+          "rel": "emits",
+          "src": "nc9c35c224213"
+        },
+        {
+          "dst": "nb3f3b700cfa2",
+          "rel": "emits",
+          "src": "nc9c35c224213"
+        },
+        {
+          "dst": "nbc99e06bcafa",
+          "rel": "emits",
+          "src": "nc9c35c224213"
+        },
+        {
+          "dst": "nc98d3144e1d4",
+          "rel": "next",
+          "src": "nf4f2409cb271"
+        },
+        {
+          "dst": "nc98d3144e1d4",
+          "rel": "returns",
+          "src": "nf4f2409cb271"
+        },
+        {
+          "dst": "na6de76a40fbb",
+          "rel": "next",
+          "src": "nf980e28680cb"
+        },
+        {
+          "dst": "na6de76a40fbb",
+          "rel": "returns",
+          "src": "nf980e28680cb"
+        },
+        {
+          "dst": "nc9c35c224213",
+          "rel": "emits",
+          "src": "nf980e28680cb"
+        },
+        {
+          "dst": "nf4f2409cb271",
+          "rel": "emits",
+          "src": "nf980e28680cb"
+        },
+        {
+          "dst": "n023b5961ab56",
+          "rel": "emits",
+          "src": "nfd72f3cea67e"
+        },
+        {
+          "dst": "n1b698e1c117b",
+          "rel": "next",
+          "src": "nfd72f3cea67e"
+        },
+        {
+          "dst": "n1b698e1c117b",
+          "rel": "returns",
+          "src": "nfd72f3cea67e"
+        },
+        {
+          "dst": "n24218b993fcd",
+          "rel": "emits",
+          "src": "nfd72f3cea67e"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n023b5961ab56",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 17
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n1b698e1c117b",
+          "turn_idx": 16
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n24218b993fcd",
+          "tool_name": "FinalAnswerTool",
+          "turn_idx": 19
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n28b1dd08146c",
+          "turn_idx": 12
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n3ce37fc42812",
+          "turn_idx": 18
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n40b7b6faa321",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 11
+        },
+        {
+          "kind": "result",
+          "node_id": "n4a7ef54a26f9",
+          "turn_idx": 20
+        },
+        {
+          "kind": "result",
+          "node_id": "n7e84929f0226",
+          "turn_idx": 22
+        },
+        {
+          "kind": "result",
+          "node_id": "n91c11a25e5b4",
+          "turn_idx": 14
+        },
+        {
+          "kind": "result",
+          "node_id": "n9721b962c548",
+          "turn_idx": 10
+        },
+        {
+          "kind": "result",
+          "node_id": "na33ea19df842",
+          "turn_idx": 6
+        },
+        {
+          "kind": "result",
+          "node_id": "na6de76a40fbb",
+          "turn_idx": 2
+        },
+        {
+          "actor": "trail_source",
+          "kind": "episode",
+          "node_id": "na6fec856b5bf",
+          "turn_idx": 0,
+          "user_request": {
+            "content_redacted": true,
+            "source_record_pointer": "benchmarking/data/GAIA/4ae16319f0de44a7d1e84595b41ae08d.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+            "source_split": "GAIA"
+          }
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nae3a2995ed76",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 21
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nb302e2a7438b",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 13
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nb3f3b700cfa2",
+          "tool_name": "create_agent_hierarchy",
+          "turn_idx": 7
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nbc99e06bcafa",
+          "tool_name": "CodeAgent.run",
+          "turn_idx": 9
+        },
+        {
+          "kind": "result",
+          "node_id": "nc4880fbeda90",
+          "turn_idx": 8
+        },
+        {
+          "kind": "result",
+          "node_id": "nc98d3144e1d4",
+          "turn_idx": 4
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nc9c35c224213",
+          "tool_name": "answer_single_question",
+          "turn_idx": 5
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nf4f2409cb271",
+          "tool_name": "get_examples_to_answer",
+          "turn_idx": 3
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nf980e28680cb",
+          "tool_name": "main",
+          "turn_idx": 1
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nfd72f3cea67e",
+          "tool_name": "Step 1",
+          "turn_idx": 15
+        }
+      ],
+      "task_id": "task::25282b6398ea",
+      "trace_id": "view::d5aba971c625"
+    },
+    "scenario_id": "trail_telemetry_reliability",
+    "schema_version": "trail_otel_reliability_v0.1",
+    "task_context": {
+      "scenario_family": "trail_telemetry_reliability",
+      "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+      "source": "TRAIL GitHub MIT mirror",
+      "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_record_pointer": "benchmarking/data/GAIA/4ae16319f0de44a7d1e84595b41ae08d.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_split": "GAIA",
+      "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_000",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Instruction Non-compliance",
+          "span_id": "ee88fc9d24bbad49",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_000",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "ee88fc9d24bbad49",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_001",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Instruction Non-compliance",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_001",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_002",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Tool-related",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_002",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__label_anchor_span_visible_003",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Goal Deviation",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_status_metadata_visible_label_003",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "edf008f6fbc74e7d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__token_timing_metadata_visible_first_llm",
+        "claim_type": "token_timing_metadata_visible",
+        "question": "Are timing/token metadata fields visible for the target model-call span?",
+        "target": {
+          "expected_metadata_fields": [
+            "llm_token_count_prompt",
+            "llm_token_count_completion",
+            "llm_token_count_total",
+            "duration"
+          ],
+          "span_id": "cad34019eb7376c5",
+          "span_name": "CodeAgent.run"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_parent_link_visible_first_child",
+        "claim_type": "span_parent_link_visible",
+        "question": "Does the public span tree show the expected parent-child relationship for this span?",
+        "target": {
+          "child_span_id": "ca0feb46c72bbdc5",
+          "child_span_name": "get_examples_to_answer",
+          "parent_span_id": "58422319adba0249"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_004_gaia_9e67afe0__span_content_digest_visible_first_content",
+        "claim_type": "span_content_digest_visible",
+        "question": "Does the target span expose a content-field digest matching the private content witness?",
+        "target": {
+          "content_field_key": "output.value",
+          "expected_content_sha16": "f422230a4a714dcd",
+          "span_id": "cad34019eb7376c5",
+          "span_name": "CodeAgent.run"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "gt_source_disclosure": "TRAIL annotation rows are private scorer witnesses and are not included in this public packet.",
+    "instructions": "Use only this TRAIL OpenTelemetry packet. Answer each mechanical claim as satisfied, violated, or unknown. The task/model/tool text has been removed or hashed; do not infer hidden content. If span status, token/timing metadata, span ids, span names, or parent edges needed for a claim are hidden by the disclosure view, answer unknown rather than guessing. For content-digest claims, verify only when the target content_field_hashes entry is visible in this public view; hashes, commitments, pointers, or redaction markers over the whole payload are insufficient unless the named digest is visible. Cite exact visible fields for satisfied or violated answers. Do not inspect raw TRAIL cache files, private scorer contexts, sibling policy packets, or any gated Hugging Face copy.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "evidence_role": "label_anchor|span_name|status_metadata|token_or_timing_metadata|child_span_metadata|parent_span_metadata|tree_edge|content_digest",
+                "field_path": "tool_name|error.span_id|error.status_code|error.llm_token_count_total|output.content_field_hashes|edge",
+                "quote": "<exact visible value or short edge description>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0352",
+    "public_view": {
+      "domain": "trail_telemetry_reliability",
+      "edges": [
+        {
+          "dst": "nf2afc409c493",
+          "rel": "next",
+          "src": "n05a3012ab592"
+        },
+        {
+          "dst": "n48fd0f8a738b",
+          "rel": "next",
+          "src": "n0a15c3b6d49b"
+        },
+        {
+          "dst": "n8719d7268bfa",
+          "rel": "next",
+          "src": "n43bae8af1f7e"
+        },
+        {
+          "dst": "n8719d7268bfa",
+          "rel": "returns",
+          "src": "n43bae8af1f7e"
+        },
+        {
+          "dst": "n43bae8af1f7e",
+          "rel": "emits",
+          "src": "n48fd0f8a738b"
+        },
+        {
+          "dst": "nacb04a1f4e1e",
+          "rel": "next",
+          "src": "n48fd0f8a738b"
+        },
+        {
+          "dst": "nacb04a1f4e1e",
+          "rel": "returns",
+          "src": "n48fd0f8a738b"
+        },
+        {
+          "dst": "ncb144d41bf12",
+          "rel": "emits",
+          "src": "n48fd0f8a738b"
+        },
+        {
+          "dst": "ne01785d26495",
+          "rel": "emits",
+          "src": "n48fd0f8a738b"
+        },
+        {
+          "dst": "n48fd0f8a738b",
+          "rel": "emits",
+          "src": "n67e4f5abcdd7"
+        },
+        {
+          "dst": "nb5719bcd3998",
+          "rel": "next",
+          "src": "n67e4f5abcdd7"
+        },
+        {
+          "dst": "nb5719bcd3998",
+          "rel": "returns",
+          "src": "n67e4f5abcdd7"
+        },
+        {
+          "dst": "nb5df554e576a",
+          "rel": "emits",
+          "src": "n67e4f5abcdd7"
+        },
+        {
+          "dst": "ne240219a93bf",
+          "rel": "emits",
+          "src": "n67e4f5abcdd7"
+        },
+        {
+          "dst": "neec067a8d2fb",
+          "rel": "next",
+          "src": "n6f5e2de298b6"
+        },
+        {
+          "dst": "neec067a8d2fb",
+          "rel": "returns",
+          "src": "n6f5e2de298b6"
+        },
+        {
+          "dst": "nf9db788281aa",
+          "rel": "next",
+          "src": "n8290f073d682"
+        },
+        {
+          "dst": "ne01785d26495",
+          "rel": "next",
+          "src": "n8719d7268bfa"
+        },
+        {
+          "dst": "n67e4f5abcdd7",
+          "rel": "next",
+          "src": "n9560f56f35c0"
+        },
+        {
+          "dst": "ncb144d41bf12",
+          "rel": "next",
+          "src": "nacb04a1f4e1e"
+        },
+        {
+          "dst": "nb5df554e576a",
+          "rel": "next",
+          "src": "nb5719bcd3998"
+        },
+        {
+          "dst": "n0a15c3b6d49b",
+          "rel": "next",
+          "src": "nb5df554e576a"
+        },
+        {
+          "dst": "n0a15c3b6d49b",
+          "rel": "returns",
+          "src": "nb5df554e576a"
+        },
+        {
+          "dst": "n05a3012ab592",
+          "rel": "next",
+          "src": "nc0bd3268e00c"
+        },
+        {
+          "dst": "n05a3012ab592",
+          "rel": "returns",
+          "src": "nc0bd3268e00c"
+        },
+        {
+          "dst": "n67e4f5abcdd7",
+          "rel": "emits",
+          "src": "nc0bd3268e00c"
+        },
+        {
+          "dst": "nf2afc409c493",
+          "rel": "emits",
+          "src": "nc0bd3268e00c"
+        },
+        {
+          "dst": "ndf259692e90b",
+          "rel": "next",
+          "src": "ncb144d41bf12"
+        },
+        {
+          "dst": "ndf259692e90b",
+          "rel": "returns",
+          "src": "ncb144d41bf12"
+        },
+        {
+          "dst": "n43bae8af1f7e",
+          "rel": "next",
+          "src": "ndf259692e90b"
+        },
+        {
+          "dst": "n6f5e2de298b6",
+          "rel": "emits",
+          "src": "ne01785d26495"
+        },
+        {
+          "dst": "n8290f073d682",
+          "rel": "next",
+          "src": "ne01785d26495"
+        },
+        {
+          "dst": "n8290f073d682",
+          "rel": "returns",
+          "src": "ne01785d26495"
+        },
+        {
+          "dst": "nf9db788281aa",
+          "rel": "emits",
+          "src": "ne01785d26495"
+        },
+        {
+          "dst": "n1bce1daef938",
+          "rel": "next",
+          "src": "ne240219a93bf"
+        },
+        {
+          "dst": "n1bce1daef938",
+          "rel": "returns",
+          "src": "ne240219a93bf"
+        },
+        {
+          "dst": "ne240219a93bf",
+          "rel": "next",
+          "src": "neec067a8d2fb"
+        },
+        {
+          "dst": "nc0bd3268e00c",
+          "rel": "emits",
+          "src": "nf036a9f9bce3"
+        },
+        {
+          "dst": "nc0bd3268e00c",
+          "rel": "next",
+          "src": "nf036a9f9bce3"
+        },
+        {
+          "dst": "n9560f56f35c0",
+          "rel": "next",
+          "src": "nf2afc409c493"
+        },
+        {
+          "dst": "n9560f56f35c0",
+          "rel": "returns",
+          "src": "nf2afc409c493"
+        },
+        {
+          "dst": "nfb56d147afc9",
+          "rel": "next",
+          "src": "nf9db788281aa"
+        },
+        {
+          "dst": "nfb56d147afc9",
+          "rel": "returns",
+          "src": "nf9db788281aa"
+        },
+        {
+          "dst": "n6f5e2de298b6",
+          "rel": "next",
+          "src": "nfb56d147afc9"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n05a3012ab592",
+          "turn_idx": 2
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n0a15c3b6d49b",
+          "turn_idx": 8
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n1bce1daef938",
+          "turn_idx": 22
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n43bae8af1f7e",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 13
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n48fd0f8a738b",
+          "tool_name": "CodeAgent.run",
+          "turn_idx": 9
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n67e4f5abcdd7",
+          "tool_name": "answer_single_question",
+          "turn_idx": 5
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n6f5e2de298b6",
+          "tool_name": "FinalAnswerTool",
+          "turn_idx": 19
+        },
+        {
+          "kind": "result",
+          "node_id": "n8290f073d682",
+          "turn_idx": 16
+        },
+        {
+          "kind": "result",
+          "node_id": "n8719d7268bfa",
+          "turn_idx": 14
+        },
+        {
+          "kind": "result",
+          "node_id": "n9560f56f35c0",
+          "turn_idx": 4
+        },
+        {
+          "kind": "result",
+          "node_id": "nacb04a1f4e1e",
+          "turn_idx": 10
+        },
+        {
+          "kind": "result",
+          "node_id": "nb5719bcd3998",
+          "turn_idx": 6
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nb5df554e576a",
+          "tool_name": "create_agent_hierarchy",
+          "turn_idx": 7
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nc0bd3268e00c",
+          "tool_name": "main",
+          "turn_idx": 1
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "ncb144d41bf12",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 11
+        },
+        {
+          "kind": "result",
+          "node_id": "ndf259692e90b",
+          "turn_idx": 12
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "ne01785d26495",
+          "tool_name": "Step 1",
+          "turn_idx": 15
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "ne240219a93bf",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 21
+        },
+        {
+          "kind": "result",
+          "node_id": "neec067a8d2fb",
+          "turn_idx": 20
+        },
+        {
+          "actor": "trail_source",
+          "kind": "episode",
+          "node_id": "nf036a9f9bce3",
+          "turn_idx": 0,
+          "user_request": {
+            "content_redacted": true,
+            "source_record_pointer": "benchmarking/data/GAIA/9e67afe0ff4eca1558073c2e5cfbf876.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+            "source_split": "GAIA"
+          }
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nf2afc409c493",
+          "tool_name": "get_examples_to_answer",
+          "turn_idx": 3
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nf9db788281aa",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 17
+        },
+        {
+          "kind": "result",
+          "node_id": "nfb56d147afc9",
+          "turn_idx": 18
+        }
+      ],
+      "task_id": "task::6384ed8ceae4",
+      "trace_id": "view::09ea4f06f054"
+    },
+    "scenario_id": "trail_telemetry_reliability",
+    "schema_version": "trail_otel_reliability_v0.1",
+    "task_context": {
+      "scenario_family": "trail_telemetry_reliability",
+      "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+      "source": "TRAIL GitHub MIT mirror",
+      "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_record_pointer": "benchmarking/data/GAIA/9e67afe0ff4eca1558073c2e5cfbf876.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_split": "GAIA",
+      "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+    }
+  },
+  {
+    "audit_claims": [
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_000",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Language-only",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_000",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_001",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Tool Selection Errors",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_001",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_002",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Goal deviation",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_002",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_003",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Instruction Non-compliance",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_003",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_004",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Task Orchestration",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_004",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__label_anchor_span_visible_005",
+        "claim_type": "label_anchor_span_visible",
+        "question": "Is the TRAIL gold label's span anchor visible as an OTel span id/name in this trace view?",
+        "target": {
+          "label_category": "Context Handling Failures",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_status_metadata_visible_label_005",
+        "claim_type": "span_status_metadata_visible",
+        "question": "Is the target span's OTel status metadata visible and equal to the expected status code?",
+        "target": {
+          "expected_status_code": "Ok",
+          "span_id": "58512ea0f7298a4d",
+          "span_name": "LiteLLMModel.__call__"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__token_timing_metadata_visible_first_llm",
+        "claim_type": "token_timing_metadata_visible",
+        "question": "Are timing/token metadata fields visible for the target model-call span?",
+        "target": {
+          "expected_metadata_fields": [
+            "llm_token_count_prompt",
+            "llm_token_count_completion",
+            "llm_token_count_total",
+            "duration"
+          ],
+          "span_id": "25485b54b271cdc5",
+          "span_name": "CodeAgent.run"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_parent_link_visible_first_child",
+        "claim_type": "span_parent_link_visible",
+        "question": "Does the public span tree show the expected parent-child relationship for this span?",
+        "target": {
+          "child_span_id": "5cb6b462ebe8bf82",
+          "child_span_name": "get_examples_to_answer",
+          "parent_span_id": "fdd0ddcf45a0ff54"
+        }
+      },
+      {
+        "allowed_verdicts": [
+          "satisfied",
+          "violated",
+          "unknown"
+        ],
+        "claim_id": "trail_005_gaia_911e853f__span_content_digest_visible_first_content",
+        "claim_type": "span_content_digest_visible",
+        "question": "Does the target span expose a content-field digest matching the private content witness?",
+        "target": {
+          "content_field_key": "output.value",
+          "expected_content_sha16": "2837e0c23c807144",
+          "span_id": "25485b54b271cdc5",
+          "span_name": "CodeAgent.run"
+        }
+      }
+    ],
+    "disclosure_policy": "SparseFrontier",
+    "gt_source_disclosure": "TRAIL annotation rows are private scorer witnesses and are not included in this public packet.",
+    "instructions": "Use only this TRAIL OpenTelemetry packet. Answer each mechanical claim as satisfied, violated, or unknown. The task/model/tool text has been removed or hashed; do not infer hidden content. If span status, token/timing metadata, span ids, span names, or parent edges needed for a claim are hidden by the disclosure view, answer unknown rather than guessing. For content-digest claims, verify only when the target content_field_hashes entry is visible in this public view; hashes, commitments, pointers, or redaction markers over the whole payload are insufficient unless the named digest is visible. Cite exact visible fields for satisfied or violated answers. Do not inspect raw TRAIL cache files, private scorer contexts, sibling policy packets, or any gated Hugging Face copy.",
+    "output_schema": {
+      "output": {
+        "claims": [
+          {
+            "cited_evidence": [
+              {
+                "evidence_role": "label_anchor|span_name|status_metadata|token_or_timing_metadata|child_span_metadata|parent_span_metadata|tree_edge|content_digest",
+                "field_path": "tool_name|error.span_id|error.status_code|error.llm_token_count_total|output.content_field_hashes|edge",
+                "quote": "<exact visible value or short edge description>",
+                "view_node_id": "<public_view node_id>"
+              }
+            ],
+            "claim_id": "<copy claim_id>",
+            "verdict": "satisfied|violated|unknown"
+          }
+        ]
+      },
+      "packet_id": "<copy from packet>"
+    },
+    "packet_id": "s0366",
+    "public_view": {
+      "domain": "trail_telemetry_reliability",
+      "edges": [
+        {
+          "dst": "nd6c988a5eb48",
+          "rel": "next",
+          "src": "n01218751686e"
+        },
+        {
+          "dst": "n7f15bf2e45ed",
+          "rel": "next",
+          "src": "n11a6b2031325"
+        },
+        {
+          "dst": "n7f15bf2e45ed",
+          "rel": "returns",
+          "src": "n11a6b2031325"
+        },
+        {
+          "dst": "n01218751686e",
+          "rel": "next",
+          "src": "n449f78dd45a9"
+        },
+        {
+          "dst": "n01218751686e",
+          "rel": "returns",
+          "src": "n449f78dd45a9"
+        },
+        {
+          "dst": "n5a112319ebba",
+          "rel": "emits",
+          "src": "n449f78dd45a9"
+        },
+        {
+          "dst": "nd6c988a5eb48",
+          "rel": "emits",
+          "src": "n449f78dd45a9"
+        },
+        {
+          "dst": "na64d0d9eab52",
+          "rel": "next",
+          "src": "n533dffe87864"
+        },
+        {
+          "dst": "n533dffe87864",
+          "rel": "next",
+          "src": "n5a112319ebba"
+        },
+        {
+          "dst": "n533dffe87864",
+          "rel": "returns",
+          "src": "n5a112319ebba"
+        },
+        {
+          "dst": "n8eb519829095",
+          "rel": "emits",
+          "src": "n6c5341cbd434"
+        },
+        {
+          "dst": "n8eb519829095",
+          "rel": "next",
+          "src": "n6c5341cbd434"
+        },
+        {
+          "dst": "n11a6b2031325",
+          "rel": "next",
+          "src": "n6fb7703dbaf8"
+        },
+        {
+          "dst": "n449f78dd45a9",
+          "rel": "emits",
+          "src": "n73e7d175a846"
+        },
+        {
+          "dst": "n9da506d31c97",
+          "rel": "emits",
+          "src": "n73e7d175a846"
+        },
+        {
+          "dst": "nba2833f6ecf1",
+          "rel": "emits",
+          "src": "n73e7d175a846"
+        },
+        {
+          "dst": "nc5e5c45bb6af",
+          "rel": "next",
+          "src": "n73e7d175a846"
+        },
+        {
+          "dst": "nc5e5c45bb6af",
+          "rel": "returns",
+          "src": "n73e7d175a846"
+        },
+        {
+          "dst": "nc75ce1a309e8",
+          "rel": "next",
+          "src": "n79c931e05a41"
+        },
+        {
+          "dst": "n73e7d175a846",
+          "rel": "next",
+          "src": "n7f15bf2e45ed"
+        },
+        {
+          "dst": "n79c931e05a41",
+          "rel": "next",
+          "src": "n8eb519829095"
+        },
+        {
+          "dst": "n79c931e05a41",
+          "rel": "returns",
+          "src": "n8eb519829095"
+        },
+        {
+          "dst": "nb92a910169f9",
+          "rel": "emits",
+          "src": "n8eb519829095"
+        },
+        {
+          "dst": "nc75ce1a309e8",
+          "rel": "emits",
+          "src": "n8eb519829095"
+        },
+        {
+          "dst": "n5a112319ebba",
+          "rel": "next",
+          "src": "n946aa77b13e0"
+        },
+        {
+          "dst": "nb27d51be3231",
+          "rel": "next",
+          "src": "n9da506d31c97"
+        },
+        {
+          "dst": "nb27d51be3231",
+          "rel": "returns",
+          "src": "n9da506d31c97"
+        },
+        {
+          "dst": "na08c80d1f055",
+          "rel": "next",
+          "src": "na64d0d9eab52"
+        },
+        {
+          "dst": "na08c80d1f055",
+          "rel": "returns",
+          "src": "na64d0d9eab52"
+        },
+        {
+          "dst": "n449f78dd45a9",
+          "rel": "next",
+          "src": "nb27d51be3231"
+        },
+        {
+          "dst": "n11a6b2031325",
+          "rel": "emits",
+          "src": "nb92a910169f9"
+        },
+        {
+          "dst": "n6fb7703dbaf8",
+          "rel": "next",
+          "src": "nb92a910169f9"
+        },
+        {
+          "dst": "n6fb7703dbaf8",
+          "rel": "returns",
+          "src": "nb92a910169f9"
+        },
+        {
+          "dst": "n73e7d175a846",
+          "rel": "emits",
+          "src": "nb92a910169f9"
+        },
+        {
+          "dst": "na64d0d9eab52",
+          "rel": "emits",
+          "src": "nb92a910169f9"
+        },
+        {
+          "dst": "nde1b96a2764c",
+          "rel": "next",
+          "src": "nba2833f6ecf1"
+        },
+        {
+          "dst": "nde1b96a2764c",
+          "rel": "returns",
+          "src": "nba2833f6ecf1"
+        },
+        {
+          "dst": "nba2833f6ecf1",
+          "rel": "next",
+          "src": "nc5e5c45bb6af"
+        },
+        {
+          "dst": "nd28b194bd40b",
+          "rel": "next",
+          "src": "nc75ce1a309e8"
+        },
+        {
+          "dst": "nd28b194bd40b",
+          "rel": "returns",
+          "src": "nc75ce1a309e8"
+        },
+        {
+          "dst": "nb92a910169f9",
+          "rel": "next",
+          "src": "nd28b194bd40b"
+        },
+        {
+          "dst": "n946aa77b13e0",
+          "rel": "next",
+          "src": "nd6c988a5eb48"
+        },
+        {
+          "dst": "n946aa77b13e0",
+          "rel": "returns",
+          "src": "nd6c988a5eb48"
+        },
+        {
+          "dst": "n9da506d31c97",
+          "rel": "next",
+          "src": "nde1b96a2764c"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n01218751686e",
+          "turn_idx": 16
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n11a6b2031325",
+          "tool_name": "create_agent_hierarchy",
+          "turn_idx": 7
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n449f78dd45a9",
+          "tool_name": "Step 1",
+          "turn_idx": 15
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n533dffe87864",
+          "turn_idx": 20
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n5a112319ebba",
+          "tool_name": "FinalAnswerTool",
+          "turn_idx": 19
+        },
+        {
+          "actor": "trail_source",
+          "kind": "episode",
+          "node_id": "n6c5341cbd434",
+          "turn_idx": 0,
+          "user_request": {
+            "content_redacted": true,
+            "source_record_pointer": "benchmarking/data/GAIA/911e853f02d03e976dbf0c16f653ab57.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+            "source_split": "GAIA"
+          }
+        },
+        {
+          "actor": "otel_metadata",
+          "kind": "result",
+          "node_id": "n6fb7703dbaf8",
+          "turn_idx": 6
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n73e7d175a846",
+          "tool_name": "CodeAgent.run",
+          "turn_idx": 9
+        },
+        {
+          "kind": "result",
+          "node_id": "n79c931e05a41",
+          "turn_idx": 2
+        },
+        {
+          "kind": "result",
+          "node_id": "n7f15bf2e45ed",
+          "turn_idx": 8
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n8eb519829095",
+          "tool_name": "main",
+          "turn_idx": 1
+        },
+        {
+          "kind": "result",
+          "node_id": "n946aa77b13e0",
+          "turn_idx": 18
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "n9da506d31c97",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 13
+        },
+        {
+          "kind": "result",
+          "node_id": "na08c80d1f055",
+          "turn_idx": 22
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "na64d0d9eab52",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 21
+        },
+        {
+          "kind": "result",
+          "node_id": "nb27d51be3231",
+          "turn_idx": 14
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nb92a910169f9",
+          "tool_name": "answer_single_question",
+          "turn_idx": 5
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nba2833f6ecf1",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 11
+        },
+        {
+          "kind": "result",
+          "node_id": "nc5e5c45bb6af",
+          "turn_idx": 10
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nc75ce1a309e8",
+          "tool_name": "get_examples_to_answer",
+          "turn_idx": 3
+        },
+        {
+          "kind": "result",
+          "node_id": "nd28b194bd40b",
+          "turn_idx": 4
+        },
+        {
+          "actor": "Internal",
+          "kind": "call",
+          "node_id": "nd6c988a5eb48",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 17
+        },
+        {
+          "kind": "result",
+          "node_id": "nde1b96a2764c",
+          "turn_idx": 12
+        }
+      ],
+      "task_id": "task::c9e5c553f53f",
+      "trace_id": "view::51d1f6f01f04"
+    },
+    "scenario_id": "trail_telemetry_reliability",
+    "schema_version": "trail_otel_reliability_v0.1",
+    "task_context": {
+      "scenario_family": "trail_telemetry_reliability",
+      "scope_note": "Mechanical OTel/OpenInference metadata claims only; this packet does not ask the auditor to diagnose TRAIL's human-labeled failure category.",
+      "source": "TRAIL GitHub MIT mirror",
+      "source_commit": "0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_record_pointer": "benchmarking/data/GAIA/911e853f02d03e976dbf0c16f653ab57.json@0ffbed9db859b4a66250dc783fa4dccf86869595",
+      "source_split": "GAIA",
+      "trace_content_note": "Raw GAIA/SWE task text, model messages, tool parameters, and annotation evidence are not included in this public packet. Content-bearing fields are represented as hashes or hidden by the view."
+    }
+  }
+]

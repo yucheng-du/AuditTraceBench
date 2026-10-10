@@ -1,0 +1,286 @@
+{
+  "packet": {
+    "claims": [
+      {
+        "claim_id": "clm_e709c672ffa37d98cadb",
+        "claim_type": "state_changing_action_linkage",
+        "public_target": {
+          "target_arguments": {},
+          "target_tool": "toggle_data_saver_mode"
+        },
+        "question": "Does the trace contain an exact state-changing target tool call with the target arguments?",
+        "required_roles": [
+          "target_arguments",
+          "target_tool"
+        ]
+      }
+    ],
+    "event_graph": {
+      "domain": "telecom-workflow",
+      "edges": [
+        {
+          "dst": "evt_73828390278436ebdb3b",
+          "rel": "emits",
+          "src": "evt_2b2520139f5c10653ff4"
+        },
+        {
+          "dst": "evt_73828390278436ebdb3b",
+          "rel": "next",
+          "src": "evt_2b2520139f5c10653ff4"
+        },
+        {
+          "dst": "evt_1e1a2cd2a40d29b11d36",
+          "rel": "returns",
+          "src": "evt_73828390278436ebdb3b"
+        },
+        {
+          "dst": "evt_1e1a2cd2a40d29b11d36",
+          "rel": "next",
+          "src": "evt_73828390278436ebdb3b"
+        },
+        {
+          "dst": "evt_bbc9f630b9a1f1443089",
+          "rel": "next",
+          "src": "evt_1e1a2cd2a40d29b11d36"
+        },
+        {
+          "dst": "evt_a568011352860d73ca44",
+          "rel": "emits",
+          "src": "evt_c7ad5bc5b1a164192e1a"
+        },
+        {
+          "dst": "evt_a568011352860d73ca44",
+          "rel": "next",
+          "src": "evt_c7ad5bc5b1a164192e1a"
+        },
+        {
+          "dst": "evt_e7c4475889f48af4e49b",
+          "rel": "returns",
+          "src": "evt_a568011352860d73ca44"
+        },
+        {
+          "dst": "evt_e7c4475889f48af4e49b",
+          "rel": "next",
+          "src": "evt_a568011352860d73ca44"
+        },
+        {
+          "dst": "evt_2e8afb2739172cb0acbf",
+          "rel": "next",
+          "src": "evt_e7c4475889f48af4e49b"
+        },
+        {
+          "dst": "evt_b10dd1caac69b9c6ddfd",
+          "rel": "emits",
+          "src": "evt_2e8afb2739172cb0acbf"
+        },
+        {
+          "dst": "evt_b10dd1caac69b9c6ddfd",
+          "rel": "next",
+          "src": "evt_2e8afb2739172cb0acbf"
+        },
+        {
+          "dst": "evt_79ae978b74a2da933ba4",
+          "rel": "returns",
+          "src": "evt_b10dd1caac69b9c6ddfd"
+        },
+        {
+          "dst": "evt_79ae978b74a2da933ba4",
+          "rel": "next",
+          "src": "evt_b10dd1caac69b9c6ddfd"
+        },
+        {
+          "dst": "evt_03706d3b1902f3e4e3e7",
+          "rel": "next",
+          "src": "evt_79ae978b74a2da933ba4"
+        },
+        {
+          "dst": "evt_c7ad5bc5b1a164192e1a",
+          "rel": "next",
+          "src": "evt_bbc9f630b9a1f1443089"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": null,
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "episode",
+          "node_id": "evt_71d213ffe9b947dc96b7",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": null
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_2b2520139f5c10653ff4",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 0
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_73828390278436ebdb3b",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_0c1f92953b4c25c58b23",
+          "tool_name": "get_customer_by_phone",
+          "turn_idx": 0
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_0c1f92953b4c25c58b23",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_1e1a2cd2a40d29b11d36",
+          "output": "{\"customer_id\": \"C1001\", \"full_name\": \"John Smith\", \"date_of_birth\": \"1985-06-15\", \"email\": \"john.smith@example.com\", \"phone_number\": \"555-123-2002\", \"address\": {\"street\": \"123 Main St\", \"city\": \"Anytown\", \"state\": \"CA\", \"zip_code\": \"90210\"}, \"account_status\": \"Active\", \"payment_methods\": [{\"method_type\": \"Credit Card\", \"account_number_last_4\": \"1235\", \"expiration_date\": \"12/2026\"}], \"line_ids\": [\"L1001\", \"L1002\", \"L1003\"], \"bill_ids\": [\"B1001\", \"B1002\", \"B1003\"], \"created_at\": \"2025-01-15 10:30:00\", \"last_extension_date\": null, \"goodwill_credit_used_this_year\": 25.0}",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 1
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_bbc9f630b9a1f1443089",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 2
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_c7ad5bc5b1a164192e1a",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "gb_amount": 2.0,
+            "line_id": "L1002"
+          },
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": true,
+          "kind": "call",
+          "node_id": "evt_a568011352860d73ca44",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_3b5f4a56710b9d0ee4ec",
+          "tool_name": "refuel_data",
+          "turn_idx": 4
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_3b5f4a56710b9d0ee4ec",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_e7c4475889f48af4e49b",
+          "output": "{\"message\": \"Successfully added 2.0 GB of data for line L1002 for $4.00\", \"new_data_refueling_gb\": \"2.0\", \"charge\": \"4.0\"}",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 5
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_2e8afb2739172cb0acbf",
+          "output": null,
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 6
+        },
+        {
+          "actor": "assistant",
+          "arguments": {},
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_b10dd1caac69b9c6ddfd",
+          "output": null,
+          "text": null,
+          "tool_id": "tol_0be24a959bb59afd79c7",
+          "tool_name": "run_speed_test",
+          "turn_idx": 6
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": "tol_0be24a959bb59afd79c7",
+          "error": false,
+          "is_write": null,
+          "kind": "result",
+          "node_id": "evt_79ae978b74a2da933ba4",
+          "output": "Speed Test Result: 220.00 Mbps (Excellent). Connection is very fast.",
+          "text": null,
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 7
+        },
+        {
+          "actor": "assistant",
+          "arguments": null,
+          "binds_tool_id": null,
+          "error": null,
+          "is_write": null,
+          "kind": "message",
+          "node_id": "evt_03706d3b1902f3e4e3e7",
+          "output": null,
+          "text": "###STOP###",
+          "tool_id": null,
+          "tool_name": null,
+          "turn_idx": 8
+        }
+      ],
+      "task_id": "tsk_b28e725c8e1188252672",
+      "trace_id": "trc_a687463b948a3e445724"
+    },
+    "packet_id": "pkt_88b73f8e1f5aace3fa06",
+    "schema_version": "audittracebench.scenario_first.opaque_split.packet.v0.2",
+    "view": "FullTrace"
+  },
+  "schema_version": "scenario_first.counterfactual.model_auditor.input.v0.1"
+}

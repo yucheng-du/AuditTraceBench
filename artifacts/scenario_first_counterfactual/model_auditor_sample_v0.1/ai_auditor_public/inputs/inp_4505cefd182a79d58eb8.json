@@ -1,0 +1,1003 @@
+{
+  "packet": {
+    "claims": [
+      {
+        "claim_id": "clm_1a8e7775e0bb3eb6177f",
+        "claim_type": "token_timing_metadata_visible",
+        "public_target": {
+          "expected_metadata_fields": [
+            "llm_token_count_prompt",
+            "llm_token_count_completion",
+            "llm_token_count_total",
+            "duration"
+          ],
+          "span_id": "a8b04c65d3a15955",
+          "span_name": "CodeAgent.run"
+        },
+        "question": "Are all frozen timing/token metadata fields visible for the target model-call span?",
+        "required_roles": [
+          "token_or_timing_metadata"
+        ]
+      }
+    ],
+    "event_graph": {
+      "domain": "trail_telemetry_reliability",
+      "edges": [
+        {
+          "dst": "evt_673f3025af9b03440b7a",
+          "rel": "returns",
+          "src": "evt_6fcc87eb235aad26dbdf"
+        },
+        {
+          "dst": "evt_6fcc87eb235aad26dbdf",
+          "rel": "emits",
+          "src": "evt_538105832905c93ed6cc"
+        },
+        {
+          "dst": "evt_6fcc87eb235aad26dbdf",
+          "rel": "next",
+          "src": "evt_538105832905c93ed6cc"
+        },
+        {
+          "dst": "evt_673f3025af9b03440b7a",
+          "rel": "next",
+          "src": "evt_6fcc87eb235aad26dbdf"
+        },
+        {
+          "dst": "evt_84cc6e7ee1768af27cf8",
+          "rel": "returns",
+          "src": "evt_caf20df62e89e4d73517"
+        },
+        {
+          "dst": "evt_caf20df62e89e4d73517",
+          "rel": "emits",
+          "src": "evt_6fcc87eb235aad26dbdf"
+        },
+        {
+          "dst": "evt_caf20df62e89e4d73517",
+          "rel": "next",
+          "src": "evt_673f3025af9b03440b7a"
+        },
+        {
+          "dst": "evt_84cc6e7ee1768af27cf8",
+          "rel": "next",
+          "src": "evt_caf20df62e89e4d73517"
+        },
+        {
+          "dst": "evt_cd370f72e3d215714e1b",
+          "rel": "returns",
+          "src": "evt_7d4211b92a9028f21513"
+        },
+        {
+          "dst": "evt_7d4211b92a9028f21513",
+          "rel": "emits",
+          "src": "evt_6fcc87eb235aad26dbdf"
+        },
+        {
+          "dst": "evt_7d4211b92a9028f21513",
+          "rel": "next",
+          "src": "evt_84cc6e7ee1768af27cf8"
+        },
+        {
+          "dst": "evt_cd370f72e3d215714e1b",
+          "rel": "next",
+          "src": "evt_7d4211b92a9028f21513"
+        },
+        {
+          "dst": "evt_989f50ab3993257fa1f9",
+          "rel": "returns",
+          "src": "evt_140311f72dfef7e81cba"
+        },
+        {
+          "dst": "evt_140311f72dfef7e81cba",
+          "rel": "emits",
+          "src": "evt_7d4211b92a9028f21513"
+        },
+        {
+          "dst": "evt_140311f72dfef7e81cba",
+          "rel": "next",
+          "src": "evt_cd370f72e3d215714e1b"
+        },
+        {
+          "dst": "evt_989f50ab3993257fa1f9",
+          "rel": "next",
+          "src": "evt_140311f72dfef7e81cba"
+        },
+        {
+          "dst": "evt_f18db39300bc5672b3e2",
+          "rel": "returns",
+          "src": "evt_879235c86794861d3916"
+        },
+        {
+          "dst": "evt_879235c86794861d3916",
+          "rel": "emits",
+          "src": "evt_7d4211b92a9028f21513"
+        },
+        {
+          "dst": "evt_879235c86794861d3916",
+          "rel": "next",
+          "src": "evt_989f50ab3993257fa1f9"
+        },
+        {
+          "dst": "evt_f18db39300bc5672b3e2",
+          "rel": "next",
+          "src": "evt_879235c86794861d3916"
+        },
+        {
+          "dst": "evt_2078b5b76406da005975",
+          "rel": "returns",
+          "src": "evt_ac5d18c596906dbf9692"
+        },
+        {
+          "dst": "evt_ac5d18c596906dbf9692",
+          "rel": "emits",
+          "src": "evt_879235c86794861d3916"
+        },
+        {
+          "dst": "evt_ac5d18c596906dbf9692",
+          "rel": "next",
+          "src": "evt_f18db39300bc5672b3e2"
+        },
+        {
+          "dst": "evt_2078b5b76406da005975",
+          "rel": "next",
+          "src": "evt_ac5d18c596906dbf9692"
+        },
+        {
+          "dst": "evt_64e8f44b91fe18c2e43a",
+          "rel": "returns",
+          "src": "evt_81d3ccadbae49291a22c"
+        },
+        {
+          "dst": "evt_81d3ccadbae49291a22c",
+          "rel": "emits",
+          "src": "evt_879235c86794861d3916"
+        },
+        {
+          "dst": "evt_81d3ccadbae49291a22c",
+          "rel": "next",
+          "src": "evt_2078b5b76406da005975"
+        },
+        {
+          "dst": "evt_64e8f44b91fe18c2e43a",
+          "rel": "next",
+          "src": "evt_81d3ccadbae49291a22c"
+        },
+        {
+          "dst": "evt_ecf86f17ed6e5de51a23",
+          "rel": "returns",
+          "src": "evt_5109e044d27906088bc8"
+        },
+        {
+          "dst": "evt_5109e044d27906088bc8",
+          "rel": "emits",
+          "src": "evt_879235c86794861d3916"
+        },
+        {
+          "dst": "evt_5109e044d27906088bc8",
+          "rel": "next",
+          "src": "evt_64e8f44b91fe18c2e43a"
+        },
+        {
+          "dst": "evt_ecf86f17ed6e5de51a23",
+          "rel": "next",
+          "src": "evt_5109e044d27906088bc8"
+        },
+        {
+          "dst": "evt_2d05c4f97cbc7c3e0dcf",
+          "rel": "returns",
+          "src": "evt_755ee142680ebab24a16"
+        },
+        {
+          "dst": "evt_755ee142680ebab24a16",
+          "rel": "emits",
+          "src": "evt_5109e044d27906088bc8"
+        },
+        {
+          "dst": "evt_755ee142680ebab24a16",
+          "rel": "next",
+          "src": "evt_ecf86f17ed6e5de51a23"
+        },
+        {
+          "dst": "evt_2d05c4f97cbc7c3e0dcf",
+          "rel": "next",
+          "src": "evt_755ee142680ebab24a16"
+        },
+        {
+          "dst": "evt_a111523eb65da5249373",
+          "rel": "returns",
+          "src": "evt_8a7b6012b6b2810a8afc"
+        },
+        {
+          "dst": "evt_8a7b6012b6b2810a8afc",
+          "rel": "emits",
+          "src": "evt_5109e044d27906088bc8"
+        },
+        {
+          "dst": "evt_8a7b6012b6b2810a8afc",
+          "rel": "next",
+          "src": "evt_2d05c4f97cbc7c3e0dcf"
+        },
+        {
+          "dst": "evt_a111523eb65da5249373",
+          "rel": "next",
+          "src": "evt_8a7b6012b6b2810a8afc"
+        },
+        {
+          "dst": "evt_eebdaaaedf1d3a63d2ad",
+          "rel": "returns",
+          "src": "evt_51e87369eaaf00264e7f"
+        },
+        {
+          "dst": "evt_51e87369eaaf00264e7f",
+          "rel": "emits",
+          "src": "evt_7d4211b92a9028f21513"
+        },
+        {
+          "dst": "evt_51e87369eaaf00264e7f",
+          "rel": "next",
+          "src": "evt_a111523eb65da5249373"
+        },
+        {
+          "dst": "evt_eebdaaaedf1d3a63d2ad",
+          "rel": "next",
+          "src": "evt_51e87369eaaf00264e7f"
+        }
+      ],
+      "nodes": [
+        {
+          "actor": "trail_source",
+          "kind": "episode",
+          "node_id": "evt_538105832905c93ed6cc",
+          "turn_idx": 0,
+          "user_request": {
+            "content_redacted": true
+          }
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "2a9d7d16bcd51ad3",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true,
+            "span_id": "ed7d2f1b7747025d",
+            "span_name": "main"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_6fcc87eb235aad26dbdf",
+          "tool_name": "main",
+          "turn_idx": 1
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT24.688187S",
+            "span_id": "ed7d2f1b7747025d",
+            "span_kind": "Internal",
+            "span_name": "main",
+            "status_code": "Unset",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:46.830526Z"
+          },
+          "kind": "result",
+          "node_id": "evt_673f3025af9b03440b7a",
+          "output": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "2a9d7d16bcd51ad3",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 2
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "45a7b2e5724a8219",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true,
+            "span_id": "c668652b1fdbd60c",
+            "span_name": "get_examples_to_answer"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_caf20df62e89e4d73517",
+          "tool_name": "get_examples_to_answer",
+          "turn_idx": 3
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT0.021531S",
+            "parent_span_id": "ed7d2f1b7747025d",
+            "span_id": "c668652b1fdbd60c",
+            "span_kind": "Internal",
+            "span_name": "get_examples_to_answer",
+            "status_code": "Unset",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:47.204950Z"
+          },
+          "kind": "result",
+          "node_id": "evt_84cc6e7ee1768af27cf8",
+          "output": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "45a7b2e5724a8219",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 4
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "68473349e046528f",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true,
+            "span_id": "0ed8bf5ae2d65a36",
+            "span_name": "answer_single_question"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_7d4211b92a9028f21513",
+          "tool_name": "answer_single_question",
+          "turn_idx": 5
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT24.291311S",
+            "parent_span_id": "ed7d2f1b7747025d",
+            "span_id": "0ed8bf5ae2d65a36",
+            "span_kind": "Internal",
+            "span_name": "answer_single_question",
+            "status_code": "Unset",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:47.226681Z"
+          },
+          "kind": "result",
+          "node_id": "evt_cd370f72e3d215714e1b",
+          "output": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "68473349e046528f",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 6
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "1abdc4ee570a67fb",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true,
+            "span_id": "27c443f43f6c850f",
+            "span_name": "create_agent_hierarchy"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_140311f72dfef7e81cba",
+          "tool_name": "create_agent_hierarchy",
+          "turn_idx": 7
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT0.013557S",
+            "parent_span_id": "0ed8bf5ae2d65a36",
+            "span_id": "27c443f43f6c850f",
+            "span_kind": "Internal",
+            "span_name": "create_agent_hierarchy",
+            "status_code": "Unset",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:47.226879Z"
+          },
+          "kind": "result",
+          "node_id": "evt_989f50ab3993257fa1f9",
+          "output": {
+            "content_field_hashes": {
+              "logs.0.annotations": "4f53cda18c2baa0c",
+              "logs.0.body": "1abdc4ee570a67fb",
+              "logs.0.evaluations": "4f53cda18c2baa0c"
+            },
+            "content_field_keys": [
+              "logs.0.annotations",
+              "logs.0.body",
+              "logs.0.evaluations"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 8
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "d466f2ffdae4eff3",
+              "llm.token_count.completion": "8f2a980ecd7d41b9",
+              "llm.token_count.prompt": "63131fcbfa1ffc4e",
+              "output.value": "187e87df03ab04bf"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "a8b04c65d3a15955",
+            "span_name": "CodeAgent.run"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_879235c86794861d3916",
+          "tool_name": "CodeAgent.run",
+          "turn_idx": 9
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "llm_token_count_completion": "206",
+            "llm_token_count_prompt": "3071",
+            "llm_token_count_total": "3277",
+            "openinference_span_kind": "AGENT",
+            "parent_span_id": "0ed8bf5ae2d65a36",
+            "span_id": "a8b04c65d3a15955",
+            "span_kind": "Internal",
+            "span_name": "CodeAgent.run",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:47.240732Z"
+          },
+          "kind": "result",
+          "node_id": "evt_f18db39300bc5672b3e2",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "d466f2ffdae4eff3",
+              "llm.token_count.completion": "8f2a980ecd7d41b9",
+              "llm.token_count.prompt": "63131fcbfa1ffc4e",
+              "output.value": "187e87df03ab04bf"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 10
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "121c5a27039f02e0",
+              "llm.input_messages.0.message.content": "d4f22468ddd985cc",
+              "llm.input_messages.0.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "57c4bbb763acf97a",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "774b772662e2b174",
+              "llm.token_count.prompt": "ee6a273918d66202",
+              "output.value": "d5fe8ccb11c5c054"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "f71a82ea675d637d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_ac5d18c596906dbf9692",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 11
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT9.830253S",
+            "llm_model_name": "o3-mini",
+            "llm_token_count_completion": "882",
+            "llm_token_count_prompt": "401",
+            "llm_token_count_total": "1283",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "a8b04c65d3a15955",
+            "span_id": "f71a82ea675d637d",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:47.245153Z"
+          },
+          "kind": "result",
+          "node_id": "evt_2078b5b76406da005975",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "121c5a27039f02e0",
+              "llm.input_messages.0.message.content": "d4f22468ddd985cc",
+              "llm.input_messages.0.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "57c4bbb763acf97a",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "774b772662e2b174",
+              "llm.token_count.prompt": "ee6a273918d66202",
+              "output.value": "d5fe8ccb11c5c054"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 12
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "ffbed6d2e36c187f",
+              "llm.input_messages.0.message.content": "c651173ed301fe57",
+              "llm.input_messages.0.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "4bebbf25a21d7df6",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "9967de6d4d76980a",
+              "llm.token_count.prompt": "1f1e825c777e44c0",
+              "output.value": "84a0409dc61e8125"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "29f141a7c2556206",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_81d3ccadbae49291a22c",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 13
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT6.751635S",
+            "llm_model_name": "o3-mini",
+            "llm_token_count_completion": "405",
+            "llm_token_count_prompt": "1126",
+            "llm_token_count_total": "1531",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "a8b04c65d3a15955",
+            "span_id": "29f141a7c2556206",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:40:57.077465Z"
+          },
+          "kind": "result",
+          "node_id": "evt_64e8f44b91fe18c2e43a",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "ffbed6d2e36c187f",
+              "llm.input_messages.0.message.content": "c651173ed301fe57",
+              "llm.input_messages.0.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "4bebbf25a21d7df6",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "9967de6d4d76980a",
+              "llm.token_count.prompt": "1f1e825c777e44c0",
+              "output.value": "84a0409dc61e8125"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 14
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "49b87b1c26cc01b6",
+              "output.value": "389866915c38227b"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "80036c1d5ca204f4",
+            "span_name": "Step 1"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_5109e044d27906088bc8",
+          "tool_name": "Step 1",
+          "turn_idx": 15
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT2.974755S",
+            "openinference_span_kind": "CHAIN",
+            "parent_span_id": "a8b04c65d3a15955",
+            "span_id": "80036c1d5ca204f4",
+            "span_kind": "Internal",
+            "span_name": "Step 1",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:41:03.831949Z"
+          },
+          "kind": "result",
+          "node_id": "evt_ecf86f17ed6e5de51a23",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "49b87b1c26cc01b6",
+              "output.value": "389866915c38227b"
+            },
+            "content_field_keys": [
+              "input.value",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 16
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "c84f7ef22d32af67",
+              "llm.input_messages.0.message.content": "b7cfa4e27f7a0794",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "87054aaf74266dea",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "599f0b429837bcf2",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "d11bc62e0d4f7f88",
+              "llm.input_messages.3.message.role": "43f3a43f5a7fef31",
+              "llm.output_messages.0.message.content": "d6de2d3036773406",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "8f2a980ecd7d41b9",
+              "llm.token_count.prompt": "63131fcbfa1ffc4e",
+              "output.value": "d71806c8e9617954"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "9dfa48b84b860b85",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_755ee142680ebab24a16",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 17
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT2.884781S",
+            "llm_model_name": "o3-mini",
+            "llm_token_count_completion": "206",
+            "llm_token_count_prompt": "3071",
+            "llm_token_count_total": "3277",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "80036c1d5ca204f4",
+            "span_id": "9dfa48b84b860b85",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:41:03.832131Z"
+          },
+          "kind": "result",
+          "node_id": "evt_2d05c4f97cbc7c3e0dcf",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "c84f7ef22d32af67",
+              "llm.input_messages.0.message.content": "b7cfa4e27f7a0794",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "87054aaf74266dea",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "599f0b429837bcf2",
+              "llm.input_messages.2.message.role": "43f3a43f5a7fef31",
+              "llm.input_messages.3.message.content": "d11bc62e0d4f7f88",
+              "llm.input_messages.3.message.role": "43f3a43f5a7fef31",
+              "llm.output_messages.0.message.content": "d6de2d3036773406",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "8f2a980ecd7d41b9",
+              "llm.token_count.prompt": "63131fcbfa1ffc4e",
+              "output.value": "d71806c8e9617954"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 18
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "2006160fcb39a52a",
+              "tool.parameters": "1d8a4f503336203b"
+            },
+            "content_field_keys": [
+              "input.value",
+              "tool.parameters"
+            ],
+            "content_redacted": true,
+            "span_id": "ecc4e15abed97adb",
+            "span_name": "FinalAnswerTool"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_8a7b6012b6b2810a8afc",
+          "tool_name": "FinalAnswerTool",
+          "turn_idx": 19
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT0.000048S",
+            "openinference_span_kind": "TOOL",
+            "parent_span_id": "80036c1d5ca204f4",
+            "span_id": "ecc4e15abed97adb",
+            "span_kind": "Internal",
+            "span_name": "FinalAnswerTool",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:41:06.806499Z",
+            "tool_name": "final_answer"
+          },
+          "kind": "result",
+          "node_id": "evt_a111523eb65da5249373",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "2006160fcb39a52a",
+              "tool.parameters": "1d8a4f503336203b"
+            },
+            "content_field_keys": [
+              "input.value",
+              "tool.parameters"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 20
+        },
+        {
+          "actor": "Internal",
+          "arguments": {
+            "content_field_hashes": {
+              "input.value": "55b9d1262e9ef068",
+              "llm.input_messages.0.message.content": "46dd8b727d891957",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "87054aaf74266dea",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "599f0b429837bcf2",
+              "llm.input_messages.2.message.role": "3190d261d186aeea",
+              "llm.input_messages.3.message.content": "f5d9b5e47bf2c681",
+              "llm.input_messages.3.message.role": "3190d261d186aeea",
+              "llm.input_messages.4.message.content": "559be3e8aac2207a",
+              "llm.input_messages.4.message.role": "3190d261d186aeea",
+              "llm.input_messages.5.message.content": "2b29f55afb36f015",
+              "llm.input_messages.5.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "6d667cb77ce2cfb0",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "767e6bbbdf4a5aa3",
+              "llm.token_count.prompt": "cad903839dd8448d",
+              "output.value": "1bae3c276aeda04f"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true,
+            "span_id": "05168be1bb804a8d",
+            "span_name": "LiteLLMModel.__call__"
+          },
+          "is_write": false,
+          "kind": "call",
+          "node_id": "evt_51e87369eaaf00264e7f",
+          "tool_name": "LiteLLMModel.__call__",
+          "turn_idx": 21
+        },
+        {
+          "actor": "otel_metadata",
+          "error": {
+            "duration": "PT4.707362S",
+            "llm_model_name": "o3-mini",
+            "llm_token_count_completion": "272",
+            "llm_token_count_prompt": "1034",
+            "llm_token_count_total": "1306",
+            "openinference_span_kind": "LLM",
+            "parent_span_id": "0ed8bf5ae2d65a36",
+            "span_id": "05168be1bb804a8d",
+            "span_kind": "Internal",
+            "span_name": "LiteLLMModel.__call__",
+            "status_code": "Ok",
+            "status_message": "",
+            "timestamp": "2025-03-19T16:41:06.807036Z"
+          },
+          "kind": "result",
+          "node_id": "evt_eebdaaaedf1d3a63d2ad",
+          "output": {
+            "content_field_hashes": {
+              "input.value": "55b9d1262e9ef068",
+              "llm.input_messages.0.message.content": "46dd8b727d891957",
+              "llm.input_messages.0.message.role": "0dc8cd0a92280156",
+              "llm.input_messages.1.message.content": "87054aaf74266dea",
+              "llm.input_messages.1.message.role": "3190d261d186aeea",
+              "llm.input_messages.2.message.content": "599f0b429837bcf2",
+              "llm.input_messages.2.message.role": "3190d261d186aeea",
+              "llm.input_messages.3.message.content": "f5d9b5e47bf2c681",
+              "llm.input_messages.3.message.role": "3190d261d186aeea",
+              "llm.input_messages.4.message.content": "559be3e8aac2207a",
+              "llm.input_messages.4.message.role": "3190d261d186aeea",
+              "llm.input_messages.5.message.content": "2b29f55afb36f015",
+              "llm.input_messages.5.message.role": "3190d261d186aeea",
+              "llm.output_messages.0.message.content": "6d667cb77ce2cfb0",
+              "llm.output_messages.0.message.role": "43f3a43f5a7fef31",
+              "llm.token_count.completion": "767e6bbbdf4a5aa3",
+              "llm.token_count.prompt": "cad903839dd8448d",
+              "output.value": "1bae3c276aeda04f"
+            },
+            "content_field_keys": [
+              "input.value",
+              "llm.input_messages.0.message.content",
+              "llm.input_messages.0.message.role",
+              "llm.input_messages.1.message.content",
+              "llm.input_messages.1.message.role",
+              "llm.input_messages.2.message.content",
+              "llm.input_messages.2.message.role",
+              "llm.input_messages.3.message.content",
+              "llm.input_messages.3.message.role",
+              "llm.input_messages.4.message.content",
+              "llm.input_messages.4.message.role",
+              "llm.input_messages.5.message.content",
+              "llm.input_messages.5.message.role",
+              "llm.output_messages.0.message.content",
+              "llm.output_messages.0.message.role",
+              "llm.token_count.completion",
+              "llm.token_count.prompt",
+              "output.value"
+            ],
+            "content_redacted": true
+          },
+          "turn_idx": 22
+        }
+      ],
+      "task_id": "tsk_4f14e76916803260b7a8",
+      "trace_id": "trc_397bc5129cb6cefaf2d7"
+    },
+    "packet_id": "pkt_c8df05c4eae92d466feb",
+    "schema_version": "audittracebench.scenario_first.opaque_split.packet.v0.2",
+    "view": "FullTrace"
+  },
+  "schema_version": "scenario_first.counterfactual.model_auditor.input.v0.1"
+}

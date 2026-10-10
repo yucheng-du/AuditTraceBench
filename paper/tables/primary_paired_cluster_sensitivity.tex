@@ -1,0 +1,35 @@
+% Numerical cells updated by paper/update_format_normalized_tables.py.
+\begin{table*}[!t]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{6pt}
+\caption{\textbf{Paired-cluster interval sensitivity.}
+QueryAwareAEP minus MetadataOnly on the fixed primary sample.
+Point estimates and primary intervals are unchanged; the final column
+reports the post-hoc paired-cluster alternative.}
+\label{tab:primary-paired-cluster-sensitivity}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+\rowcolor{TableHeader}
+Model & Metric & $\Delta$ & Primary 95\% CI & Paired 95\% CI \\
+\midrule
+GPT-5.6 Sol ultra & Response rate & 0.184 & [0.095, 0.281] & [0.095, 0.282] \\
+ & Supported-answer rate & 0.184 & [0.094, 0.283] & [0.093, 0.284] \\
+ & Selective utility & 0.092 & [0.047, 0.141] & [0.047, 0.140] \\
+ & Overclaim rate & 0.000 & [0.000, 0.000] & [0.000, 0.000] \\
+\addlinespace[0.65em]
+Claude Opus 5 max & Response rate & 0.184 & [0.093, 0.282] & [0.093, 0.282] \\
+ & Supported-answer rate & 0.184 & [0.094, 0.281] & [0.093, 0.281] \\
+ & Selective utility & 0.092 & [0.046, 0.142] & [0.047, 0.142] \\
+ & Overclaim rate & 0.000 & [0.000, 0.000] & [0.000, 0.000] \\
+\bottomrule
+\end{tabularx}\par
+\vspace{0.45em}
+\parbox{\textwidth}{\footnotesize
+Both interval designs use 10,000 two-stage percentile bootstrap draws
+on 30 clusters and 125 claims, with equal-source weighting and two
+replicates per condition. The sensitivity shares each within-source
+whole-cluster draw across conditions; condition-replicate draws remain
+independent. This post-hoc analysis uses the quotation-corrected scores.}
+\end{table*}

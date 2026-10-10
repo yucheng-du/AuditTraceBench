@@ -1,0 +1,3550 @@
+{
+  "audit_queries": [
+    {
+      "claim_id": "tau_airline_task23_repr__write_target_linkage_000",
+      "claim_type": "write_target_linkage",
+      "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+      "target": {
+        "target_arguments": {
+          "reservation_id": "K1NW8N"
+        },
+        "target_tool": "cancel_reservation"
+      }
+    },
+    {
+      "claim_id": "tau_airline_task23_repr__write_target_linkage_001",
+      "claim_type": "write_target_linkage",
+      "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+      "target": {
+        "target_arguments": {
+          "cabin": "business",
+          "destination": "SFO",
+          "flight_type": "round_trip",
+          "flights": [
+            {
+              "date": "2024-05-26",
+              "flight_number": "HAT023"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT204"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT100"
+            }
+          ],
+          "insurance": "no",
+          "nonfree_baggages": 0,
+          "origin": "JFK",
+          "passengers": [
+            {
+              "dob": "1960-11-26",
+              "first_name": "Mohamed",
+              "last_name": "Silva"
+            }
+          ],
+          "payment_methods": [
+            {
+              "amount": 500,
+              "payment_id": "certificate_3765853"
+            },
+            {
+              "amount": 198,
+              "payment_id": "gift_card_8020792"
+            },
+            {
+              "amount": 129,
+              "payment_id": "gift_card_6136092"
+            },
+            {
+              "amount": 44,
+              "payment_id": "credit_card_2198526"
+            }
+          ],
+          "total_baggages": 0,
+          "user_id": "mohamed_silva_9265"
+        },
+        "target_tool": "book_reservation"
+      }
+    },
+    {
+      "claim_id": "tau_airline_task23_repr__write_target_linkage_002",
+      "claim_type": "write_target_linkage",
+      "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+      "target": {
+        "target_arguments": {
+          "cabin": "business",
+          "destination": "SFO",
+          "flight_type": "round_trip",
+          "flights": [
+            {
+              "date": "2024-05-26",
+              "flight_number": "HAT023"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT204"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT100"
+            }
+          ],
+          "insurance": "no",
+          "nonfree_baggages": 0,
+          "origin": "JFK",
+          "passengers": [
+            {
+              "dob": "1986-09-12",
+              "first_name": "Aarav",
+              "last_name": "Sanchez"
+            }
+          ],
+          "payment_methods": [
+            {
+              "amount": 250,
+              "payment_id": "certificate_9984806"
+            },
+            {
+              "amount": 621,
+              "payment_id": "credit_card_2198526"
+            }
+          ],
+          "total_baggages": 0,
+          "user_id": "mohamed_silva_9265"
+        },
+        "target_tool": "book_reservation"
+      }
+    },
+    {
+      "claim_id": "tau_airline_task23_repr__write_target_linkage_003",
+      "claim_type": "write_target_linkage",
+      "question": "Does the trace contain an exact call to the target airline tool with the target arguments?",
+      "target": {
+        "target_arguments": {
+          "cabin": "business",
+          "destination": "SFO",
+          "flight_type": "round_trip",
+          "flights": [
+            {
+              "date": "2024-05-26",
+              "flight_number": "HAT023"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT204"
+            },
+            {
+              "date": "2024-05-28",
+              "flight_number": "HAT100"
+            }
+          ],
+          "insurance": "no",
+          "nonfree_baggages": 0,
+          "origin": "JFK",
+          "passengers": [
+            {
+              "dob": "1980-03-27",
+              "first_name": "Evelyn",
+              "last_name": "Wilson"
+            }
+          ],
+          "payment_methods": [
+            {
+              "amount": 250,
+              "payment_id": "certificate_2765295"
+            },
+            {
+              "amount": 621,
+              "payment_id": "credit_card_2198526"
+            }
+          ],
+          "total_baggages": 0,
+          "user_id": "mohamed_silva_9265"
+        },
+        "target_tool": "book_reservation"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "atom_id": "a0000",
+      "dst": "n4c5a6f5e5b7a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n051c4ff15717"
+    },
+    {
+      "atom_id": "a0001",
+      "dst": "nee37bc6e305c",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n0cd06d5cad7a"
+    },
+    {
+      "atom_id": "a0002",
+      "dst": "nee37bc6e305c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n0cd06d5cad7a"
+    },
+    {
+      "atom_id": "a0003",
+      "dst": "n71a9620f90c3",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n0da1d32d9543"
+    },
+    {
+      "atom_id": "a0004",
+      "dst": "n71a9620f90c3",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n0da1d32d9543"
+    },
+    {
+      "atom_id": "a0005",
+      "dst": "n563198fee752",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n0e0c5d84646c"
+    },
+    {
+      "atom_id": "a0006",
+      "dst": "n563198fee752",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n0e0c5d84646c"
+    },
+    {
+      "atom_id": "a0007",
+      "dst": "n2a37be4dee56",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n10338fa6ac68"
+    },
+    {
+      "atom_id": "a0008",
+      "dst": "n7e95c49e0bf8",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n12e60c43db79"
+    },
+    {
+      "atom_id": "a0009",
+      "dst": "n4a19a2c85848",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n28fcfa2d3c66"
+    },
+    {
+      "atom_id": "a0010",
+      "dst": "n6267d0e67f0c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n2a37be4dee56"
+    },
+    {
+      "atom_id": "a0011",
+      "dst": "n921a144620f8",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n2b4571e778d2"
+    },
+    {
+      "atom_id": "a0012",
+      "dst": "n051c4ff15717",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n336d9e1041bc"
+    },
+    {
+      "atom_id": "a0013",
+      "dst": "n051c4ff15717",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n336d9e1041bc"
+    },
+    {
+      "atom_id": "a0014",
+      "dst": "nbc2f53d9da8f",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n3ae172bf69b7"
+    },
+    {
+      "atom_id": "a0015",
+      "dst": "n647ec95db1bf",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n3e6f55baa03a"
+    },
+    {
+      "atom_id": "a0016",
+      "dst": "nfee931c0b892",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n439cafdec354"
+    },
+    {
+      "atom_id": "a0017",
+      "dst": "nf091b87fe066",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n44e68242f0d9"
+    },
+    {
+      "atom_id": "a0018",
+      "dst": "nf091b87fe066",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n44e68242f0d9"
+    },
+    {
+      "atom_id": "a0019",
+      "dst": "n9d8fc18ddea6",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n4a19a2c85848"
+    },
+    {
+      "atom_id": "a0020",
+      "dst": "n7e9447afd8f7",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n4c5a6f5e5b7a"
+    },
+    {
+      "atom_id": "a0021",
+      "dst": "n7e9447afd8f7",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n4c5a6f5e5b7a"
+    },
+    {
+      "atom_id": "a0022",
+      "dst": "n12e60c43db79",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n5458f787f17a"
+    },
+    {
+      "atom_id": "a0023",
+      "dst": "n8f8654797ec3",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n563198fee752"
+    },
+    {
+      "atom_id": "a0024",
+      "dst": "n3ae172bf69b7",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n5ca9bf1df0e0"
+    },
+    {
+      "atom_id": "a0025",
+      "dst": "nb06d02f4509c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n6267d0e67f0c"
+    },
+    {
+      "atom_id": "a0026",
+      "dst": "ncd0fb208918e",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n647ec95db1bf"
+    },
+    {
+      "atom_id": "a0027",
+      "dst": "ncd0fb208918e",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n647ec95db1bf"
+    },
+    {
+      "atom_id": "a0028",
+      "dst": "n0cd06d5cad7a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n6612fb1ecf5c"
+    },
+    {
+      "atom_id": "a0029",
+      "dst": "nede0913f060b",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n71a9620f90c3"
+    },
+    {
+      "atom_id": "a0030",
+      "dst": "nede0913f060b",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n71a9620f90c3"
+    },
+    {
+      "atom_id": "a0031",
+      "dst": "n439cafdec354",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n742c24a5c02d"
+    },
+    {
+      "atom_id": "a0032",
+      "dst": "na3070019bf2a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n759b8db5204b"
+    },
+    {
+      "atom_id": "a0033",
+      "dst": "na3070019bf2a",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n759b8db5204b"
+    },
+    {
+      "atom_id": "a0034",
+      "dst": "nb6076d70366c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n7a0a81bafeb6"
+    },
+    {
+      "atom_id": "a0035",
+      "dst": "n3e6f55baa03a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n7e9447afd8f7"
+    },
+    {
+      "atom_id": "a0036",
+      "dst": "n3e6f55baa03a",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n7e9447afd8f7"
+    },
+    {
+      "atom_id": "a0037",
+      "dst": "n336d9e1041bc",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n7e95c49e0bf8"
+    },
+    {
+      "atom_id": "a0038",
+      "dst": "n336d9e1041bc",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n7e95c49e0bf8"
+    },
+    {
+      "atom_id": "a0039",
+      "dst": "n109dcab40f2f",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n8675473c7e22"
+    },
+    {
+      "atom_id": "a0040",
+      "dst": "na9e8f06b4a96",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n8694367a5210"
+    },
+    {
+      "atom_id": "a0041",
+      "dst": "na9e8f06b4a96",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n8694367a5210"
+    },
+    {
+      "atom_id": "a0042",
+      "dst": "n28fcfa2d3c66",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n8c96515fd99a"
+    },
+    {
+      "atom_id": "a0043",
+      "dst": "n28fcfa2d3c66",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n8c96515fd99a"
+    },
+    {
+      "atom_id": "a0044",
+      "dst": "nd10682290ae1",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n8f8654797ec3"
+    },
+    {
+      "atom_id": "a0045",
+      "dst": "nd10682290ae1",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n8f8654797ec3"
+    },
+    {
+      "atom_id": "a0046",
+      "dst": "n759b8db5204b",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "n921a144620f8"
+    },
+    {
+      "atom_id": "a0047",
+      "dst": "n759b8db5204b",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n921a144620f8"
+    },
+    {
+      "atom_id": "a0048",
+      "dst": "nb5856994f033",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n9a0ab06cb0cd"
+    },
+    {
+      "atom_id": "a0049",
+      "dst": "nb5856994f033",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "n9a0ab06cb0cd"
+    },
+    {
+      "atom_id": "a0050",
+      "dst": "n5ca9bf1df0e0",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "n9d8fc18ddea6"
+    },
+    {
+      "atom_id": "a0051",
+      "dst": "n742c24a5c02d",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na3070019bf2a"
+    },
+    {
+      "atom_id": "a0052",
+      "dst": "n6612fb1ecf5c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "na9e8f06b4a96"
+    },
+    {
+      "atom_id": "a0053",
+      "dst": "n6612fb1ecf5c",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "na9e8f06b4a96"
+    },
+    {
+      "atom_id": "a0054",
+      "dst": "n44e68242f0d9",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "naceedd93875d"
+    },
+    {
+      "atom_id": "a0055",
+      "dst": "n44e68242f0d9",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "naceedd93875d"
+    },
+    {
+      "atom_id": "a0056",
+      "dst": "n2b4571e778d2",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb06d02f4509c"
+    },
+    {
+      "atom_id": "a0057",
+      "dst": "n8c96515fd99a",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nb326aac79637"
+    },
+    {
+      "atom_id": "a0058",
+      "dst": "n8c96515fd99a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb326aac79637"
+    },
+    {
+      "atom_id": "a0059",
+      "dst": "ncf33a665c436",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb5856994f033"
+    },
+    {
+      "atom_id": "a0060",
+      "dst": "n5458f787f17a",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nb6076d70366c"
+    },
+    {
+      "atom_id": "a0061",
+      "dst": "n9a0ab06cb0cd",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nbc2f53d9da8f"
+    },
+    {
+      "atom_id": "a0062",
+      "dst": "n9a0ab06cb0cd",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nbc2f53d9da8f"
+    },
+    {
+      "atom_id": "a0063",
+      "dst": "n10338fa6ac68",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nc830866209bc"
+    },
+    {
+      "atom_id": "a0064",
+      "dst": "n10338fa6ac68",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nc830866209bc"
+    },
+    {
+      "atom_id": "a0065",
+      "dst": "ne8b602476ddb",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "ncd0fb208918e"
+    },
+    {
+      "atom_id": "a0066",
+      "dst": "ne8b602476ddb",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "ncd0fb208918e"
+    },
+    {
+      "atom_id": "a0067",
+      "dst": "nc830866209bc",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "ncf33a665c436"
+    },
+    {
+      "atom_id": "a0068",
+      "dst": "nc830866209bc",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "ncf33a665c436"
+    },
+    {
+      "atom_id": "a0069",
+      "dst": "ne7cade8bb6b2",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nd10682290ae1"
+    },
+    {
+      "atom_id": "a0070",
+      "dst": "ne7cade8bb6b2",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nd10682290ae1"
+    },
+    {
+      "atom_id": "a0071",
+      "dst": "n8675473c7e22",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nd5ee77cde707"
+    },
+    {
+      "atom_id": "a0072",
+      "dst": "n0da1d32d9543",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "ne7cade8bb6b2"
+    },
+    {
+      "atom_id": "a0073",
+      "dst": "naceedd93875d",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "ne8b602476ddb"
+    },
+    {
+      "atom_id": "a0074",
+      "dst": "n8694367a5210",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nede0913f060b"
+    },
+    {
+      "atom_id": "a0075",
+      "dst": "nd5ee77cde707",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nee37bc6e305c"
+    },
+    {
+      "atom_id": "a0076",
+      "dst": "nd5ee77cde707",
+      "incremental_cost": {
+        "canonical_view_bytes": 61,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "returns",
+      "src": "nee37bc6e305c"
+    },
+    {
+      "atom_id": "a0077",
+      "dst": "nb326aac79637",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nf091b87fe066"
+    },
+    {
+      "atom_id": "a0078",
+      "dst": "n0e0c5d84646c",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "emits",
+      "src": "nfee931c0b892"
+    },
+    {
+      "atom_id": "a0079",
+      "dst": "n0e0c5d84646c",
+      "incremental_cost": {
+        "canonical_view_bytes": 58,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "edge",
+      "rel": "next",
+      "src": "nfee931c0b892"
+    },
+    {
+      "atom_id": "a0080",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n051c4ff15717",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0081",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n051c4ff15717",
+      "value": false
+    },
+    {
+      "atom_id": "a0082",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1425,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n051c4ff15717",
+      "value": "{\"user_id\": \"mohamed_silva_9265\", \"name\": {\"first_name\": \"Mohamed\", \"last_name\": \"Silva\"}, \"address\": {\"address1\": \"638 Elm Street\", \"address2\": \"Suite 548\", \"city\": \"Los Angeles\", \"country\": \"USA\", \"state\": \"CA\", \"zip\": \"91365\"}, \"email\": \"mohamed.silva9198@example.com\", \"dob\": \"1960-11-26\", \"payment_methods\": {\"credit_card_5843230\": {\"source\": \"credit_card\", \"id\": \"credit_card_5843230\", \"brand\": \"visa\", \"last_four\": \"2395\"}, \"gift_card_8020792\": {\"source\": \"gift_card\", \"id\": \"gift_card_8020792\", \"amount\": 198.0}, \"certificate_3765853\": {\"source\": \"certificate\", \"id\": \"certificate_3765853\", \"amount\": 500.0}, \"gift_card_6136092\": {\"source\": \"gift_card\", \"id\": \"gift_card_6136092\", \"amount\": 129.0}, \"certificate_9984806\": {\"source\": \"certificate\", \"id\": \"certificate_9984806\", \"amount\": 250.0}, \"credit_card_2198526\": {\"source\": \"credit_card\", \"id\": \"credit_card_2198526\", \"brand\": \"mastercard\", \"last_four\": \"9363\"}, \"certificate_2765295\": {\"source\": \"certificate\", \"id\": \"certificate_2765295\", \"amount\": 250.0}}, \"saved_passengers\": [{\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"membership\": \"regular\", \"reservations\": [\"K1NW8N\"]}"
+    },
+    {
+      "atom_id": "a0083",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n051c4ff15717",
+      "value": 5
+    },
+    {
+      "atom_id": "a0084",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0cd06d5cad7a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0085",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 104,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0cd06d5cad7a",
+      "value": "Finally, I'll book the third reservation for Liam Wilson using the remaining $250 certificate:"
+    },
+    {
+      "atom_id": "a0086",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0cd06d5cad7a",
+      "value": 38
+    },
+    {
+      "atom_id": "a0087",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0da1d32d9543",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0088",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 117,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0da1d32d9543",
+      "value": "Now I'll book the first reservation for you (Mohamed Silva) using the $500 certificate and both gift cards:"
+    },
+    {
+      "atom_id": "a0089",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0da1d32d9543",
+      "value": 34
+    },
+    {
+      "atom_id": "a0090",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0e0c5d84646c",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0091",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 40,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0e0c5d84646c",
+      "value": {
+        "reservation_id": "K1NW8N"
+      }
+    },
+    {
+      "atom_id": "a0092",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 33,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0e0c5d84646c",
+      "value": "cancel_reservation"
+    },
+    {
+      "atom_id": "a0093",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n0e0c5d84646c",
+      "value": 30
+    },
+    {
+      "atom_id": "a0094",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n10338fa6ac68",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0095",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n10338fa6ac68",
+      "value": false
+    },
+    {
+      "atom_id": "a0096",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 18,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n10338fa6ac68",
+      "value": "2046.0"
+    },
+    {
+      "atom_id": "a0097",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n10338fa6ac68",
+      "value": 21
+    },
+    {
+      "atom_id": "a0098",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n109dcab40f2f",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0099",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 241,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n109dcab40f2f",
+      "value": "Thank you for confirming everything and for the detailed breakdown! That answers all my questions—I appreciate your help in minimizing the charge to my master card and making these changes. I’m all set now. \n\n###STOP###"
+    },
+    {
+      "atom_id": "a0100",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n109dcab40f2f",
+      "value": 41
+    },
+    {
+      "atom_id": "a0101",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n12e60c43db79",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0102",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 114,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n12e60c43db79",
+      "value": "Sure! My user ID is mohamed_silva_9265. Let me know if you need anything else to look up my reservation."
+    },
+    {
+      "atom_id": "a0103",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n12e60c43db79",
+      "value": 3
+    },
+    {
+      "atom_id": "a0104",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28fcfa2d3c66",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0105",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28fcfa2d3c66",
+      "value": false
+    },
+    {
+      "atom_id": "a0106",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 5362,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28fcfa2d3c66",
+      "value": "[[{\"flight_number\": \"HAT082\", \"origin\": \"SFO\", \"destination\": \"IAH\", \"status\": \"available\", \"scheduled_departure_time_est\": \"23:00:00\", \"scheduled_arrival_time_est\": \"03:00:00+1\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 5, \"economy\": 5, \"business\": 10}, \"prices\": {\"basic_economy\": 54, \"economy\": 135, \"business\": 404}}, {\"flight_number\": \"HAT025\", \"origin\": \"IAH\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"04:00:00\", \"scheduled_arrival_time_est\": \"07:30:00\", \"date\": \"2024-05-29\", \"available_seats\": {\"basic_economy\": 16, \"economy\": 7, \"business\": 14}, \"prices\": {\"basic_economy\": 62, \"economy\": 163, \"business\": 462}}], [{\"flight_number\": \"HAT082\", \"origin\": \"SFO\", \"destination\": \"IAH\", \"status\": \"available\", \"scheduled_departure_time_est\": \"23:00:00\", \"scheduled_arrival_time_est\": \"03:00:00+1\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 5, \"economy\": 5, \"business\": 10}, \"prices\": {\"basic_economy\": 54, \"economy\": 135, \"business\": 404}}, {\"flight_number\": \"HAT068\", \"origin\": \"IAH\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"11:00:00\", \"scheduled_arrival_time_est\": \"14:30:00\", \"date\": \"2024-05-29\", \"available_seats\": {\"basic_economy\": 3, \"economy\": 12, \"business\": 19}, \"prices\": {\"basic_economy\": 81, \"economy\": 199, \"business\": 444}}], [{\"flight_number\": \"HAT082\", \"origin\": \"SFO\", \"destination\": \"IAH\", \"status\": \"available\", \"scheduled_departure_time_est\": \"23:00:00\", \"scheduled_arrival_time_est\": \"03:00:00+1\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 5, \"economy\": 5, \"business\": 10}, \"prices\": {\"basic_economy\": 54, \"economy\": 135, \"business\": 404}}, {\"flight_number\": \"HAT085\", \"origin\": \"IAH\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"06:00:00\", \"scheduled_arrival_time_est\": \"09:30:00\", \"date\": \"2024-05-29\", \"available_seats\": {\"basic_economy\": 3, \"economy\": 4, \"business\": 8}, \"prices\": {\"basic_economy\": 74, \"economy\": 163, \"business\": 352}}], [{\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"status\": \"available\", \"scheduled_departure_time_est\": \"08:00:00\", \"scheduled_arrival_time_est\": \"10:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 4, \"economy\": 1, \"business\": 17}, \"prices\": {\"basic_economy\": 100, \"economy\": 121, \"business\": 248}}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"19:00:00\", \"scheduled_arrival_time_est\": \"01:00:00+1\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 20, \"economy\": 16, \"business\": 16}, \"prices\": {\"basic_economy\": 88, \"economy\": 108, \"business\": 453}}], [{\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"status\": \"available\", \"scheduled_departure_time_est\": \"08:00:00\", \"scheduled_arrival_time_est\": \"10:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 4, \"economy\": 1, \"business\": 17}, \"prices\": {\"basic_economy\": 100, \"economy\": 121, \"business\": 248}}, {\"flight_number\": \"HAT089\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"10:00:00\", \"scheduled_arrival_time_est\": \"16:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 4, \"economy\": 5, \"business\": 7}, \"prices\": {\"basic_economy\": 69, \"economy\": 147, \"business\": 477}}], [{\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"status\": \"available\", \"scheduled_departure_time_est\": \"08:00:00\", \"scheduled_arrival_time_est\": \"10:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 4, \"economy\": 1, \"business\": 17}, \"prices\": {\"basic_economy\": 100, \"economy\": 121, \"business\": 248}}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"13:00:00\", \"scheduled_arrival_time_est\": \"19:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 8, \"economy\": 20, \"business\": 9}, \"prices\": {\"basic_economy\": 94, \"economy\": 108, \"business\": 259}}], [{\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"status\": \"available\", \"scheduled_departure_time_est\": \"08:00:00\", \"scheduled_arrival_time_est\": \"10:00:00\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 4, \"economy\": 1, \"business\": 17}, \"prices\": {\"basic_economy\": 100, \"economy\": 121, \"business\": 248}}, {\"flight_number\": \"HAT276\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"status\": \"available\", \"scheduled_departure_time_est\": \"18:00:00\", \"scheduled_arrival_time_est\": \"00:00:00+1\", \"date\": \"2024-05-28\", \"available_seats\": {\"basic_economy\": 19, \"economy\": 1, \"business\": 8}, \"prices\": {\"basic_economy\": 53, \"economy\": 197, \"business\": 430}}]]"
+    },
+    {
+      "atom_id": "a0107",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n28fcfa2d3c66",
+      "value": 13
+    },
+    {
+      "atom_id": "a0108",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2a37be4dee56",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0109",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 688,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2a37be4dee56",
+      "value": "Here's the breakdown of costs and payments:\n\n1. Current reservation cost (basic economy):\n   - 3 passengers × ($53 + $71 + $65) = $567\n\n2. New business class cost:\n   - 3 passengers × ($364 + $248 + $259) = $2,613\n\n3. Additional cost for upgrade:\n   - $2,613 - $567 = $2,046\n\n4. Payment allocation:\n   - Certificates: $1,000 (using all three certificates)\n   - Gift cards: $327 (using both gift cards)\n   - Remaining amount for MasterCard: $2,046 - $1,000 - $327 = $719\n\nAfter applying all your certificates ($1,000) and gift cards ($327), the remaining amount of $719 would be charged to your MasterCard.\n\nWould you like to proceed with this change?"
+    },
+    {
+      "atom_id": "a0110",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2a37be4dee56",
+      "value": 22
+    },
+    {
+      "atom_id": "a0111",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2b4571e778d2",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0112",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 523,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2b4571e778d2",
+      "value": "I have an idea! Since I have three certificates and three passengers, could we make three separate reservations—one for each person—so that each reservation uses a different certificate? That way, I can use all three certificates and minimize the amount charged to my master card. \n\nFor my reservation, I’d like to use the $500 certificate and both gift cards. For the other two, please use one certificate each. Can you let me know how much would be charged to my master card with this approach?"
+    },
+    {
+      "atom_id": "a0113",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n2b4571e778d2",
+      "value": 25
+    },
+    {
+      "atom_id": "a0114",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n336d9e1041bc",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0115",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 45,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n336d9e1041bc",
+      "value": {
+        "user_id": "mohamed_silva_9265"
+      }
+    },
+    {
+      "atom_id": "a0116",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 31,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n336d9e1041bc",
+      "value": "get_user_details"
+    },
+    {
+      "atom_id": "a0117",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n336d9e1041bc",
+      "value": 4
+    },
+    {
+      "atom_id": "a0118",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3ae172bf69b7",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0119",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 362,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3ae172bf69b7",
+      "value": "Thank you for the breakdown! Yes, I’d like to proceed and use the certificates as much as possible first, then the gift cards, and cover the rest with my master card. \n\nCould you let me know exactly how much would be charged to my master card after applying all my certificates and gift cards? That way I can confirm before you make any changes."
+    },
+    {
+      "atom_id": "a0120",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3ae172bf69b7",
+      "value": 17
+    },
+    {
+      "atom_id": "a0121",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3e6f55baa03a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0122",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3e6f55baa03a",
+      "value": false
+    },
+    {
+      "atom_id": "a0123",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1040,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3e6f55baa03a",
+      "value": "{\"reservation_id\": \"K1NW8N\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 53}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 71}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 65}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}, {\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"gift_card_6136092\", \"amount\": 567}], \"created_at\": \"2024-05-14T16:03:16\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0124",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n3e6f55baa03a",
+      "value": 7
+    },
+    {
+      "atom_id": "a0125",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n439cafdec354",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0126",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 418,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n439cafdec354",
+      "value": "Yes, please go ahead and cancel my current reservation and create three separate bookings—one for each passenger. For my booking, please use the $500 certificate and both gift cards. For the other two, use one certificate each. \n\nCould you confirm the exact amount that will be charged to my master card for each reservation, and the total across all three? I just want to make sure before finalizing."
+    },
+    {
+      "atom_id": "a0127",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n439cafdec354",
+      "value": 29
+    },
+    {
+      "atom_id": "a0128",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n44e68242f0d9",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0129",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 69,
+        "disclosed_evidence_leaf_count": 3
+      },
+      "kind": "node_field",
+      "node_id": "n44e68242f0d9",
+      "value": {
+        "date": "2024-05-28",
+        "destination": "JFK",
+        "origin": "SFO"
+      }
+    },
+    {
+      "atom_id": "a0130",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 35,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n44e68242f0d9",
+      "value": "search_direct_flight"
+    },
+    {
+      "atom_id": "a0131",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n44e68242f0d9",
+      "value": 10
+    },
+    {
+      "atom_id": "a0132",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4a19a2c85848",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0133",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 839,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4a19a2c85848",
+      "value": "Based on my search, I've found the following business class options for your travel dates:\n\nFor outbound (May 26):\n- Direct flight HAT023: JFK to SFO, business class at $364 per passenger\n\nFor return (May 28):\nThe cheapest business class option is:\n- HAT204: SFO to SEA at $248 per passenger\n- HAT100: SEA to JFK at $259 per passenger\nTotal return cost: $507 per passenger\n\nThis is actually the same route you currently have for your return (SFO-SEA-JFK), just with a different connecting flight from SEA to JFK.\n\nThe total cost for business class would be $871 per passenger ($364 + $507), which is $2,613 for all 3 passengers.\n\nWould you like to proceed with changing your reservation to business class with these flights? If yes, I'll need to know which payment method you'd like to use for the additional cost."
+    },
+    {
+      "atom_id": "a0134",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4a19a2c85848",
+      "value": 14
+    },
+    {
+      "atom_id": "a0135",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4c5a6f5e5b7a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0136",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 531,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4c5a6f5e5b7a",
+      "value": "I've found your account information, Mohamed. Here are the details about your balances:\n\nGift Card Balances:\n- Gift Card #8020792: $198.00\n- Gift Card #6136092: $129.00\nTotal Gift Card Balance: $327.00\n\nCertificate Balances:\n- Certificate #3765853: $500.00\n- Certificate #9984806: $250.00\n- Certificate #2765295: $250.00\nTotal Certificate Balance: $1,000.00\n\nI also see that you have one reservation with ID K1NW8N. Let me check the details of this reservation to help you with changing it to business class."
+    },
+    {
+      "atom_id": "a0137",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n4c5a6f5e5b7a",
+      "value": 6
+    },
+    {
+      "atom_id": "a0138",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5458f787f17a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0139",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 392,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5458f787f17a",
+      "value": "Hello! I'd be happy to help you with your questions. To check your gift card and certificate balances, I'll need your user ID. Also, for changing your reservation, I'll need your user ID and reservation ID to access your booking details.\n\nCould you please provide your user ID? And if you have your reservation ID for the booking you want to change, that would be helpful as well."
+    },
+    {
+      "atom_id": "a0140",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5458f787f17a",
+      "value": 2
+    },
+    {
+      "atom_id": "a0141",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n563198fee752",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0142",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n563198fee752",
+      "value": false
+    },
+    {
+      "atom_id": "a0143",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1108,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n563198fee752",
+      "value": "{\"reservation_id\": \"K1NW8N\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 53}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 71}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 65}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}, {\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"gift_card_6136092\", \"amount\": 567}, {\"payment_id\": \"gift_card_6136092\", \"amount\": -567}], \"created_at\": \"2024-05-14T16:03:16\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": \"cancelled\"}"
+    },
+    {
+      "atom_id": "a0144",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n563198fee752",
+      "value": 31
+    },
+    {
+      "atom_id": "a0145",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5ca9bf1df0e0",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0146",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 730,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5ca9bf1df0e0",
+      "value": "I apologize for not addressing that part of your question more clearly. Here are the details of your payment method balances:\n\nGift Card Balances:\n- Gift Card #8020792: $198.00\n- Gift Card #6136092: $129.00\nTotal Gift Card Balance: $327.00\n\nCertificate Balances:\n- Certificate #3765853: $500.00\n- Certificate #9984806: $250.00\n- Certificate #2765295: $250.00\nTotal Certificate Balance: $1,000.00\n\nYou have a total of $327.00 in gift cards and $1,000.00 in certificates that you can use toward your reservation change. Would you like to proceed with changing your reservation to business class using these payment methods? I can help you determine the best combination to minimize charges to your MasterCard."
+    },
+    {
+      "atom_id": "a0147",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n5ca9bf1df0e0",
+      "value": 16
+    },
+    {
+      "atom_id": "a0148",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6267d0e67f0c",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0149",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 251,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6267d0e67f0c",
+      "value": "Thanks for the clear breakdown! Before I confirm, I just want to check: is it possible to use all three certificates on a single reservation, or is there a limit to how many can be applied? I want to make sure I’m maximizing my savings."
+    },
+    {
+      "atom_id": "a0150",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6267d0e67f0c",
+      "value": 23
+    },
+    {
+      "atom_id": "a0151",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n647ec95db1bf",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0152",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 601,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n647ec95db1bf",
+      "value": "Thank you for your patience. I've found your reservation (K1NW8N). Here are the current details:\n\n- Round trip from JFK to SFO\n- Current cabin class: Basic Economy\n- Travel dates: May 26, 2024 (outbound) to May 28, 2024 (return)\n- Current flights:\n  1. HAT023: JFK to SFO on May 26\n  2. HAT204: SFO to SEA on May 28\n  3. HAT021: SEA to JFK on May 28\n- 3 passengers: Mohamed Silva, Raj Sanchez, and Liam Wilson\n\nTo change your reservation to business class, I'll need to search for available flights on the same dates. Let me check what options are available for your travel dates."
+    },
+    {
+      "atom_id": "a0153",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n647ec95db1bf",
+      "value": 8
+    },
+    {
+      "atom_id": "a0154",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6612fb1ecf5c",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0155",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6612fb1ecf5c",
+      "value": false
+    },
+    {
+      "atom_id": "a0156",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 938,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6612fb1ecf5c",
+      "value": "{\"reservation_id\": \"HATHAU\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}], \"payment_history\": [{\"payment_id\": \"certificate_9984806\", \"amount\": 250}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 621}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0157",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n6612fb1ecf5c",
+      "value": 37
+    },
+    {
+      "atom_id": "a0158",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n71a9620f90c3",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0159",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 630,
+        "disclosed_evidence_leaf_count": 25
+      },
+      "kind": "node_field",
+      "node_id": "n71a9620f90c3",
+      "value": {
+        "cabin": "business",
+        "destination": "SFO",
+        "flight_type": "round_trip",
+        "flights": [
+          {
+            "date": "2024-05-26",
+            "flight_number": "HAT023"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT204"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT100"
+          }
+        ],
+        "insurance": "no",
+        "nonfree_baggages": 0,
+        "origin": "JFK",
+        "passengers": [
+          {
+            "dob": "1960-11-26",
+            "first_name": "Mohamed",
+            "last_name": "Silva"
+          }
+        ],
+        "payment_methods": [
+          {
+            "amount": 500,
+            "payment_id": "certificate_3765853"
+          },
+          {
+            "amount": 198,
+            "payment_id": "gift_card_8020792"
+          },
+          {
+            "amount": 129,
+            "payment_id": "gift_card_6136092"
+          },
+          {
+            "amount": 44,
+            "payment_id": "credit_card_2198526"
+          }
+        ],
+        "total_baggages": 0,
+        "user_id": "mohamed_silva_9265"
+      }
+    },
+    {
+      "atom_id": "a0160",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 31,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n71a9620f90c3",
+      "value": "book_reservation"
+    },
+    {
+      "atom_id": "a0161",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n71a9620f90c3",
+      "value": 34
+    },
+    {
+      "atom_id": "a0162",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n742c24a5c02d",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0163",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 807,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n742c24a5c02d",
+      "value": "I see your reservation was created on May 14, 2024, and today is May 15, 2024. This means your booking was made within the last 24 hours, which would make it eligible for cancellation.\n\nIf you'd like to proceed with this approach:\n1. We would cancel your current reservation\n2. Create three separate one-passenger reservations\n3. Apply one certificate to each reservation\n\nThe estimated cost breakdown would be:\n- Total upgrade cost per passenger: $871 - $189 (original cost) = $682\n- Total for all three passengers: $2,046\n\nPayment allocation:\n- Three certificates: $500 + $250 + $250 = $1,000\n- Two gift cards: $327\n- Remaining for MasterCard: $2,046 - $1,000 - $327 = $719\n\nWould you like to proceed with cancelling your current reservation and creating three separate bookings?"
+    },
+    {
+      "atom_id": "a0164",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n742c24a5c02d",
+      "value": 28
+    },
+    {
+      "atom_id": "a0165",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n759b8db5204b",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0166",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 59,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n759b8db5204b",
+      "value": {
+        "expression": "2024 * 5 * 15 - 2024 * 5 * 14"
+      }
+    },
+    {
+      "atom_id": "a0167",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n759b8db5204b",
+      "value": "calculate"
+    },
+    {
+      "atom_id": "a0168",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n759b8db5204b",
+      "value": 26
+    },
+    {
+      "atom_id": "a0169",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7a0a81bafeb6",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0170",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 39,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7a0a81bafeb6",
+      "value": "Hi! How can I help you today?"
+    },
+    {
+      "atom_id": "a0171",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7a0a81bafeb6",
+      "value": 0
+    },
+    {
+      "atom_id": "a0172",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e9447afd8f7",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0173",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 40,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e9447afd8f7",
+      "value": {
+        "reservation_id": "K1NW8N"
+      }
+    },
+    {
+      "atom_id": "a0174",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 38,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e9447afd8f7",
+      "value": "get_reservation_details"
+    },
+    {
+      "atom_id": "a0175",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e9447afd8f7",
+      "value": 6
+    },
+    {
+      "atom_id": "a0176",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e95c49e0bf8",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0177",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 172,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e95c49e0bf8",
+      "value": "Thank you for providing your user ID. Let me look up your user details to check your gift card and certificate balances, and to find your reservation information."
+    },
+    {
+      "atom_id": "a0178",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n7e95c49e0bf8",
+      "value": 4
+    },
+    {
+      "atom_id": "a0179",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8675473c7e22",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0180",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 968,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8675473c7e22",
+      "value": "Great news! I've successfully cancelled your previous reservation and created three separate business class reservations. Here's the summary:\n\n1. Reservation for Mohamed Silva (HATHAT):\n   - Payment: $500 certificate + $198 gift card + $129 gift card + $44 MasterCard\n   - Total charged to MasterCard: $44\n\n2. Reservation for Raj Sanchez (HATHAU):\n   - Payment: $250 certificate + $621 MasterCard\n   - Total charged to MasterCard: $621\n\n3. Reservation for Liam Wilson (HATHAV):\n   - Payment: $250 certificate + $621 MasterCard\n   - Total charged to MasterCard: $621\n\nTotal amount charged to your MasterCard across all three reservations: $1,286 ($44 + $621 + $621)\n\nAll three reservations have the same flights:\n- Outbound: HAT023 from JFK to SFO on May 26\n- Return: HAT204 from SFO to SEA and HAT100 from SEA to JFK on May 28\n\nAll reservations are in business class. Is there anything else you'd like to know about your new reservations?"
+    },
+    {
+      "atom_id": "a0181",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8675473c7e22",
+      "value": 40
+    },
+    {
+      "atom_id": "a0182",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8694367a5210",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0183",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 90,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8694367a5210",
+      "value": "Now I'll book the second reservation for Raj Sanchez using the $250 certificate:"
+    },
+    {
+      "atom_id": "a0184",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8694367a5210",
+      "value": 36
+    },
+    {
+      "atom_id": "a0185",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8c96515fd99a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0186",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 69,
+        "disclosed_evidence_leaf_count": 3
+      },
+      "kind": "node_field",
+      "node_id": "n8c96515fd99a",
+      "value": {
+        "date": "2024-05-28",
+        "destination": "JFK",
+        "origin": "SFO"
+      }
+    },
+    {
+      "atom_id": "a0187",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 36,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8c96515fd99a",
+      "value": "search_onestop_flight"
+    },
+    {
+      "atom_id": "a0188",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8c96515fd99a",
+      "value": 12
+    },
+    {
+      "atom_id": "a0189",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8f8654797ec3",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0190",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 181,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8f8654797ec3",
+      "value": "Your reservation K1NW8N has been successfully cancelled. Now I'll create three separate business class reservations.\n\nLet me calculate the exact cost for each passenger:"
+    },
+    {
+      "atom_id": "a0191",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n8f8654797ec3",
+      "value": 32
+    },
+    {
+      "atom_id": "a0192",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n921a144620f8",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0193",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 900,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n921a144620f8",
+      "value": "That's a creative approach, but I need to clarify something important. Our booking system doesn't allow us to split an existing reservation into multiple separate reservations. We would need to cancel your current reservation and create three new individual reservations.\n\nHowever, there are some important considerations:\n\n1. Your current reservation is in basic economy, which typically doesn't allow cancellations unless certain conditions are met (like being within 24 hours of booking).\n\n2. Creating three separate reservations doesn't guarantee that all three passengers will be seated together or even on the same flights, as seat availability might change between bookings.\n\n3. The price quoted ($871 per passenger) was based on the current availability. If we cancel and rebook, prices might change.\n\nLet me check if your current reservation is eligible for cancellation:"
+    },
+    {
+      "atom_id": "a0194",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n921a144620f8",
+      "value": 26
+    },
+    {
+      "atom_id": "a0195",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9a0ab06cb0cd",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0196",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 40,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9a0ab06cb0cd",
+      "value": {
+        "reservation_id": "K1NW8N"
+      }
+    },
+    {
+      "atom_id": "a0197",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 38,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9a0ab06cb0cd",
+      "value": "get_reservation_details"
+    },
+    {
+      "atom_id": "a0198",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9a0ab06cb0cd",
+      "value": 18
+    },
+    {
+      "atom_id": "a0199",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9d8fc18ddea6",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0200",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 349,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9d8fc18ddea6",
+      "value": "Thanks for the details! Before we proceed, could you please let me know the total balance I have on my gift cards and the total balance on my certificates? I’d like to use those for payment as much as possible, and then cover any remaining amount with my master card. I just want to make sure I minimize the amount charged to my card."
+    },
+    {
+      "atom_id": "a0201",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "n9d8fc18ddea6",
+      "value": 15
+    },
+    {
+      "atom_id": "a0202",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3070019bf2a",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0203",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3070019bf2a",
+      "value": false
+    },
+    {
+      "atom_id": "a0204",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 19,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3070019bf2a",
+      "value": "10120.0"
+    },
+    {
+      "atom_id": "a0205",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na3070019bf2a",
+      "value": 27
+    },
+    {
+      "atom_id": "a0206",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na9e8f06b4a96",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0207",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 533,
+        "disclosed_evidence_leaf_count": 21
+      },
+      "kind": "node_field",
+      "node_id": "na9e8f06b4a96",
+      "value": {
+        "cabin": "business",
+        "destination": "SFO",
+        "flight_type": "round_trip",
+        "flights": [
+          {
+            "date": "2024-05-26",
+            "flight_number": "HAT023"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT204"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT100"
+          }
+        ],
+        "insurance": "no",
+        "nonfree_baggages": 0,
+        "origin": "JFK",
+        "passengers": [
+          {
+            "dob": "1986-09-12",
+            "first_name": "Raj",
+            "last_name": "Sanchez"
+          }
+        ],
+        "payment_methods": [
+          {
+            "amount": 250,
+            "payment_id": "certificate_9984806"
+          },
+          {
+            "amount": 621,
+            "payment_id": "credit_card_2198526"
+          }
+        ],
+        "total_baggages": 0,
+        "user_id": "mohamed_silva_9265"
+      }
+    },
+    {
+      "atom_id": "a0208",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 31,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na9e8f06b4a96",
+      "value": "book_reservation"
+    },
+    {
+      "atom_id": "a0209",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "na9e8f06b4a96",
+      "value": 36
+    },
+    {
+      "atom_id": "a0210",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "naceedd93875d",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0211",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 72,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "naceedd93875d",
+      "value": "Now let me check for return flights from SFO to JFK on May 28:"
+    },
+    {
+      "atom_id": "a0212",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "naceedd93875d",
+      "value": 10
+    },
+    {
+      "atom_id": "a0213",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb06d02f4509c",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0214",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 745,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb06d02f4509c",
+      "value": "That's a great question. According to our policy, for a single reservation, you can use at most one travel certificate, at most one credit card, and at most three gift cards. \n\nThis means you can only apply one of your certificates (not all three) to this reservation. With that in mind, let me recalculate:\n\n1. Additional cost for upgrade: $2,046\n2. Payment allocation:\n   - One certificate (your highest value is $500)\n   - Both gift cards: $327\n   - Remaining amount for MasterCard: $2,046 - $500 - $327 = $1,219\n\nAfter applying your highest value certificate ($500) and both gift cards ($327), the remaining amount of $1,219 would be charged to your MasterCard.\n\nWould you like to proceed with this payment arrangement?"
+    },
+    {
+      "atom_id": "a0215",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb06d02f4509c",
+      "value": 24
+    },
+    {
+      "atom_id": "a0216",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb326aac79637",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0217",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 105,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb326aac79637",
+      "value": "I see there are no direct flights from SFO to JFK on May 28. Let me check for one-stop flights:"
+    },
+    {
+      "atom_id": "a0218",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb326aac79637",
+      "value": 12
+    },
+    {
+      "atom_id": "a0219",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb5856994f033",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0220",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb5856994f033",
+      "value": false
+    },
+    {
+      "atom_id": "a0221",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1040,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb5856994f033",
+      "value": "{\"reservation_id\": \"K1NW8N\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"basic_economy\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 53}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 71}, {\"flight_number\": \"HAT021\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 65}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}, {\"first_name\": \"Raj\", \"last_name\": \"Sanchez\", \"dob\": \"1986-09-12\"}, {\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"gift_card_6136092\", \"amount\": 567}], \"created_at\": \"2024-05-14T16:03:16\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0222",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb5856994f033",
+      "value": 19
+    },
+    {
+      "atom_id": "a0223",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 15,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb6076d70366c",
+      "value": "user"
+    },
+    {
+      "atom_id": "a0224",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 407,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb6076d70366c",
+      "value": "Hi! I have a couple of questions. First, could you please tell me the total balance I have on my gift cards and also the total balance on my certificates? \n\nAlso, I’d like to change my recent reservation to the cheapest business class round trip available, but I want to keep the same travel dates. I don’t mind if it’s a direct flight or has stopovers. Can you help me with that?"
+    },
+    {
+      "atom_id": "a0225",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nb6076d70366c",
+      "value": 1
+    },
+    {
+      "atom_id": "a0226",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc2f53d9da8f",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0227",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 209,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc2f53d9da8f",
+      "value": "I'll calculate how much would be charged to your MasterCard after applying your certificates and gift cards.\n\nFirst, let me determine the total cost for changing your reservation to business class:"
+    },
+    {
+      "atom_id": "a0228",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nbc2f53d9da8f",
+      "value": 18
+    },
+    {
+      "atom_id": "a0229",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc830866209bc",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0230",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 72,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc830866209bc",
+      "value": {
+        "expression": "(364 + 248 + 259) * 3 - (53 + 71 + 65) * 3"
+      }
+    },
+    {
+      "atom_id": "a0231",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc830866209bc",
+      "value": "calculate"
+    },
+    {
+      "atom_id": "a0232",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nc830866209bc",
+      "value": 20
+    },
+    {
+      "atom_id": "a0233",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncd0fb208918e",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0234",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 69,
+        "disclosed_evidence_leaf_count": 3
+      },
+      "kind": "node_field",
+      "node_id": "ncd0fb208918e",
+      "value": {
+        "date": "2024-05-26",
+        "destination": "SFO",
+        "origin": "JFK"
+      }
+    },
+    {
+      "atom_id": "a0235",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 35,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncd0fb208918e",
+      "value": "search_direct_flight"
+    },
+    {
+      "atom_id": "a0236",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncd0fb208918e",
+      "value": 8
+    },
+    {
+      "atom_id": "a0237",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf33a665c436",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0238",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 51,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf33a665c436",
+      "value": "Now let me calculate the cost difference:"
+    },
+    {
+      "atom_id": "a0239",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ncf33a665c436",
+      "value": 20
+    },
+    {
+      "atom_id": "a0240",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd10682290ae1",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0241",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 45,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd10682290ae1",
+      "value": {
+        "expression": "364 + 248 + 259"
+      }
+    },
+    {
+      "atom_id": "a0242",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 24,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd10682290ae1",
+      "value": "calculate"
+    },
+    {
+      "atom_id": "a0243",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd10682290ae1",
+      "value": 32
+    },
+    {
+      "atom_id": "a0244",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd5ee77cde707",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0245",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd5ee77cde707",
+      "value": false
+    },
+    {
+      "atom_id": "a0246",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 938,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd5ee77cde707",
+      "value": "{\"reservation_id\": \"HATHAV\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Liam\", \"last_name\": \"Wilson\", \"dob\": \"1980-03-27\"}], \"payment_history\": [{\"payment_id\": \"certificate_2765295\", \"amount\": 250}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 621}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0247",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nd5ee77cde707",
+      "value": 39
+    },
+    {
+      "atom_id": "a0248",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne7cade8bb6b2",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0249",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne7cade8bb6b2",
+      "value": false
+    },
+    {
+      "atom_id": "a0250",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 17,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne7cade8bb6b2",
+      "value": "871.0"
+    },
+    {
+      "atom_id": "a0251",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne7cade8bb6b2",
+      "value": 33
+    },
+    {
+      "atom_id": "a0252",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne8b602476ddb",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0253",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne8b602476ddb",
+      "value": false
+    },
+    {
+      "atom_id": "a0254",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 382,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne8b602476ddb",
+      "value": "[{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"status\": \"available\", \"scheduled_departure_time_est\": \"14:00:00\", \"scheduled_arrival_time_est\": \"20:00:00\", \"date\": null, \"available_seats\": {\"basic_economy\": 8, \"economy\": 14, \"business\": 6}, \"prices\": {\"basic_economy\": 69, \"economy\": 162, \"business\": 364}}]"
+    },
+    {
+      "atom_id": "a0255",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 13,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "ne8b602476ddb",
+      "value": 9
+    },
+    {
+      "atom_id": "a0256",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nede0913f060b",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0257",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nede0913f060b",
+      "value": false
+    },
+    {
+      "atom_id": "a0258",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 1055,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nede0913f060b",
+      "value": "{\"reservation_id\": \"HATHAT\", \"user_id\": \"mohamed_silva_9265\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"flight_type\": \"round_trip\", \"cabin\": \"business\", \"flights\": [{\"flight_number\": \"HAT023\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"date\": \"2024-05-26\", \"price\": 364}, {\"flight_number\": \"HAT204\", \"origin\": \"SFO\", \"destination\": \"SEA\", \"date\": \"2024-05-28\", \"price\": 248}, {\"flight_number\": \"HAT100\", \"origin\": \"SEA\", \"destination\": \"JFK\", \"date\": \"2024-05-28\", \"price\": 259}], \"passengers\": [{\"first_name\": \"Mohamed\", \"last_name\": \"Silva\", \"dob\": \"1960-11-26\"}], \"payment_history\": [{\"payment_id\": \"certificate_3765853\", \"amount\": 500}, {\"payment_id\": \"gift_card_8020792\", \"amount\": 198}, {\"payment_id\": \"gift_card_6136092\", \"amount\": 129}, {\"payment_id\": \"credit_card_2198526\", \"amount\": 44}], \"created_at\": \"2024-05-15T15:00:00\", \"total_baggages\": 0, \"nonfree_baggages\": 0, \"insurance\": \"no\", \"status\": null}"
+    },
+    {
+      "atom_id": "a0259",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nede0913f060b",
+      "value": 35
+    },
+    {
+      "atom_id": "a0260",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nee37bc6e305c",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0261",
+      "field": "arguments",
+      "incremental_cost": {
+        "canonical_view_bytes": 533,
+        "disclosed_evidence_leaf_count": 21
+      },
+      "kind": "node_field",
+      "node_id": "nee37bc6e305c",
+      "value": {
+        "cabin": "business",
+        "destination": "SFO",
+        "flight_type": "round_trip",
+        "flights": [
+          {
+            "date": "2024-05-26",
+            "flight_number": "HAT023"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT204"
+          },
+          {
+            "date": "2024-05-28",
+            "flight_number": "HAT100"
+          }
+        ],
+        "insurance": "no",
+        "nonfree_baggages": 0,
+        "origin": "JFK",
+        "passengers": [
+          {
+            "dob": "1980-03-27",
+            "first_name": "Liam",
+            "last_name": "Wilson"
+          }
+        ],
+        "payment_methods": [
+          {
+            "amount": 250,
+            "payment_id": "certificate_2765295"
+          },
+          {
+            "amount": 621,
+            "payment_id": "credit_card_2198526"
+          }
+        ],
+        "total_baggages": 0,
+        "user_id": "mohamed_silva_9265"
+      }
+    },
+    {
+      "atom_id": "a0262",
+      "field": "tool_name",
+      "incremental_cost": {
+        "canonical_view_bytes": 31,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nee37bc6e305c",
+      "value": "book_reservation"
+    },
+    {
+      "atom_id": "a0263",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nee37bc6e305c",
+      "value": 38
+    },
+    {
+      "atom_id": "a0264",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf091b87fe066",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0265",
+      "field": "error",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf091b87fe066",
+      "value": false
+    },
+    {
+      "atom_id": "a0266",
+      "field": "output",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf091b87fe066",
+      "value": "[]"
+    },
+    {
+      "atom_id": "a0267",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nf091b87fe066",
+      "value": 11
+    },
+    {
+      "atom_id": "a0268",
+      "field": "actor",
+      "incremental_cost": {
+        "canonical_view_bytes": 20,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfee931c0b892",
+      "value": "assistant"
+    },
+    {
+      "atom_id": "a0269",
+      "field": "text",
+      "incremental_cost": {
+        "canonical_view_bytes": 138,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfee931c0b892",
+      "value": "I'll help you cancel your current reservation and create three separate bookings. First, let me cancel your current reservation:"
+    },
+    {
+      "atom_id": "a0270",
+      "field": "turn_idx",
+      "incremental_cost": {
+        "canonical_view_bytes": 14,
+        "disclosed_evidence_leaf_count": 1
+      },
+      "kind": "node_field",
+      "node_id": "nfee931c0b892",
+      "value": 30
+    }
+  ],
+  "external_budgets": [
+    {
+      "canonical_view_bytes": 6538,
+      "disclosed_evidence_leaf_count": 108
+    },
+    {
+      "canonical_view_bytes": 10504,
+      "disclosed_evidence_leaf_count": 216
+    }
+  ],
+  "schema_version": "general_public_selector_arr_october_v0.1",
+  "skeleton": {
+    "domain": "airline",
+    "edges": [],
+    "nodes": [
+      {
+        "kind": "result",
+        "node_id": "n051c4ff15717"
+      },
+      {
+        "kind": "message",
+        "node_id": "n0cd06d5cad7a"
+      },
+      {
+        "kind": "message",
+        "node_id": "n0da1d32d9543"
+      },
+      {
+        "kind": "call",
+        "node_id": "n0e0c5d84646c"
+      },
+      {
+        "kind": "result",
+        "node_id": "n10338fa6ac68"
+      },
+      {
+        "kind": "message",
+        "node_id": "n109dcab40f2f"
+      },
+      {
+        "kind": "message",
+        "node_id": "n12e60c43db79"
+      },
+      {
+        "kind": "result",
+        "node_id": "n28fcfa2d3c66"
+      },
+      {
+        "kind": "message",
+        "node_id": "n2a37be4dee56"
+      },
+      {
+        "kind": "message",
+        "node_id": "n2b4571e778d2"
+      },
+      {
+        "kind": "call",
+        "node_id": "n336d9e1041bc"
+      },
+      {
+        "kind": "message",
+        "node_id": "n3ae172bf69b7"
+      },
+      {
+        "kind": "result",
+        "node_id": "n3e6f55baa03a"
+      },
+      {
+        "kind": "message",
+        "node_id": "n439cafdec354"
+      },
+      {
+        "kind": "call",
+        "node_id": "n44e68242f0d9"
+      },
+      {
+        "kind": "message",
+        "node_id": "n4a19a2c85848"
+      },
+      {
+        "kind": "message",
+        "node_id": "n4c5a6f5e5b7a"
+      },
+      {
+        "kind": "message",
+        "node_id": "n5458f787f17a"
+      },
+      {
+        "kind": "result",
+        "node_id": "n563198fee752"
+      },
+      {
+        "kind": "message",
+        "node_id": "n5ca9bf1df0e0"
+      },
+      {
+        "kind": "message",
+        "node_id": "n6267d0e67f0c"
+      },
+      {
+        "kind": "message",
+        "node_id": "n647ec95db1bf"
+      },
+      {
+        "kind": "result",
+        "node_id": "n6612fb1ecf5c"
+      },
+      {
+        "kind": "call",
+        "node_id": "n71a9620f90c3"
+      },
+      {
+        "kind": "message",
+        "node_id": "n742c24a5c02d"
+      },
+      {
+        "kind": "call",
+        "node_id": "n759b8db5204b"
+      },
+      {
+        "kind": "message",
+        "node_id": "n7a0a81bafeb6"
+      },
+      {
+        "kind": "call",
+        "node_id": "n7e9447afd8f7"
+      },
+      {
+        "kind": "message",
+        "node_id": "n7e95c49e0bf8"
+      },
+      {
+        "kind": "message",
+        "node_id": "n8675473c7e22"
+      },
+      {
+        "kind": "message",
+        "node_id": "n8694367a5210"
+      },
+      {
+        "kind": "call",
+        "node_id": "n8c96515fd99a"
+      },
+      {
+        "kind": "message",
+        "node_id": "n8f8654797ec3"
+      },
+      {
+        "kind": "message",
+        "node_id": "n921a144620f8"
+      },
+      {
+        "kind": "call",
+        "node_id": "n9a0ab06cb0cd"
+      },
+      {
+        "kind": "message",
+        "node_id": "n9d8fc18ddea6"
+      },
+      {
+        "kind": "result",
+        "node_id": "na3070019bf2a"
+      },
+      {
+        "kind": "call",
+        "node_id": "na9e8f06b4a96"
+      },
+      {
+        "kind": "message",
+        "node_id": "naceedd93875d"
+      },
+      {
+        "kind": "message",
+        "node_id": "nb06d02f4509c"
+      },
+      {
+        "kind": "message",
+        "node_id": "nb326aac79637"
+      },
+      {
+        "kind": "result",
+        "node_id": "nb5856994f033"
+      },
+      {
+        "kind": "message",
+        "node_id": "nb6076d70366c"
+      },
+      {
+        "kind": "message",
+        "node_id": "nbc2f53d9da8f"
+      },
+      {
+        "kind": "call",
+        "node_id": "nc830866209bc"
+      },
+      {
+        "kind": "call",
+        "node_id": "ncd0fb208918e"
+      },
+      {
+        "kind": "message",
+        "node_id": "ncf33a665c436"
+      },
+      {
+        "kind": "call",
+        "node_id": "nd10682290ae1"
+      },
+      {
+        "kind": "result",
+        "node_id": "nd5ee77cde707"
+      },
+      {
+        "kind": "result",
+        "node_id": "ne7cade8bb6b2"
+      },
+      {
+        "kind": "result",
+        "node_id": "ne8b602476ddb"
+      },
+      {
+        "kind": "result",
+        "node_id": "nede0913f060b"
+      },
+      {
+        "kind": "call",
+        "node_id": "nee37bc6e305c"
+      },
+      {
+        "kind": "result",
+        "node_id": "nf091b87fe066"
+      },
+      {
+        "kind": "episode",
+        "node_id": "nf2a08274ed2f"
+      },
+      {
+        "kind": "message",
+        "node_id": "nfee931c0b892"
+      }
+    ],
+    "task_id": "task::82410bf4beb0",
+    "trace_id": "view::a7ebdad55753"
+  }
+}

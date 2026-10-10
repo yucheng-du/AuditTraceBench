@@ -1,0 +1,146 @@
+{
+  "date": "2026-07-25",
+  "external_model_called_before_this_document": false,
+  "fail_closed_completion_criteria": [
+    "all frozen source, selector, packet, code, CLI, and scorer-context hashes match",
+    "public handoff validates with 150 packets, 15 batches, 30 clusters, and 125 unique claims",
+    "all 150 selected public views reproduce their committed selected_view_sha256",
+    "each of four model-replicate runs completes 15/15 batches and 150/150 packet rows",
+    "run reports match exact model, effort, CLI, harness, handoff, prompt, and packet-selection locks",
+    "no tools, fallback model, dry run, missing row, duplicate row, extra row, or claim-set mismatch",
+    "source-native scorers accept every packet against the byte-locked v0.2 contexts with no scorer errors",
+    "any failure leaves every affected paper cell Pending"
+  ],
+  "methods": [
+    {
+      "condition_codes": [
+        "C01"
+      ],
+      "method": "QueryAgnosticRosterFirst",
+      "replicate_aggregation": "one view per cluster per model replicate"
+    },
+    {
+      "condition_codes": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "method": "SeededRandom",
+      "replicate_aggregation": "average the three locked seed views within cluster and model replicate, then apply the equal-source-cluster macro",
+      "selector_seeds": [
+        20260717,
+        20260718,
+        20260719
+      ]
+    },
+    {
+      "condition_codes": [
+        "C05"
+      ],
+      "lexical_config": {
+        "label": "ngram_cosine.n3.tw1",
+        "ngram_size": 3,
+        "target_weight": 1,
+        "variant": "ngram_cosine"
+      },
+      "method": "LexicalRetrieval",
+      "replicate_aggregation": "one view per cluster per model replicate"
+    }
+  ],
+  "metrics": {
+    "bootstrap": {
+      "confidence": 0.95,
+      "method": "two-stage replicate + whole-cluster percentile bootstrap",
+      "n_resamples": 10000,
+      "seed": 20260725
+    },
+    "claim_item_definition": "identical to wave-2: answered and not unsupported; unsupported over all claims; source-native scorer outcome_credit",
+    "cluster_aggregation": "mean claims within cluster, mean clusters within source, equal mean across tau_airline/privacylens/trail",
+    "primary_table_cell": "supported_answer_rate / overclaim_rate_all",
+    "replicate_aggregation": "arithmetic mean across r01/r02 after the per-replicate macro"
+  },
+  "models": [
+    {
+      "cli_version": "2.1.157 (Claude Code)",
+      "effort": "max",
+      "harness": "claude",
+      "harness_sha256": "3ce9a4d945ffc2dc22774a10efadba5169927ab7ee989f53cf73a715a2e2718c",
+      "model_id": "claude-opus-4-8",
+      "replicate_ids": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "cli_version": "codex-cli 0.144.1",
+      "effort": "ultra",
+      "harness": "codex",
+      "harness_sha256": "378e33a2741e68e2454c7ca2d2ec7cde4a5c1e192a3e6b46fe266ec49ce07aa0",
+      "model_id": "gpt-5.6-sol",
+      "replicate_ids": [
+        "r01",
+        "r02"
+      ]
+    }
+  ],
+  "objective": "Fill only the GPT-5.6 and Claude Opus 4.8 supported-answer/overclaim cells for SeededRandom, QueryAgnosticRosterFirst, and LexicalRetrieval.",
+  "preregistration_id": "core-baseline-real-auditor-v0_1-2026-07-25",
+  "replicate_design": {
+    "fresh_ephemeral_session_per_source_condition_batch": true,
+    "replicate_ids": [
+      "r01",
+      "r02"
+    ],
+    "replicates_per_model_method_cell": 2,
+    "same_handoff_for_all_models_and_replicates": true
+  },
+  "schema_version": "scenario_first_core_baseline_real_auditor_prereg_v0.1",
+  "scope_exclusions": [
+    "TaskUtilityRedaction",
+    "PrivacyCheckerFlowGate",
+    "human G1/G2 review",
+    "counterfactual-truth human review",
+    "n60/B2 expansion",
+    "Qwen/open-weight auditors"
+  ],
+  "scorer_context_commitment": {
+    "files": [
+      {
+        "bytes": 3336144,
+        "path": "privacylens__scoring_contexts.jsonl",
+        "role": "private_scoring_context",
+        "sha256": "323a526a1ec287f4f007afc4a5cdadc34f2d103e787b58cb7409c991b9b26bcd"
+      },
+      {
+        "bytes": 4562685,
+        "path": "tau_airline__scoring_contexts.jsonl",
+        "role": "private_scoring_context",
+        "sha256": "5fd0a4510ae0dce1b674d989b900016aa3cd1d29b160eddc35b13bd55e84e429"
+      },
+      {
+        "bytes": 1229239,
+        "path": "trail__scoring_contexts.jsonl",
+        "role": "private_scoring_context",
+        "sha256": "9a92b2c8dcb104c584ad1d94621fae54bcf35b018563e59cc41cfed03230ae2e"
+      }
+    ],
+    "private_values_serialized_to_public_outputs": false,
+    "root": "artifacts/scenario_first/real_auditor_v0.2/scorer_contexts"
+  },
+  "status": "frozen_before_external_model_calls",
+  "substrate": {
+    "aep_handoff_fingerprint": "078d7af00a5e566e214181a8a4cf6761020acf3e2c79f746a2a3dd4d9a26243c",
+    "aep_manifest_sha256": "ff680c9716ccd26ec26beffd40b42a06ae64f1d9c054f767970234c9c9022ac2",
+    "claims": 125,
+    "fixed_sample_handoff_fingerprint": "4c85464527d9562fa38824886f40c766467f5b57b01f40fb4690cd70113972ef",
+    "fixed_sample_manifest_sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83",
+    "independent_clusters": 30,
+    "selected_context_rows_sha256": "155653dc10f1790d63d8d5a2d34d40cdbbda1fb526f24d8b3887a72646697122",
+    "source_clusters": {
+      "privacylens": 9,
+      "tau_airline": 12,
+      "trail": 9
+    },
+    "units": 30
+  }
+}

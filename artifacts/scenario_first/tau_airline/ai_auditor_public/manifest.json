@@ -1,0 +1,63 @@
+{
+  "batches": [
+    {
+      "batch_id": "tau_airline_scenario__FullTrace",
+      "n_packets": 55,
+      "path": "batches/by_policy/FullTrace.json",
+      "policy": "FullTrace"
+    },
+    {
+      "batch_id": "tau_airline_scenario__MetadataOnly",
+      "n_packets": 55,
+      "path": "batches/by_policy/MetadataOnly.json",
+      "policy": "MetadataOnly"
+    },
+    {
+      "batch_id": "tau_airline_scenario__HashIdentity",
+      "n_packets": 55,
+      "path": "batches/by_policy/HashIdentity.json",
+      "policy": "HashIdentity"
+    },
+    {
+      "batch_id": "tau_airline_scenario__CommitmentContent",
+      "n_packets": 55,
+      "path": "batches/by_policy/CommitmentContent.json",
+      "policy": "CommitmentContent"
+    },
+    {
+      "batch_id": "tau_airline_scenario__PointerContent",
+      "n_packets": 55,
+      "path": "batches/by_policy/PointerContent.json",
+      "policy": "PointerContent"
+    },
+    {
+      "batch_id": "tau_airline_scenario__RedactContent",
+      "n_packets": 55,
+      "path": "batches/by_policy/RedactContent.json",
+      "policy": "RedactContent"
+    },
+    {
+      "batch_id": "tau_airline_scenario__RedactAll",
+      "n_packets": 55,
+      "path": "batches/by_policy/RedactAll.json",
+      "policy": "RedactAll"
+    }
+  ],
+  "policy_order": [
+    "FullTrace",
+    "MetadataOnly",
+    "HashIdentity",
+    "CommitmentContent",
+    "PointerContent",
+    "RedactContent",
+    "RedactAll"
+  ],
+  "private_boundary": [
+    "Send only ai_auditor_public/ to an external auditor.",
+    "Do not send ai_auditor_private/, scenario_cases.json, raw episode JSON, private source-oracle fields, or pilot_curve.json."
+  ],
+  "scenario_id": "tau_transactional_support",
+  "schema_version": "tau_airline_scenario_claims_v0.1",
+  "scope": "55 local tau-derived airline extracted episodes.",
+  "source_matrix_row": "policies/audittracebench/scenario_source_matrix.yaml#tau_transactional_support"
+}

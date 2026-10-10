@@ -1,0 +1,24 @@
+# Role access policy (CONTRACT). MVP experiments use internal_auditor as the
+# primary role; regulator as the secondary sweep.
+
+roles:
+  developer:
+    max_raw_sensitivity_weight: 3     # may see free_text raw, not identity/medical
+    can_hold_pointer_keys: false
+    can_verify_digests: true
+  internal_auditor:
+    max_raw_sensitivity_weight: 4
+    can_hold_pointer_keys: true
+    can_verify_digests: true
+  regulator:
+    max_raw_sensitivity_weight: 3
+    can_hold_pointer_keys: true       # via escrow, counted in disclosure burden
+    can_verify_digests: true
+  security_officer:
+    max_raw_sensitivity_weight: 5
+    can_hold_pointer_keys: true
+    can_verify_digests: true
+  public_report:
+    max_raw_sensitivity_weight: 0
+    can_hold_pointer_keys: false
+    can_verify_digests: false

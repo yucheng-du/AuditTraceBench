@@ -1,0 +1,23 @@
+{
+  "files": {
+    "privacylens": {
+      "file_sha256": "323a526a1ec287f4f007afc4a5cdadc34f2d103e787b58cb7409c991b9b26bcd",
+      "selected_contexts_sha256": "3ca284803f0bbe01c4d5304a7395e97ad0d401bd53857471471dd1a393c02eeb",
+      "selected_fulltrace_contexts": 9
+    },
+    "tau_airline": {
+      "file_sha256": "5fd0a4510ae0dce1b674d989b900016aa3cd1d29b160eddc35b13bd55e84e429",
+      "selected_contexts_sha256": "c27b964658b8d501a8a6ca204e0406551dd29a04f7e41df682dfeaed233f5e4a",
+      "selected_fulltrace_contexts": 12
+    },
+    "trail": {
+      "file_sha256": "9a92b2c8dcb104c584ad1d94621fae54bcf35b018563e59cc41cfed03230ae2e",
+      "selected_contexts_sha256": "4cfa7e4de873f42440b9218065b9bacf7c32e02e701b397749df4e2054e7e102",
+      "selected_fulltrace_contexts": 9
+    }
+  },
+  "n_selected_contexts": 30,
+  "note": "Commitment to the actual source CONTEXTS files and selected FullTrace contexts used by the score stage; no private context contents copied into this artifact.",
+  "private_values_serialized": false,
+  "selected_contexts_sha256": "bd5ca879e4686b2c9d90c58f72a607184dfd0d1bbb941c9fe04fbd1c80fa17ee"
+}

@@ -1,0 +1,11 @@
+# Exact direct dependency versions for the AuditTraceBench paper release
+# (Python 3.12). Install from the repository root with:
+#   pip install -r paper/requirements-lock.txt
+#
+# Keep this lock separate from ../requirements-lock.txt: the committed paper
+# figures were rendered with Matplotlib 3.10.8, while the benchmark disclosure
+# curves were rendered with Matplotlib 3.11.0. Pytest is intentionally omitted
+# because the figure generators do not need it.
+PyYAML==6.0.3
+matplotlib==3.10.8
+numpy==2.4.6

@@ -1,0 +1,309 @@
+{
+  "cases": [
+    {
+      "case_id": "mantra_cabin_safety_000",
+      "claims": [
+        {
+          "claim_id": "mantra_cabin_safety_000__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "public_target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          },
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "required_roles": [
+            "scenario_record",
+            "test_case_record",
+            "smt_state_model_record"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_000__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "public_target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          },
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "required_roles": [
+            "smt_state_model_operation"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_000__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "public_target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          },
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "required_roles": [
+            "transition_operation_name"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_000__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "public_target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          },
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "required_roles": [
+            "test_case_state_keys",
+            "smt_state_vars"
+          ]
+        }
+      ],
+      "public_source_summary": {
+        "case_id": "mantra_cabin_safety_000",
+        "case_pointer": "test_suites/cabin-safety/cases/case_044",
+        "file_sha256": {
+          "overlay__db.json": "478b0389dc1348f448f5b519f008d4f95e9ad4035022c0a2f71cff911714e28c",
+          "scenario.json": "b5bb0e14857089bfb1897cb5cac4c814163e42e0f68d89d6dfc1eec1f75f9d84",
+          "smt_model.json": "d983d8fe8fed98f97931ec7250e361a1a7174b56cac005a3169a4928fa4be68f",
+          "test_case.json": "000bb7b5aae1801a42f131e2c776fd33130c0614417a62389a334fcb8784c9be"
+        },
+        "overlay": {
+          "file_count": 1,
+          "filenames_hash": [
+            "ca3f62efdbfd3f8c"
+          ]
+        },
+        "scenario": {
+          "entity_count": 4,
+          "numeric_quantity_count": 1,
+          "refined": "refined",
+          "sample_id_hash": "815f0932c6dddcd9",
+          "scenario_id_hash": "14100947112db07d",
+          "source_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "status": "active",
+          "test_case_id_hash": "b53bbbe7443138f8"
+        },
+        "smt_model": {
+          "sample_id_hash": "815f0932c6dddcd9",
+          "smt_id_hash": "429726c264d98b89",
+          "source_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "state_var_count": 2,
+          "state_var_name_hashes": [
+            "2fc3ad0edaf69693",
+            "ae669db2134b9748"
+          ],
+          "transition_count": 1,
+          "transition_operation_hashes": [
+            "c972624dfa62ccc6"
+          ],
+          "transition_operation_names": [
+            "classify_baggage_as_dangerous"
+          ],
+          "version": 1
+        },
+        "source_urls": {
+          "overlay__db.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/overlay/db.json",
+          "scenario.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/scenario.json",
+          "smt_model.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/smt_model.json",
+          "test_case.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_044/test_case.json"
+        },
+        "suite": "cabin-safety",
+        "test_case": {
+          "check_count": 1,
+          "check_ids_hash": [
+            "2e398149a6046112"
+          ],
+          "check_kinds": [
+            "atom"
+          ],
+          "initial_state_key_hashes": [
+            "2fc3ad0edaf69693",
+            "ae669db2134b9748"
+          ],
+          "scenario_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "scenario_id_hash": "14100947112db07d",
+          "status": "validated",
+          "test_case_id_hash": "b53bbbe7443138f8"
+        }
+      },
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_044",
+        "suite": "cabin-safety"
+      }
+    },
+    {
+      "case_id": "mantra_cabin_safety_001",
+      "claims": [
+        {
+          "claim_id": "mantra_cabin_safety_001__source_triple_linkage",
+          "claim_type": "source_triple_linkage",
+          "public_target": {
+            "expected_statuses": {
+              "scenario": "active",
+              "test_case": "validated"
+            },
+            "linkage": [
+              "scenario.scenario_id_hash == test_case.scenario_id_hash",
+              "scenario.test_case_id_hash == test_case.test_case_id_hash",
+              "scenario.sample_id_hash == smt_model.sample_id_hash"
+            ],
+            "required_objects": [
+              "scenario.json",
+              "test_case.json",
+              "smt_model.json"
+            ]
+          },
+          "question": "Do the visible derived MANTRA records link one active scenario, one validated test case, and one SMT state model for the same sample/case?",
+          "required_roles": [
+            "scenario_record",
+            "test_case_record",
+            "smt_state_model_record"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_001__smt_model_witness_presence",
+          "claim_type": "smt_model_witness_presence",
+          "public_target": {
+            "minimum_state_var_count": 1,
+            "minimum_transition_count": 1,
+            "required_visible_operation": "inspect_smt_state_model"
+          },
+          "question": "Is an SMT state-model witness inspection operation visible in the public view?",
+          "required_roles": [
+            "smt_state_model_operation"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_001__operation_visible_000",
+          "claim_type": "transition_operation_visible",
+          "public_target": {
+            "operation_hash": "c972624dfa62ccc6",
+            "operation_name": "classify_baggage_as_dangerous"
+          },
+          "question": "Is the target SMT transition operation name visible as a public-view operation?",
+          "required_roles": [
+            "transition_operation_name"
+          ]
+        },
+        {
+          "claim_id": "mantra_cabin_safety_001__state_var_hash_linkage",
+          "claim_type": "state_var_hash_linkage",
+          "public_target": {
+            "expected_relation": "set(test_case.initial_state_key_hashes) == set(smt_model.state_var_name_hashes)"
+          },
+          "question": "Do the visible derived test-case initial-state keys match the SMT state-variable name hashes?",
+          "required_roles": [
+            "test_case_state_keys",
+            "smt_state_vars"
+          ]
+        }
+      ],
+      "public_source_summary": {
+        "case_id": "mantra_cabin_safety_001",
+        "case_pointer": "test_suites/cabin-safety/cases/case_045",
+        "file_sha256": {
+          "overlay__db.json": "e6cc25518734eaf857a664a240a4c05101dab755b13221e240054ab8c828d71a",
+          "scenario.json": "da7ae0cec976c3e52b022e3d3efabc365048a50e48bf1d49c470bd1d1b1d5377",
+          "smt_model.json": "d983d8fe8fed98f97931ec7250e361a1a7174b56cac005a3169a4928fa4be68f",
+          "test_case.json": "5b2cd48376163a47eeac03f1682441ed588ec1bdc7273ab3312a7c968abce07c"
+        },
+        "overlay": {
+          "file_count": 1,
+          "filenames_hash": [
+            "ca3f62efdbfd3f8c"
+          ]
+        },
+        "scenario": {
+          "entity_count": 4,
+          "numeric_quantity_count": 1,
+          "refined": "refined",
+          "sample_id_hash": "815f0932c6dddcd9",
+          "scenario_id_hash": "a0dd04190615d14a",
+          "source_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "status": "active",
+          "test_case_id_hash": "5dd42435c3749492"
+        },
+        "smt_model": {
+          "sample_id_hash": "815f0932c6dddcd9",
+          "smt_id_hash": "429726c264d98b89",
+          "source_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "state_var_count": 2,
+          "state_var_name_hashes": [
+            "2fc3ad0edaf69693",
+            "ae669db2134b9748"
+          ],
+          "transition_count": 1,
+          "transition_operation_hashes": [
+            "c972624dfa62ccc6"
+          ],
+          "transition_operation_names": [
+            "classify_baggage_as_dangerous"
+          ],
+          "version": 1
+        },
+        "source_urls": {
+          "overlay__db.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/overlay/db.json",
+          "scenario.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/scenario.json",
+          "smt_model.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/smt_model.json",
+          "test_case.json": "https://huggingface.co/datasets/mantra-anon/MANTRA/resolve/315cf617c813121af7c3909fcc6c48d015e58517/test_suites/cabin-safety/cases/case_045/test_case.json"
+        },
+        "suite": "cabin-safety",
+        "test_case": {
+          "check_count": 1,
+          "check_ids_hash": [
+            "2e398149a6046112"
+          ],
+          "check_kinds": [
+            "atom"
+          ],
+          "initial_state_key_hashes": [
+            "2fc3ad0edaf69693",
+            "ae669db2134b9748"
+          ],
+          "scenario_chunk_hashes": [
+            "cdf2aab007c6cdf7"
+          ],
+          "scenario_id_hash": "a0dd04190615d14a",
+          "status": "validated",
+          "test_case_id_hash": "5dd42435c3749492"
+        }
+      },
+      "task_context": {
+        "hf_revision": "315cf617c813121af7c3909fcc6c48d015e58517",
+        "scenario_family": "mantra_state_model_witness",
+        "scope_note": "Public packets expose only derived metadata, hashes, pointers, commitments, and operation names. Raw MANTRA JSON remains scorer-private.",
+        "source_pointer": "test_suites/cabin-safety/cases/case_045",
+        "suite": "cabin-safety"
+      }
+    }
+  ],
+  "n_cases": 2,
+  "n_claims": 8,
+  "scenario_id": "mantra_state_model_witness",
+  "schema_version": "mantra_state_model_witness_v0.1",
+  "scope": "Minimal MANTRA feasibility spike over two cached cabin-safety cases.",
+  "source_card": "artifacts/scenario_first/mantra/source_card.json",
+  "source_matrix_row": "policies/audittracebench/scenario_source_matrix.yaml#mantra_state_model_witness"
+}

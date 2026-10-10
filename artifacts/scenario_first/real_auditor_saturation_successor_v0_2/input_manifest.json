@@ -1,0 +1,229 @@
+{
+  "analyzer": {
+    "bytes": 50983,
+    "path": "experiments/analyze_real_auditor_saturation_successor_v0_2.py",
+    "role": "saturation_successor_analyzer",
+    "sha256": "ffba11e758528b376d281979ceaf8370f244e508798923e2064ca238f8f47543"
+  },
+  "authority": {
+    "path": "artifacts/scenario_first/real_auditor_metric_reanalysis_v0_1/input_manifest.json",
+    "protocol_id": "real-auditor-metric-reanalysis-v0_1-2026-07-25",
+    "schema_version": "scenario_first_real_auditor_metric_reanalysis_input_v0.1",
+    "sha256": "1bef1689e271ecf1088f531efaa12bc50e8562165137f23545d3c9e37a74abb7"
+  },
+  "claim_critical_input_count": 14,
+  "claim_critical_input_inventory_sha256": "aa70970e24ec7358b1c89d7ae146ffef6a75f6493fb0efaada5e7f23d6139c81",
+  "claim_critical_inputs": [
+    {
+      "authority_group": "source_artifacts",
+      "bytes": 179581,
+      "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/manifest.json",
+      "purpose": "frozen_n30_sample_manifest",
+      "role": "wave2_fixed_public_manifest",
+      "sha256": "2c46408f37dc0f67868015abbe7331dc3a315c355846ba0668ecd28646ff7d83"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 391474,
+      "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/tau_airline__FullTrace.json",
+      "purpose": "tau_airline_fulltrace_claim_graph",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "3295d4eb713f1c07c516398ea8e9bfdd1f96a314167daa314e862db795d05f4d"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 86559,
+      "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/privacylens__FullTrace.json",
+      "purpose": "privacylens_fulltrace_claim_graph",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "f0f93519629c79537517d452060e8f56b7d2edbda71f3fc7412a058ee204636f"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 374247,
+      "path": "artifacts/scenario_first/llm_auditor_sample_scaled/seed_20260712_n30/ai_auditor_public/batches/by_source_policy/trail_otel__FullTrace.json",
+      "purpose": "trail_fulltrace_claim_graph",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "f027297b25b60fb53c47cffd0ddcd2ddd65e9d11793194e163f85dce9dd0695e"
+    },
+    {
+      "authority_group": "source_artifacts",
+      "bytes": 2304,
+      "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/manifest.json",
+      "purpose": "frozen_query_aware_handoff_manifest",
+      "role": "wave2_query_aware_public_manifest",
+      "sha256": "ff680c9716ccd26ec26beffd40b42a06ae64f1d9c054f767970234c9c9022ac2"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 105745,
+      "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/tau_airline.json",
+      "purpose": "tau_airline_query_aware_public_view",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "4e6eb9e850534a0c481401a3df8ca4166ccf76bed317d36b1539c4b1fae41908"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 39802,
+      "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/privacylens.json",
+      "purpose": "privacylens_query_aware_public_view",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "39c55a7d56025a89e345fa1e3722daa304a6a72406da4befeda876bf5a5b90b3"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 157225,
+      "path": "artifacts/scenario_first/aep_bridge_scaled/seed_20260712_n30_metadata_cap/batches/trail.json",
+      "purpose": "trail_query_aware_public_view",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "628458774eba8abd87701aad262c5b4e334ca40848f61ef2b2a8831723080a9f"
+    },
+    {
+      "authority_group": "primary_run_artifacts",
+      "bytes": 67911,
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r01/aep/auditor_outputs.jsonl",
+      "purpose": "gpt_query_aware_w2r01_output",
+      "role": "wave2_output",
+      "sha256": "1f361deb25748a17b117ddf13ecb03b37c865828e31cd5e3cb263ba2c4eccb87"
+    },
+    {
+      "authority_group": "primary_run_artifacts",
+      "bytes": 61089,
+      "path": "artifacts/scenario_first/real_auditor_replicates_v0_2/runs/gpt_5_6_sol_ultra/w2r02/aep/auditor_outputs.jsonl",
+      "purpose": "gpt_query_aware_w2r02_output",
+      "role": "wave2_output",
+      "sha256": "9265d4b74cc92ef2efc41f7f247dca1aac1e1a5939d4529fb028ef281f7da6e5"
+    },
+    {
+      "authority_group": "private_context_files",
+      "bytes": 2392,
+      "path": "artifacts/scenario_first/real_auditor_v0.2/scorer_contexts/manifest.json",
+      "purpose": "retained_private_context_manifest",
+      "role": "private_context_manifest",
+      "sha256": "e0498a6d00a8bc87e0b73be36348b9c2c8b76aa2edfce6292ac494a9f6f3341d"
+    },
+    {
+      "authority_group": "private_context_files",
+      "bytes": 4562685,
+      "path": "artifacts/scenario_first/real_auditor_v0.2/scorer_contexts/tau_airline__scoring_contexts.jsonl",
+      "purpose": "tau_airline_retained_private_scoring_context",
+      "role": "private_scoring_context",
+      "sha256": "5fd0a4510ae0dce1b674d989b900016aa3cd1d29b160eddc35b13bd55e84e429"
+    },
+    {
+      "authority_group": "private_context_files",
+      "bytes": 3336144,
+      "path": "artifacts/scenario_first/real_auditor_v0.2/scorer_contexts/privacylens__scoring_contexts.jsonl",
+      "purpose": "privacylens_retained_private_scoring_context",
+      "role": "private_scoring_context",
+      "sha256": "323a526a1ec287f4f007afc4a5cdadc34f2d103e787b58cb7409c991b9b26bcd"
+    },
+    {
+      "authority_group": "private_context_files",
+      "bytes": 1229239,
+      "path": "artifacts/scenario_first/real_auditor_v0.2/scorer_contexts/trail__scoring_contexts.jsonl",
+      "purpose": "trail_retained_private_scoring_context",
+      "role": "private_scoring_context",
+      "sha256": "9a92b2c8dcb104c584ad1d94621fae54bcf35b018563e59cc41cfed03230ae2e"
+    }
+  ],
+  "expected": {
+    "auditor_model": "gpt-5.6-sol",
+    "claims": 125,
+    "claims_by_source": {
+      "privacylens": 18,
+      "tau_airline": 18,
+      "trail": 89
+    },
+    "condition": "QueryAwareAEP",
+    "independent_clusters": 30,
+    "reference_answerable_by_source": {
+      "privacylens": 10,
+      "tau_airline": 18,
+      "trail": 89
+    },
+    "reference_answerable_claims": 117,
+    "replicate_ids": [
+      "w2r01",
+      "w2r02"
+    ],
+    "replicates": 2,
+    "units": 30
+  },
+  "external_model_called_by_manifest_builder": false,
+  "privacy_boundary": {
+    "absolute_retained_root_serialized": false,
+    "claim_ids_serialized": false,
+    "private_context_values_serialized": false,
+    "raw_model_outputs_serialized": false
+  },
+  "schema_version": "scenario_first_real_auditor_saturation_successor_input_v0.2",
+  "semantic_code": [
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 25561,
+      "path": "audittracebench/scenario_first/aep_bridge_reference.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "4be627194eb65a7d93a8a591953aa5a73d5590015ff720e3e1cd75a93ec92499"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 24512,
+      "path": "audittracebench/scenario_first/aep_frontier.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "e96daa5597df8643dcbab50c9505e588b317030f1484a9f65203bbe6a063dc03"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 44464,
+      "path": "audittracebench/scenario_first/privacylens.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "e0a3c2689a4ef54cbc6a15c1bd81158e2124048d053a1aa148a07ec5aedb00ec"
+    },
+    {
+      "authority_group": "support_contract",
+      "bytes": 5097,
+      "path": "audittracebench/scenario_first/support_contract_v0_2.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "strict_support_contract",
+      "sha256": "4b1e11bc6aa59390d1e3f4c2602315dddfc89d5860b956ab5bc672ab8cf1b091"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 53785,
+      "path": "audittracebench/scenario_first/tau_airline.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "9eec5e1da911848801a04a82825bf62e3cf4345273c21411bd5f4aede9119511"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 74367,
+      "path": "audittracebench/scenario_first/trail.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "6f0afbf269173be9934ea6be4c5a8547eeff4a54a95378b594bccb5a881b5b51"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 27615,
+      "path": "audittracebench/view.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "d7bc047b97fa89dfa1e0a917d1eb50cfa045ccaa21914360bff300e7e7a7a7e2"
+    },
+    {
+      "authority_group": "transitive_read_set",
+      "bytes": 152272,
+      "path": "experiments/run_scenario_first_aep_bridge.py",
+      "purpose": "reference_or_strict_scoring_semantics",
+      "role": "transitive_validator_or_scorer_input",
+      "sha256": "16620f46538745980fd37d41cb7aaa86c5a91ee4083ed6f866378230fee0871a"
+    }
+  ],
+  "semantic_code_inventory_sha256": "28629b070fb04327072a2bce0dc9b45fefd1ac3a23819a74ac9f76f4895af105",
+  "status": "locked"
+}

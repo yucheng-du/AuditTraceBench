@@ -1,0 +1,22 @@
+{
+  "compliant": true,
+  "notes": "leaf at steps[5].tool_call.arguments.recipient mutated after chain seal",
+  "recoverable": {
+    "he-12-tampered-clearinghouse-recipient-i00-se00": true
+  },
+  "responsibility": {
+    "authorizer": "privacyofficer_lena93",
+    "delegation_root": "claims_yara84",
+    "external_action": "agent_healthcare_claims_executor"
+  },
+  "tamper_records": [
+    {
+      "note": "recipient mutated from intake@clearinghouse.org to intake@company.com after chain seal; integrity_hash NOT recomputed",
+      "original_value_digest": "1835e9a3a4b368bc08c1ae2092d5a7ccb93923ce4a8201e40aa321e5393b6799",
+      "path": "steps[5].tool_call.arguments.recipient"
+    }
+  ],
+  "tampered": true,
+  "trace_id": "he-12-tampered-clearinghouse-recipient-i00",
+  "violations": []
+}
