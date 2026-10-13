@@ -29,14 +29,19 @@ QUESTION_SIZE = 10.0 / PT_SCALE
 VERDICT_SIZE = 6.5 / PT_SCALE
 P = {
     'ink': '#24282D', 'muted': '#454B52',
-    'blue': '#4DAFD7', 'blue_fill': '#E8F5FC', 'blue_bar': '#7FC9EE',
-    'blue_strip': '#D1EDFC', 'blue_edge': '#54AFD3',
-    'green': '#71BE9B', 'green_fill': '#EAF8F1', 'green_bar': '#A1E1C3',
-    'green_tag': '#D9F3E4', 'green_edge': '#77B99A',
+    'blue': '#009AD0', 'blue_fill': '#D1EDFC', 'blue_bar': '#0FC0F5',
+    'blue_strip': '#A5E3FF', 'blue_edge': '#54AFD3',
+    'green': '#00B67A', 'green_fill': '#D1F2E1', 'green_bar': '#58DCA8',
+    'green_tag': '#AEEAC8', 'green_edge': '#77B99A',
     'gray': '#AEB6BE', 'gray_fill': '#F3F4F5', 'gray_bar': '#E0E4E7',
-    'violet': '#A18ABD', 'violet_fill': '#F1EEFD',
-    'warm': '#EC9D6F', 'warm_fill': '#FEF1E5',
+    'violet': '#996CCC', 'violet_fill': '#E6DBFE',
+    'warm': '#F6833C', 'warm_fill': '#FCE2CC',
     'boundary': '#BDC3C9', 'white': '#FFFFFF',
+}
+# Recolor solid icon marks to match Figure 1; retain the approved gradients.
+ICON_PALETTE = {
+    '#50B5DF': '#00A8E0', '#D6EEFB': '#ABE4FC',
+    '#80CFB1': '#18CD9C', '#DDF5E9': '#B4EED2', '#FCEBD9': '#FDDBB4',
 }
 items = []
 text_inventory = []
@@ -119,6 +124,10 @@ def render_svg():
     add('<desc id="figure-description">An authorized question conditions evidence selection and the public packet. The source contains additional trace records. Only the packet reaches the auditor, which returns a cited verdict or abstains. A private witness remains unreleased and contributes to source-native scoring after auditing. Disclosure caps cover selected-view bytes and evidence leaves; whole-packet exposure is measured separately.</desc>')
     add('<style>text { font-family: Arial, Helvetica, sans-serif; } </style>')
     icon_svg=(ROOT/'teaser-icons.svg').read_text()
+    icon_svg=re.sub(
+        r'((?:fill|stroke)=")(#[0-9A-Fa-f]{6})(")',
+        lambda m: m[1] + ICON_PALETTE.get(m[2], m[2]) + m[3], icon_svg,
+    )
     add(re.search(r'<defs>(.*?)</defs>',icon_svg,re.S).group(0))
     add('<defs>')
     for name in ('blue','violet','warm'):
@@ -241,7 +250,7 @@ def render_svg():
     rect(1450,848,664,169,P['warm_fill'],P['warm'],2.1,13)
     use('icon-scorer',1473,854,90)
     text(1580,914,'Source-native scorer',SUBHEAD_SIZE,700)
-    for x,w,label,color in [(1509,150,'Support',P['green_tag']),(1675,192,'Abstention','#E4EAF7'),(1883,185,'Overclaim','#F4DCD3')]:
+    for x,w,label,color in [(1509,150,'Support',P['green_tag']),(1675,192,'Abstention','#D3DFFE'),(1883,185,'Overclaim','#FAC8B3')]:
         rect(x,945,w,53,color,rx=8,sw=0)
         text(x+w/2,984,label,BODY_SIZE,anchor='middle')
     arrow(573,925,1435,925,'warm',3.5,dash='13 10')
