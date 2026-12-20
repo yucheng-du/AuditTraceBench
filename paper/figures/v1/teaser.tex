@@ -1,0 +1,328 @@
+% Figure 1: claim-conditioned audit disclosure (hand-drawn schematic).
+% Build with: python3 paper/figures/v1/build_figures.py --only teaser
+% Style: ink outlines and grey panels with a single teal accent; blue and
+% coral appear only as the Support / Overclaim marks shared with the data figures.
+\documentclass{article}
+% Height matches the released figure (215.4bp) so main-text pagination is unchanged.
+\usepackage[paperwidth=446pt,paperheight=216.2pt,margin=0pt]{geometry}
+\usepackage{atbfig}
+
+\tikzset{
+  % chip states
+  on/.style={fill=Teal},
+  off/.style={fill=ChipGrey},
+  hid/.style={draw=Faint,dash pattern=on 1.1pt off 0.9pt,line width=0.4pt,fill=white},
+  hdl/.style={fill=TealWash,draw=TealMid,line width=0.45pt},
+  card/.style={fill=Panel,rounded corners=4pt},
+  box/.style={fill=white,draw=Stroke,line width=0.6pt,rounded corners=3.5pt},
+  flow/.style={-{Stealth[length=3.6pt,width=3.2pt]},line width=0.75pt,draw=Arrow},
+  ico/.style={line width=0.75pt,line cap=round,line join=round},
+  icos/.style={line width=0.55pt,line cap=round,line join=round},
+}
+% \chip{x}{y-centre}{width}{style}{label}{label colour}
+\newcommand{\chip}[6]{%
+  \path[#4,rounded corners=1.5pt] (#1,#2-3.9) rectangle ++(#3,7.8);
+  \node[inner sep=0pt,font=\fTiny\color{#6}] at (#1+#3/2,#2+0.1) {#5};}
+% step header: number badge, title, subtitle
+\newcommand{\step}[4]{%
+  \fill[Ink] (#1+5.4,#2+3.2) circle (5.4pt);
+  \node[inner sep=0pt,font=\fontsize{7.2}{8}\selectfont\bfseries\color{white}]
+    at (#1+5.4,#2+3.1) {#3};
+  \node[anchor=base west,inner sep=0pt,font=\fTitle] at (#1+14,#2) {#4};}
+\newcommand{\stepsub}[3]{%
+  \node[anchor=base west,inner sep=0pt,font=\fSub] at (#1,#2) {#3};}
+\newcommand{\legtext}[3]{%
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{6.5}{7}\selectfont\color{Body}]
+    at (#1,#2) {#3};}
+
+% ---------------------------------------------------------------- icons
+% Each icon is drawn around (0,0) inside a shifted scope; #1 = colour.
+\newcommand{\icoDatabase}[1]{%
+  \draw[ico,#1] (0,3.3) ellipse (4.2 and 1.5);
+  \draw[ico,#1] (-4.2,3.3) -- (-4.2,-3.3) arc[start angle=180,end angle=360,x radius=4.2,y radius=1.5] -- (4.2,3.3);
+  \draw[ico,#1] (-4.2,0) arc[start angle=180,end angle=360,x radius=4.2,y radius=1.5];}
+\newcommand{\icoEye}[1]{%
+  \draw[ico,#1] (-5,0) .. controls (-2.2,3.9) and (2.2,3.9) .. (5,0)
+                       .. controls (2.2,-3.9) and (-2.2,-3.9) .. (-5,0) -- cycle;
+  \fill[#1] (0,0) circle (1.75pt);}
+\newcommand{\icoEyeS}[1]{%
+  \draw[icos,#1] (-3.4,0) .. controls (-1.5,2.7) and (1.5,2.7) .. (3.4,0)
+                        .. controls (1.5,-2.7) and (-1.5,-2.7) .. (-3.4,0) -- cycle;
+  \fill[#1] (0,0) circle (1.15pt);}
+\newcommand{\icoKey}[1]{%
+  \draw[#1,line width=0.95pt] (-2.6,0) circle (2.3pt);
+  \draw[#1,line width=0.95pt,line cap=round] (-0.3,0) -- (5.2,0);
+  \draw[#1,line width=0.95pt,line cap=round] (3.4,0) -- (3.4,-2) (5.2,0) -- (5.2,-2.3);}
+\newcommand{\icoKeyS}[1]{%
+  \draw[#1,line width=0.6pt] (-1.8,0) circle (1.5pt);
+  \draw[#1,line width=0.6pt,line cap=round] (-0.3,0) -- (3.4,0);
+  \draw[#1,line width=0.6pt,line cap=round] (2.2,0) -- (2.2,-1.3) (3.4,0) -- (3.4,-1.5);}
+\newcommand{\icoDocS}[1]{%
+  \draw[icos,#1] (-2.4,-3.1) -- (-2.4,3.1) -- (1.1,3.1) -- (2.4,1.8) -- (2.4,-3.1) -- cycle;
+  \draw[icos,#1] (-1.1,0.9) -- (1.1,0.9) (-1.1,-0.5) -- (1.1,-0.5) (-1.1,-1.9) -- (0.4,-1.9);}
+\newcommand{\icoCheck}[2]{% #2 = radius
+  \fill[#1] (0,0) circle (#2pt);
+  \draw[white,line width=0.8pt,line cap=round,line join=round,scale=#2/3.5]
+    (-1.65,0.05) -- (-0.45,-1.15) -- (1.75,1.3);}
+\newcommand{\icoCross}[2]{%
+  \fill[#1] (0,0) circle (#2pt);
+  \draw[white,line width=0.8pt,line cap=round,scale=#2/3.5]
+    (-1.3,-1.3) -- (1.3,1.3) (-1.3,1.3) -- (1.3,-1.3);}
+\newcommand{\icoQuery}[2]{%
+  \fill[#1] (0,0) circle (#2pt);
+  \pgfmathsetmacro{\qsize}{#2*1.7}%
+  \node[inner sep=0pt,font=\fontsize{\qsize}{6}\selectfont\bfseries\color{white}] at (0,0.05) {?};}
+% four-point sparkle: \sparkle{colour}{x}{y}{half-size}
+\newcommand{\sparkle}[4]{%
+  \fill[#1] (#2,#3+#4) .. controls (#2+0.16*#4,#3+0.16*#4) .. (#2+#4,#3)
+            .. controls (#2+0.16*#4,#3-0.16*#4) .. (#2,#3-#4)
+            .. controls (#2-0.16*#4,#3-0.16*#4) .. (#2-#4,#3)
+            .. controls (#2-0.16*#4,#3+0.16*#4) .. (#2,#3+#4) -- cycle;}
+\newcommand{\icoLens}[1]{%
+  \draw[#1,line width=1.4pt,line cap=round] (-2.4,-2.4) -- (-5.1,-5.1);
+  \path[fill=white,draw=#1,line width=0.9pt] (0,0) circle (3.4pt);}
+\newcommand{\icoLock}[1]{%
+  \draw[#1,line width=1pt] (-2.9,0.8) -- (-2.9,3.9) arc (180:0:2.9) -- (2.9,0.8);
+  \path[fill=#1,rounded corners=1.2pt] (-4.9,-5.4) rectangle (4.9,2);
+  \fill[white] (0,-1.3) circle (1pt);
+  \fill[white] (-0.4,-3.6) rectangle (0.4,-1.3);}
+\newcommand{\icoClip}[1]{%
+  \path[fill=white,draw=#1,line width=0.75pt,rounded corners=1.2pt] (-4.6,-6.6) rectangle (4.6,5.6);
+  \path[fill=#1,rounded corners=0.6pt] (-2.4,4.3) rectangle (2.4,6.9);
+  \foreach \yy in {1.9,-1.4,-4.7} {
+    \draw[#1,line width=0.55pt,line cap=round,line join=round] (-2.8,\yy) -- (-1.9,\yy-0.8) -- (-0.6,\yy+0.7);
+    \draw[Stroke,line width=0.7pt,line cap=round] (0.6,\yy) -- (2.9,\yy);
+  }}
+
+% A schematic trace card. #1 = x offset; styles for each field class are set
+% by the caller together with text colours.
+\newcommand{\tracecard}[1]{%
+  \begin{scope}[xshift=#1pt]
+    \path[card] (0,80) rectangle (108,152);
+    % order edges (timeline)
+    \draw[fOrder] (6,143.5) -- (6,89.5);
+    \foreach \y in {143.5,130,116.5,103,89.5} {\path[fOrderdot] (6,\y) circle (1.7pt);}
+    % r1: user message
+    \chip{12}{143.5}{15}{fHnd0}{}{white}
+    \chip{29}{143.5}{66}{fMsg}{}{white}
+    % r2: tool call
+    \chip{12}{130}{15}{fHnd}{}{white}
+    \chip{29}{130}{25}{fName}{}{white}
+    \chip{56}{130}{27}{fArgs}{}{white}
+    \chip{85}{130}{19}{fOut}{}{white}
+    % r3: target tool call (labelled)
+    \chip{12}{116.5}{15}{fHnd}{\#a3f9}{\hndtext}
+    \chip{29}{116.5}{25}{fName}{\itshape tool\_name}{\nametext}
+    \chip{56}{116.5}{27}{fTargs}{\itshape arguments}{\targstext}
+    \chip{85}{116.5}{19}{fOut}{\itshape output}{\outtext}
+    % r4: tool call
+    \chip{12}{103}{15}{fHnd}{}{white}
+    \chip{29}{103}{25}{fName}{}{white}
+    \chip{56}{103}{27}{fArgs}{}{white}
+    \chip{85}{103}{19}{fOut}{}{white}
+    % r5: assistant message
+    \chip{12}{89.5}{15}{fHnd0}{}{white}
+    \chip{29}{89.5}{52}{fMsg}{}{white}
+  \end{scope}}
+
+\begin{document}%
+\begin{tikzpicture}[atb]
+\useasboundingbox (0,0) rectangle (446,216.2);
+
+% ------------------------------------------------------------ the two sides
+\begin{scope}[shift={(5.2,206.6)}] \icoDatabase{Ink} \end{scope}
+\node[anchor=base west,inner sep=0pt,font=\fontsize{8}{9}\selectfont\bfseries\color{Ink}]
+  at (15,207.9) {Trace-owner side};
+\node[anchor=base west,inner sep=0pt,font=\fSmall] at (15,199.3) {Full trace stays private};
+
+\begin{scope}[shift={(369,206.4)}] \icoEye{Teal} \end{scope}
+\node[anchor=base west,inner sep=0pt,font=\fontsize{8}{9}\selectfont\bfseries\color{Ink}]
+  at (379,207.9) {Public side};
+\node[anchor=base west,inner sep=0pt,font=\fSmall] at (379,199.3) {Visible to the auditor};
+
+\begin{scope}[yshift=10pt]
+% ------------------------------------------------------------ question banner
+\path[fill=white,draw=Stroke,line width=0.6pt,rounded corners=8.5pt] (124,187.5) rectangle (350,204.5);
+\begin{scope}[shift={(136.5,196)}] \icoKey{Teal} \end{scope}
+\node[anchor=west,inner sep=0pt,font=\fontsize{8}{9}\selectfont] at (146.5,195.6)
+  {{\bfseries\color{Ink}Authorized question $q$}\hspace{6.5pt}{\color{Body}\itshape
+   Was the target action taken?}};
+\draw[flow] (172,187.2) -- (172,178.6);
+\draw[flow] (298,187.2) -- (298,178.6);
+
+% ------------------------------------------------------------ step headers
+\step{0}{168.5}{1}{Source trace}
+\stepsub{0}{158.5}{Typed records and their links}
+\step{120}{168.5}{2}{Select evidence}
+\stepsub{120}{158.5}{Unselected evidence stays hidden}
+\step{246}{168.5}{3}{Public packet}
+\stepsub{246}{158.5}{Everything the auditor receives}
+\step{352}{168.5}{4}{Audit}
+\stepsub{352}{158.5}{Sees only the public packet}
+\end{scope}
+
+\begin{scope}[yshift=5pt]
+% ------------------------------------------------------------ 1: source trace
+\begin{scope}[
+  fOrder/.style={draw=Grey,line width=0.6pt},
+  fOrderdot/.style={fill=Grey},
+  fHnd0/.style=off, fHnd/.style=off,
+  fMsg/.style=off, fName/.style=off, fArgs/.style=off, fTargs/.style=off, fOut/.style=off]
+  \def\hndtext{Body}\def\nametext{Body}\def\targstext{Body}\def\outtext{Body}
+  \tracecard{0}
+\end{scope}
+% field legend
+\chip{0}{71}{12}{off}{}{white}         \legtext{15.5}{71}{Candidate}
+\chip{57}{71}{12}{on}{}{white}         \legtext{72.5}{71}{Selected}
+\chip{0}{61}{12}{hid}{}{white}         \legtext{15.5}{61}{Hidden}
+\chip{57}{61}{12}{hdl}{\#}{TealDeep}   \legtext{72.5}{61}{Handle}
+\node[anchor=base west,inner sep=0pt,font=\fSmall\itshape] at (0,49.5)
+  {Handles are opaque, packet-local};
+
+% ------------------------------------------------------------ 2: select evidence
+\begin{scope}[
+  fOrder/.style={draw=Faint,line width=0.45pt,dash pattern=on 1.1pt off 1.1pt},
+  fOrderdot/.style={draw=Faint,fill=white,line width=0.4pt},
+  fHnd0/.style=hid, fHnd/.style=hdl,
+  fMsg/.style=hid, fName/.style=on, fArgs/.style=hid, fTargs/.style=on, fOut/.style=hid]
+  \def\hndtext{TealDeep}\def\nametext{white}\def\targstext{white}\def\outtext{Faint}
+  \tracecard{120}
+\end{scope}
+
+% caps on the selected view
+\begin{scope}[shift={(120,0)}]
+  \foreach \lab/\y/\v in {View bytes/71/0.42, Fields\,+\,links/61/0.30} {
+    \node[anchor=mid west,inner sep=0pt,font=\fontsize{6.5}{7}\selectfont\color{Body}]
+      at (0,\y) {\lab};
+    \path[fill=Panel,rounded corners=1.6pt] (44,\y-2.6) rectangle (104,\y+2.6);
+    \shade[left color=TealSoft,right color=Teal,rounded corners=1.6pt]
+      (44,\y-2.6) rectangle (44+60*\v,\y+2.6);
+    \draw[Ink,line width=0.8pt] (104,\y-4.2) -- (104,\y+4.2);
+  }
+  \node[anchor=base east,inner sep=0pt,font=\fontsize{6}{7}\selectfont\itshape\color{Muted}]
+    at (104,76.5) {cap};
+  \node[anchor=base west,inner sep=0pt,font=\fSmall\itshape] at (0,49.5)
+    {Caps apply only to the selected view};
+\end{scope}
+
+% ------------------------------------------------------------ 3: public packet
+\path[fill=TealWash,rounded corners=4pt] (246,80) rectangle (342,152);
+\begin{scope}[shift={(246,0)}]
+  \path[fill=white,rounded corners=2pt] (5,134.5) rectangle (91,146.5);
+  \begin{scope}[shift={(12,140.5)}] \icoKeyS{Teal} \end{scope}
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}]
+    at (19,140.7) {Question $q$};
+  \node[anchor=mid east,inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}]
+    at (88,140.7) {claims, targets};
+  \path[fill=white,rounded corners=2pt] (5,118.5) rectangle (91,130.5);
+  \begin{scope}[shift={(11.5,124.5)}] \icoDocS{Teal} \end{scope}
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}]
+    at (19,124.7) {Context $h$};
+  \node[anchor=mid east,inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}]
+    at (88,124.7) {protocol, schema};
+  \path[fill=white,rounded corners=2pt] (5,84) rectangle (91,115.5);
+  \begin{scope}[shift={(11.5,108.5)}] \icoEyeS{Teal} \end{scope}
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}]
+    at (19,108.7) {Selected view $v$};
+  \chip{9}{98.5}{15}{hdl}{\#a3f9}{TealDeep}
+  \chip{26}{98.5}{25}{on}{\itshape tool\_name}{white}
+  \chip{53}{98.5}{27}{on}{\itshape arguments}{white}
+  \chip{9}{89.5}{15}{hdl}{}{white}
+  \chip{26}{89.5}{25}{on}{}{white}
+  \chip{53}{89.5}{15}{hdl}{}{white}
+  \chip{70}{89.5}{18}{on}{}{white}
+\end{scope}
+% packet exposure
+\begin{scope}[shift={(246,0)}]
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{6.5}{7}\selectfont\color{Body}]
+    at (0,71) {Packet exposure};
+  % segments abut with square edges; only the meter's outer ends are rounded
+  \path[fill=TealDeep] (54,68.4) [rounded corners=1.6pt] -- (48,68.4) -- (48,73.6) -- (54,73.6)
+    [sharp corners] -- (60,73.6) -- (60,68.4) -- cycle;
+  \path[fill=TealSoft] (60,68.4) rectangle (76,73.6);
+  \path[fill=Teal] (86,68.4) [rounded corners=1.6pt] -- (96,68.4) -- (96,73.6) -- (86,73.6)
+    [sharp corners] -- (76,73.6) -- (76,68.4) -- cycle;
+  \foreach \x/\l in {54/q, 68/h, 86/v}
+    \node[inner sep=0pt,font=\fontsize{6.5}{7}\selectfont\color{Muted}] at (\x,62) {$\l$};
+  \node[anchor=base west,inner sep=0pt,font=\fSmall\itshape] at (0,49.5)
+    {Accounted for the whole packet};
+\end{scope}
+
+% ------------------------------------------------------------ 4: audit
+\begin{scope}[shift={(390,130)}]
+  % auditor model: tile with sparkles, inspected through a lens
+  \path[fill=white,draw=Ink,line width=0.85pt,rounded corners=6pt] (-14,-13) rectangle (14,15);
+  \sparkle{TealWash}{-1.2}{0.6}{10.2}
+  \sparkle{Teal}{-1.2}{0.6}{8.2}
+  \sparkle{Teal}{7.2}{8.4}{3.3}
+  \sparkle{TealMid}{-8.2}{-7}{2.2}
+  \draw[Ink,line width=1.7pt,line cap=round] (17.6,-9.6) -- (21.2,-13.2);
+  \path[fill=white,draw=Ink,line width=1pt] (14.2,-6.2) circle (4.6pt);
+  \draw[TealMid,line width=0.6pt,line cap=round] (12.1,-4.6) arc[start angle=140,end angle=95,radius=2.8];
+\end{scope}
+% response card
+\path[box] (352,73.5) rectangle (446,110.5);
+\begin{scope}[shift={(359.5,102)}] \icoCheck{Teal}{3.5} \end{scope}
+\node[anchor=mid west,inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}] at (366,102.2)
+  {Cited verdict};
+\node[anchor=mid west,inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}]
+  at (366,94.4) {satisfied / violated};
+\chip{419}{102}{22}{hdl}{\#a3f9}{TealDeep}
+\node[inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}] at (430,94.4) {cites};
+\draw[Stroke,line width=0.4pt] (365.5,88.4) -- (442,88.4);
+\node[inner sep=0pt,font=\fontsize{6}{6}\selectfont\itshape\color{Muted}]
+  at (359.5,89.7) {or};
+\begin{scope}[shift={(359.5,81.2)}] \icoQuery{Grey}{3.5} \end{scope}
+\node[anchor=mid west,inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}] at (366,81.4)
+  {Abstain};
+\node[anchor=mid east,inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}]
+  at (441,81.4) {unknown};
+
+% ------------------------------------------------------------ flows
+\draw[flow] (109.5,129) -- (118.5,129);
+\draw[flow] (229.5,129) -- (244.5,129);
+\draw[flow] (343.5,129) -- (373.5,129);
+\node[anchor=mid west,inner sep=0pt,font=\fSmall\itshape] at (403,56) {after};
+\node[anchor=mid west,inner sep=0pt,font=\fSmall\itshape] at (403,48) {auditing};
+
+% ------------------------------------------------------------ release boundary
+\draw[Arrow,line width=0.6pt,dash pattern=on 2.4pt off 1.8pt] (237,38.5) -- (237,186);
+\node[inner sep=1.5pt,fill=white,font=\fSmall\itshape\color{Body}] at (237,62)
+  {\rotatebox{90}{Release boundary}};
+\end{scope}
+
+% ------------------------------------------------------------ private scoring row
+\path[fill=white,draw=Stroke,line width=0.6pt,rounded corners=4pt] (0.3,0.3) rectangle (445.7,38.2);
+\begin{scope}[shift={(13,18.8)}] \icoLock{Ink} \end{scope}
+\node[anchor=base west,inner sep=0pt,font=\fontsize{8.5}{10}\selectfont\bfseries\color{Ink}]
+  at (25,21.5) {Private witness $\boldsymbol{w}$};
+\node[anchor=base west,inner sep=0pt,font=\fSub] at (25,11.5) {Hidden from selector and auditor};
+% one witness per claim
+\foreach \x/\l in {134/w_1, 150/w_2, 174/w_k} {
+  \path[fill=Panel,rounded corners=1.8pt] (\x,11) rectangle ++(13,16);
+  \node[inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Ink}] at (\x+6.5,19) {$\l$};
+}
+\node[inner sep=0pt,font=\fontsize{7}{8}\selectfont\color{Muted}] at (169,19) {$\cdots$};
+\node[inner sep=0pt,font=\fontsize{5.6}{6}\selectfont\itshape\color{Muted}] at (160.5,5.4)
+  {one per claim};
+\draw[Arrow,line width=0.75pt,dash pattern=on 2.6pt off 1.8pt,-{Stealth[length=3.6pt,width=3.2pt]}]
+  (192,19) -- (297.5,19);
+\node[anchor=base,inner sep=0pt,font=\fSmall\itshape] at (244.5,23.2)
+  {private scoring path};
+% scorer
+\path[fill=white,draw=Ink,line width=0.9pt,rounded corners=3pt] (300.5,5) rectangle (441.5,33.5);
+\begin{scope}[shift={(312,19.2)}] \icoClip{Ink} \end{scope}
+\node[anchor=base west,inner sep=0pt,font=\fontsize{8}{9}\selectfont\bfseries\color{Ink}]
+  at (322,21.4) {Source-native};
+\node[anchor=base west,inner sep=0pt,font=\fontsize{8}{9}\selectfont\bfseries\color{Ink}]
+  at (322,12.2) {scorer};
+\draw[Stroke,line width=0.5pt] (377,9) -- (377,29.5);
+\begin{scope}[shift={(386,27.2)}] \icoCheck{Blue}{3} \end{scope}
+\begin{scope}[shift={(386,19.2)}] \icoQuery{Grey}{3} \end{scope}
+\begin{scope}[shift={(386,11.2)}] \icoCross{Coral}{3} \end{scope}
+\foreach \y/\t in {27.2/Support, 19.2/Abstention, 11.2/Overclaim}
+  \node[anchor=mid west,inner sep=0pt,font=\fontsize{6.8}{7.5}\selectfont\color{Ink}] at (392,\y+0.2) {\t};
+% response goes to the scorer only after auditing (drawn last, above the row)
+\draw[flow] (399,77.5) -- (399,34.6);
+\end{tikzpicture}%
+\end{document}

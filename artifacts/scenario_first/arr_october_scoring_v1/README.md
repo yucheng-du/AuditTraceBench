@@ -29,4 +29,5 @@ is the correction date and `original_design_date` preserves that history.
   combines new Opus results with retained GPT response evidence; it preserves
   both independent-condition and paired-cluster intervals.
 
-The repository README maps these files to the paper's tables.
+For the LLM results reported in the paper, use the `normalized` scores in the
+[scoring report](../scorer_format_normalization_v0_1/format_normalization.json).
